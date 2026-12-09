@@ -21,4 +21,18 @@ This product includes third-party material under its own licence:
    Annex B example inputs as encoded in statnett/linerate (MIT) tests, and from NREL's
    data/kv_to_conductor_props.csv (BSD-3-Clause).
 
+4. data/nsrdb/nsrdb_2017_8sites.csv.gz: an 8-location extract of NREL/rex
+   tests/data/nsrdb/nsrdb_surfrad_2017.h5 at commit 2cb49cfb85c29f8de6d44be3a6dc514bc3b415fb
+   (NSRDB data produced by NREL). BSD-3-Clause repository, see LICENSES/NREL-rex-BSD-3-Clause.txt.
+   Extraction: scripts/extract_nsrdb.py (verifies the source SHA-256).
+
+5. data/bdg2/bdg2_2016_2017_5sites.csv.gz: a 5-site extract of the Building Data Genome 2
+   weather file (buds-lab/building-data-genome-project-2 at commit
+   9b97ccbe90096aff42ed4fd6493bf7ae692d7118; underlying observations from NOAA ISD).
+   Licensed CC BY-SA 4.0, see LICENSES/BDG2-CC-BY-SA-4.0.txt. This extract, and any
+   adaptation of it, is distributed under that licence, not Apache-2.0.
+   Miller, C., Kathirgamanathan, A., Picchetti, B. et al. (2020), The Building Data Genome
+   Project 2, energy meter data from the ASHRAE Great Energy Predictor III competition.
+   Sci Data 7, 368. https://doi.org/10.1038/s41597-020-00712-x
+
 Runtime dependency linerate (Statnett SF, MIT licence) is installed from PyPI, not vendored.

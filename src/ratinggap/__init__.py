@@ -4,4 +4,4 @@ Independent personal research project. Not affiliated with, reviewed by, or endo
 any employer. Public data and synthetic models only.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"

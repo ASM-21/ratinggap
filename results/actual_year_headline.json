@@ -1,0 +1,73 @@
+{
+  "case": "Drake 75 C, emissivity = absorptivity = 0.5, 4 azimuths pooled, static 40 C / 0.61 m/s perpendicular / 1000 W/m2",
+  "same_metro_pairs": {
+    "phoenix": {
+      "tmy3": [
+        0.0034,
+        0.0225
+      ],
+      "2016": [
+        0.001,
+        0.0684
+      ],
+      "2017": [
+        0.0013,
+        0.0717
+      ],
+      "calm_only_2016": 0.0443,
+      "calm_only_2017": 0.0438,
+      "calm_hot_share": {
+        "tmy3": 0.0026,
+        "2016": 0.0126,
+        "2017": 0.0122
+      }
+    },
+    "orlando": {
+      "tmy3": [
+        0.0003,
+        0.0064
+      ],
+      "2016": [
+        0.0002,
+        0.0303
+      ],
+      "2017": [
+        0.0003,
+        0.026
+      ],
+      "calm_only_2016": 0.0226,
+      "calm_only_2017": 0.0203,
+      "calm_hot_share": {
+        "tmy3": 0.0,
+        "2016": 0.0006,
+        "2017": 0.0
+      }
+    }
+  },
+  "bdg2_unsafe_optimistic_max": 0.0013,
+  "bdg2_unsafe_pessimistic_max": 0.0717,
+  "bdg2_worst_site_year": "tempe_az/2017",
+  "bdg2_clear_sky_uplift_max": 0.004,
+  "nsrdb_10m": {
+    "desert_rock_nv": 0.0035,
+    "golden_co": 0.0012,
+    "table_mountain_co": 0.0013,
+    "fort_peck_mt": 0.0015,
+    "lamont_ok": 0.0019,
+    "sioux_falls_sd": 0.0007,
+    "goodwin_creek_ms": 0.0075,
+    "bondville_il": 0.0024
+  },
+  "nsrdb_2m": {
+    "desert_rock_nv": 0.0076,
+    "golden_co": 0.0023,
+    "table_mountain_co": 0.0028,
+    "fort_peck_mt": 0.0029,
+    "lamont_ok": 0.0032,
+    "sioux_falls_sd": 0.0013,
+    "goodwin_creek_ms": 0.0125,
+    "bondville_il": 0.0045
+  },
+  "var_share_wind_min_all_actual_year": 0.7862,
+  "var_share_ambient_max_all_actual_year": 0.233
+}

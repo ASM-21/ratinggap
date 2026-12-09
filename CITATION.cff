@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "ratinggap: how wrong static thermal ratings of grid hardware are, and why"
 type: software
-version: 0.1.0
+version: 0.2.0
 date-released: 2026-12-09
 license: Apache-2.0
 repository-code: "https://github.com/ASM-21/ratinggap"
@@ -21,3 +21,5 @@ keywords:
   - heat transfer
   - wind
   - typical meteorological year
+  - reanalysis
+  - anemometer calm threshold

@@ -28,6 +28,9 @@ REQUIRED = [
     "not height-corrected",
     "NREL",
     "INL",
+    "CC BY-SA 4.0",
+    "log-law",
+    "cannot separate",
 ]
 FORBIDDEN_CLAIMS = ["proves", "for the first time", "novel finding", "we discovered", "always unsafe", "never unsafe"]
 # Assembled from parts so this file does not trip its own scan.

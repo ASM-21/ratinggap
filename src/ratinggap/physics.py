@@ -26,6 +26,31 @@ MAX_CLEARNESS = 1.2  # cloud-edge enhancement can push GHI above clear sky brief
 SUN_UP_SIN_ALT = 0.0
 
 
+def sin_solar_altitude(lat_deg, lon_deg, time):
+    omega = solar_angles.compute_hour_angle_relative_to_noon(time, lon_deg)
+    delta = solar_angles.compute_solar_declination(time)
+    return np.asarray(solar_angles.compute_sin_solar_altitude(lat_deg, delta, omega), dtype=float)
+
+
+def ieee_clear_sky_ghi(lat_deg, lon_deg, elev_m, time):
+    """IEEE 738 clear-atmosphere flux on a horizontal surface, elevation-corrected [W/m2]."""
+    sin_h = sin_solar_altitude(lat_deg, lon_deg, time)
+    with np.errstate(invalid="ignore"):
+        q_s = ieee738.solar_heating.compute_total_heat_flux_density(np.clip(sin_h, 1e-6, 1), True)
+        k_solar = ieee738.solar_heating.compute_solar_altitude_correction_factor(elev_m)
+        q_se = ieee738.solar_heating.compute_elevation_correction_factor(k_solar, q_s)
+    return np.where(sin_h > SUN_UP_SIN_ALT, q_se * np.clip(sin_h, 0, 1), 0.0)
+
+
+def kasten_czeplak_ghi(clear_ghi, oktas):
+    """Cloud-cover GHI model, Kasten and Czeplak (1980): G = G_clear (1 - 0.75 (N/8)^3.4).
+
+    ISD code 9 (sky obscured) is treated as 8 oktas.
+    """
+    n = np.clip(np.asarray(oktas, dtype=float), 0, 8)
+    return np.asarray(clear_ghi, dtype=float) * (1 - 0.75 * (n / 8.0) ** 3.4)
+
+
 class MeasuredSolarIEEE738(IEEE738):
     """IEEE 738 with solar heating from measured GHI or a fixed intensity."""
 
@@ -37,23 +62,16 @@ class MeasuredSolarIEEE738(IEEE738):
         self._fixed = fixed_intensity_wm2
 
     def sin_solar_altitude(self):
-        omega = solar_angles.compute_hour_angle_relative_to_noon(self.time, self.span.longitude)
-        delta = solar_angles.compute_solar_declination(self.time)
-        return solar_angles.compute_sin_solar_altitude(self.span.latitude, delta, omega)
+        return sin_solar_altitude(self.span.latitude, self.span.longitude, self.time)
 
     def compute_global_radiation_intensity(self):
         if self._fixed is not None:
             return np.asarray(self._fixed, dtype=float)
         clear_on_conductor = np.asarray(super().compute_global_radiation_intensity(), dtype=float)
-        sin_h = np.asarray(self.sin_solar_altitude(), dtype=float)
-        sun_up = sin_h > SUN_UP_SIN_ALT
+        sun_up = self.sin_solar_altitude() > SUN_UP_SIN_ALT
+        ghi_clear = ieee_clear_sky_ghi(self.span.latitude, self.span.longitude,
+                                       self.span.conductor_altitude, self.time)
         with np.errstate(invalid="ignore", divide="ignore"):
-            q_s = ieee738.solar_heating.compute_total_heat_flux_density(np.clip(sin_h, 1e-6, 1), True)
-            k_solar = ieee738.solar_heating.compute_solar_altitude_correction_factor(
-                self.span.conductor_altitude
-            )
-            q_se = ieee738.solar_heating.compute_elevation_correction_factor(k_solar, q_s)
-            ghi_clear = q_se * np.clip(sin_h, 0, 1)
             k = np.where(ghi_clear > 1.0, self._ghi / ghi_clear, 0.0)
         k = np.clip(k, 0.0, MAX_CLEARNESS)
         return np.where(sun_up, np.clip(clear_on_conductor, 0, None) * k, 0.0)

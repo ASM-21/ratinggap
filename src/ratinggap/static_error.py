@@ -35,9 +35,10 @@ class Case:
     alpha: float
     tmax_c: float
     calm_ms: float  # value substituted for reported-calm hours
+    unknown_dir: str = "perpendicular"  # angle used for non-calm hours with no reported direction
 
 
-def _hourly_inputs(df: pd.DataFrame, span, calm_ms: float):
+def _hourly_inputs(df: pd.DataFrame, span, calm_ms: float, unknown_dir: str = "perpendicular"):
     """Hourly wind with reported calms replaced by calm_ms.
 
     A calm hour has no meaningful direction. At calm_ms = 0 direction is irrelevant
@@ -51,6 +52,10 @@ def _hourly_inputs(df: pd.DataFrame, span, calm_ms: float):
     perpendicular = span.conductor_azimuth + np.pi / 2
     wind[calm] = calm_ms
     wdir = np.where(calm, perpendicular, wdir)
+    if "dir_unknown" in df:
+        unknown = df.dir_unknown.to_numpy(bool)
+        fill = perpendicular if unknown_dir == "perpendicular" else span.conductor_azimuth
+        wdir = np.where(unknown, fill, wdir)
     return wind, wdir
 
 
@@ -59,7 +64,7 @@ def evaluate(meta: dict, df: pd.DataFrame, case: Case, azimuth_deg: float) -> pd
                              meta["longitude"], meta["elevation_m"], azimuth_deg)
     static = physics.static_ampacity(span, case.tmax_c)
     time = df.time_utc.to_numpy()
-    wind_h, wdir_h = _hourly_inputs(df, span, case.calm_ms)
+    wind_h, wdir_h = _hourly_inputs(df, span, case.calm_ms, case.unknown_dir)
     perp = np.full(len(df), span.conductor_azimuth + np.pi / 2)
 
     def rating(subset: frozenset) -> np.ndarray:
@@ -90,10 +95,7 @@ def evaluate(meta: dict, df: pd.DataFrame, case: Case, azimuth_deg: float) -> pd
         phi[f] = acc
 
     full = v[frozenset(FACTORS)]
-    ghi_model = physics.MeasuredSolarIEEE738(
-        span, physics.linerate.Weather(air_temperature=20.0, wind_direction=0.0, wind_speed=1.0, ground_albedo=0.1),
-        time, fixed_intensity_wm2=0.0)
-    sun_up = np.asarray(ghi_model.sin_solar_altitude(), float) > physics.SUN_UP_SIN_ALT
+    sun_up = physics.sin_solar_altitude(meta["latitude"], meta["longitude"], time) > physics.SUN_UP_SIN_ALT
     out = pd.DataFrame({
         "azimuth_deg": azimuth_deg,
         "static_a": static,

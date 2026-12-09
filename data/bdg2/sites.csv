@@ -1,0 +1,6 @@
+site_id,bdg2_site,metro,climate,latitude,longitude,tz_hours,anemometer_height_m,weather_type
+tempe_az,Fox,Tempe AZ,hot-dry,33.424,-111.928,-7,10.0,"NOAA ISD station via BDG2, actual years 2016-2017"
+orlando_fl,Panther,Orlando FL,hot-humid,28.518,-81.379,-5,10.0,"NOAA ISD station via BDG2, actual years 2016-2017"
+austin_tx,Bull,Austin TX,hot-humid,30.267,-97.743,-6,10.0,"NOAA ISD station via BDG2, actual years 2016-2017"
+minneapolis_mn,Hog,Minneapolis MN,cold,44.979,-93.255,-6,10.0,"NOAA ISD station via BDG2, actual years 2016-2017"
+berkeley_ca,Bear,Berkeley CA,coastal,37.872,-122.261,-8,10.0,"NOAA ISD station via BDG2, actual years 2016-2017"

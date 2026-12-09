@@ -1,0 +1,9 @@
+site_id,climate,latitude,longitude,elevation_m,tz_hours,anemometer_height_m,weather_type
+desert_rock_nv,hot-dry,36.61,-116.02,990.96,-8,2.0,NSRDB PSM 2017 actual year (MERRA-2 wind at 2 m)
+golden_co,mountain,39.73,-105.18,1819.6,-7,2.0,NSRDB PSM 2017 actual year (MERRA-2 wind at 2 m)
+table_mountain_co,mountain,40.13,-105.22,1615.5,-7,2.0,NSRDB PSM 2017 actual year (MERRA-2 wind at 2 m)
+fort_peck_mt,cold,48.29,-105.1,624.0,-7,2.0,NSRDB PSM 2017 actual year (MERRA-2 wind at 2 m)
+lamont_ok,windy-plains,36.61,-97.5,307.95,-6,2.0,NSRDB PSM 2017 actual year (MERRA-2 wind at 2 m)
+sioux_falls_sd,cold,43.73,-96.62,479.0,-6,2.0,NSRDB PSM 2017 actual year (MERRA-2 wind at 2 m)
+goodwin_creek_ms,hot-humid,34.25,-89.86,95.28,-6,2.0,NSRDB PSM 2017 actual year (MERRA-2 wind at 2 m)
+bondville_il,midwest,40.05,-88.38,213.12,-6,2.0,NSRDB PSM 2017 actual year (MERRA-2 wind at 2 m)

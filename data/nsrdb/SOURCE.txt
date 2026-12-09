@@ -1,0 +1,3 @@
+NREL/rex tests/data/nsrdb/nsrdb_surfrad_2017.h5 at commit 2cb49cfb85c29f8de6d44be3a6dc514bc3b415fb
+sha256 3992849431cee40131566ffc2283bb0368a0a8ceeb0a74753b632f0a81e77507
+Extracted by scripts/extract_nsrdb.py; one column dropped (see script).
