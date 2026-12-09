@@ -1,0 +1,86 @@
+{
+  "case": "Drake 795 kcmil ACSR, 75 C max, static 40 C / 0.61 m/s perpendicular / 1000 W/m2, emissivity = absorptivity = 0.5, 4 line azimuths pooled, TMY3",
+  "sites": {
+    "houston": {
+      "climate": "hot-humid",
+      "unsafe_share_low": 0.0004,
+      "unsafe_share_high": 0.0083,
+      "median_headroom_safe_high": 0.874,
+      "mean_deficit_unsafe_high": 0.0894,
+      "var_share_wind_high": 1.0312,
+      "var_share_ambient_high": 0.0485,
+      "night_share_of_unsafe_high": 0.0137,
+      "reported_calm_share": 0.114
+    },
+    "phoenix": {
+      "climate": "hot-dry",
+      "unsafe_share_low": 0.0034,
+      "unsafe_share_high": 0.0225,
+      "median_headroom_safe_high": 0.6789,
+      "mean_deficit_unsafe_high": 0.0625,
+      "var_share_wind_high": 0.969,
+      "var_share_ambient_high": 0.0914,
+      "night_share_of_unsafe_high": 0.4734,
+      "reported_calm_share": 0.1208
+    },
+    "duluth": {
+      "climate": "cold",
+      "unsafe_share_low": 0.0,
+      "unsafe_share_high": 0.0007,
+      "median_headroom_safe_high": 1.2989,
+      "mean_deficit_unsafe_high": 0.0922,
+      "var_share_wind_high": 0.8883,
+      "var_share_ambient_high": 0.1578,
+      "night_share_of_unsafe_high": 0.0,
+      "reported_calm_share": 0.0377
+    },
+    "oklahoma_city": {
+      "climate": "windy-plains",
+      "unsafe_share_low": 0.0,
+      "unsafe_share_high": 0.001,
+      "median_headroom_safe_high": 1.154,
+      "mean_deficit_unsafe_high": 0.0348,
+      "var_share_wind_high": 0.8608,
+      "var_share_ambient_high": 0.1718,
+      "night_share_of_unsafe_high": 0.0,
+      "reported_calm_share": 0.0216
+    },
+    "san_francisco": {
+      "climate": "coastal",
+      "unsafe_share_low": 0.0,
+      "unsafe_share_high": 0.0012,
+      "median_headroom_safe_high": 1.1328,
+      "mean_deficit_unsafe_high": 0.0301,
+      "var_share_wind_high": 1.1246,
+      "var_share_ambient_high": -0.059,
+      "night_share_of_unsafe_high": 0.0,
+      "reported_calm_share": 0.0888
+    },
+    "denver": {
+      "climate": "mountain",
+      "unsafe_share_low": 0.0004,
+      "unsafe_share_high": 0.0051,
+      "median_headroom_safe_high": 1.0746,
+      "mean_deficit_unsafe_high": 0.087,
+      "var_share_wind_high": 0.8966,
+      "var_share_ambient_high": 0.1168,
+      "night_share_of_unsafe_high": 0.0,
+      "reported_calm_share": 0.043
+    },
+    "helena": {
+      "climate": "mountain-cold",
+      "unsafe_share_low": 0.0002,
+      "unsafe_share_high": 0.0034,
+      "median_headroom_safe_high": 0.9862,
+      "mean_deficit_unsafe_high": 0.06,
+      "var_share_wind_high": 1.0905,
+      "var_share_ambient_high": -0.0352,
+      "night_share_of_unsafe_high": 0.0,
+      "reported_calm_share": 0.1639
+    }
+  },
+  "unsafe_share_low_min": 0.0,
+  "unsafe_share_high_max": 0.0225,
+  "var_share_wind_min_all_drake_cases": 0.6849,
+  "var_share_ambient_max_all_drake_cases": 0.2946
+}

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ratinggap"
+version = "0.1.0"
+description = "How wrong static thermal ratings of grid hardware are, in which direction, and which assumption carries the error"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [{ name = "Andrew Morrissey" }]
+keywords = ["dynamic line rating", "ambient-adjusted rating", "IEEE 738", "CIGRE 601", "conductor ampacity", "heat transfer", "transmission"]
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "linerate==5.1.1",  # pinned: headline numbers are regression-tested against this version
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Repository = "https://github.com/ASM-21/ratinggap"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

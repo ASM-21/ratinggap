@@ -1,0 +1,24 @@
+ratinggap
+Copyright 2026 Andrew Morrissey
+
+This product includes third-party material under its own licence:
+
+1. Typical-year weather files in data/weather/ (gzip-compressed, otherwise unmodified):
+   - From NREL/EnergyPlus (https://github.com/NREL/EnergyPlus) at commit
+     9b9462324d2cfd69696f76e9c220872431b9901b: Phoenix, Oklahoma City, San Francisco.
+     BSD-3-Clause, see LICENSES/EnergyPlus-BSD-3-Clause.txt.
+   - From NREL/OpenStudio-HPXML (https://github.com/NREL/OpenStudio-HPXML) at commit
+     da17a550813cf489c4d8c2f85822c8a543fa7a4f: Houston, Duluth, Denver, Helena.
+     BSD-3-Clause, see LICENSES/OpenStudio-HPXML-BSD-3-Clause.md.
+   File-level provenance and SHA-256 hashes: data/weather/MANIFEST.csv.
+
+2. src/ratinggap/third_party/nrel_dlr_physics.py, vendored unmodified from
+   NREL/DynamicLineRatings (https://github.com/NREL/DynamicLineRatings) at commit
+   d8e443eb09e428fb0fc8452370fd72fe8819f927. Copyright (c) 2024, Alliance for
+   Sustainable Energy, LLC. BSD-3-Clause, see LICENSES/NREL-DynamicLineRatings-BSD-3-Clause.txt.
+
+3. Conductor property values cited in src/ratinggap/assets.py come from the IEEE 738
+   Annex B example inputs as encoded in statnett/linerate (MIT) tests, and from NREL's
+   data/kv_to_conductor_props.csv (BSD-3-Clause).
+
+Runtime dependency linerate (Statnett SF, MIT licence) is installed from PyPI, not vendored.

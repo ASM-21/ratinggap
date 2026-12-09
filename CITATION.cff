@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ratinggap: how wrong static thermal ratings of grid hardware are, and why"
+type: software
+version: 0.1.0
+date-released: 2026-12-09
+license: Apache-2.0
+repository-code: "https://github.com/ASM-21/ratinggap"
+authors:
+  - family-names: Morrissey
+    given-names: Andrew
+    orcid: "https://orcid.org/0009-0004-8758-2687"
+keywords:
+  - dynamic line rating
+  - static line rating
+  - ambient-adjusted rating
+  - IEEE 738
+  - CIGRE TB 601
+  - conductor ampacity
+  - overhead transmission line
+  - heat transfer
+  - wind
+  - typical meteorological year
