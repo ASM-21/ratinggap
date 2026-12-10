@@ -43,6 +43,18 @@ This product includes third-party material under its own licence:
    GFS forecast archive. Extraction: scripts/extract_carboncast.py; source file hashes in
    data/carboncast/SOURCE.txt.
 
+7. data/generators/units.csv.gz: operating generator units (capacities, location, technology codes;
+   plant names dropped) extracted from NREL ReEDS-2.0 (https://github.com/NREL/ReEDS-2.0) at commit
+   2f583ff5af61b36b0bed43a2deb6a2c1a1104650, file
+   inputs/capacity_exogenous/ReEDS_generator_database_final_EIA-NEMS.csv. BSD-3-Clause, see
+   LICENSES/NREL-ReEDS-2.0-BSD-3-Clause.txt. ReEDS builds the table from the EIA-NEMS unit database.
+   Extraction: scripts/extract_reeds_generators.py; hashes in data/generators/SOURCE.txt.
+
+8. data/climate/tmy3_seasons.csv: seasonal statistics computed from 32 TMY3 weather files in
+   NREL/EnergyPlus and NREL/OpenStudio-HPXML (licences in LICENSES/). The weather files themselves
+   are not redistributed. Extraction: scripts/extract_station_climate.py; per-file hashes in
+   data/climate/SOURCE.txt. Wet bulb is computed with psychrolib (MIT), installed by the extract extra.
+
 Runtime dependency linerate (Statnett SF, MIT licence) is installed from PyPI, not vendored.
 Optional extras install transformer-thermal-model (Alliander N.V. and contributors, MPL-2.0),
 used only as a cross-check in scripts/run_transformer.py, and SALib (MIT), used only in

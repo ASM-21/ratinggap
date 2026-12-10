@@ -36,6 +36,9 @@ REQUIRED = [
     "set after seeing",
     "not any line's actual flow",
     "never saw",
+    "imputation upstream",
+    "design ranges set",
+    "pre-stated cross-track test fails",
 ]
 FORBIDDEN_CLAIMS = ["proves", "for the first time", "novel finding", "we discovered", "always unsafe", "never unsafe",
                     "validated against measured", "measured conductor temperatures show"]

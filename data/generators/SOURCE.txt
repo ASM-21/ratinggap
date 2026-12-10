@@ -1,0 +1,7 @@
+Source: NREL ReEDS-2.0 (https://github.com/NREL/ReEDS-2.0), BSD-3-Clause, commit 2f583ff5af61b36b0bed43a2deb6a2c1a1104650
+File: inputs/capacity_exogenous/ReEDS_generator_database_final_EIA-NEMS.csv
+Source SHA-256: c1db23c1091e91646d2822f239a7f19650e40c054cb857187ef39599c160a225
+ReEDS builds this table from the EIA-NEMS unit database; net summer and net winter capacity are EIA-860 values.
+Kept: status '(OP) Operating' (24975 units), then dropped 619 units in PA under the employer-distance rule, leaving 24356 units. Plant names dropped.
+Columns renamed: {'Unique ID': 'unit_key', 'T_PID': 'plant_id', 'T_UID': 'unit_id', 'TSTATE': 'state', 'T_LAT': 'lat', 'T_LONG': 'lon', 'tech': 'reeds_tech', 'EFDcd': 'efd_code', 'Description': 'description', 'StartYear': 'start_year', 'TC_NP': 'nameplate_mw', 'summer_power_capacity_MW': 'summer_mw', 'TC_WIN': 'winter_mw', 'ctt': 'cooling_tech', 'wst': 'water_source'}
+Output: units.csv.gz SHA-256 c0c1b2469c06d6c5021c033c76e909d91f0f22459d040e15cf6156f063e1c33c

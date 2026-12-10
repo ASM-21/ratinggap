@@ -1,0 +1,508 @@
+{
+  "max_km": 150.0,
+  "flat_tolerance": 0.001,
+  "stations": 32,
+  "seasons": "EIA: summer June 1 to September 30, winter December 1 to February 28",
+  "groups": {
+    "gas_turbine": {
+      "n_units": 1271,
+      "n_stations": 31,
+      "mw_summer": 56601,
+      "flat_share": 0.474,
+      "flat_share_mw": 0.189,
+      "reported_median_all": 1.017,
+      "reported_median_nonflat": 1.119,
+      "reported_q10_q90_nonflat": [
+        1.041,
+        1.305
+      ],
+      "winter_below_summer_share": 0.007,
+      "primary_variant": "typical|heavy-duty frame",
+      "predicted_median_primary": 1.233,
+      "predicted_median_by_variant": {
+        "typical|heavy-duty frame": 1.233,
+        "typical|aeroderivative": 1.256,
+        "typical|frame, fixed pressure ratio": 1.236,
+        "extreme|heavy-duty frame": 1.338,
+        "extreme|aeroderivative": 1.368,
+        "extreme|frame, fixed pressure ratio": 1.335
+      },
+      "predicted_range_all_variants": [
+        1.1,
+        1.54
+      ],
+      "realized_share_of_predicted_uplift_nonflat_median": 0.573,
+      "realized_share_of_predicted_uplift_all_median": 0.085,
+      "station_fit_all_units": {
+        "slope": 0.012,
+        "ci90": [
+          -0.461,
+          0.309
+        ],
+        "spearman": -0.083,
+        "n_stations": 30
+      },
+      "station_fit_nonflat_units": {
+        "slope": 0.602,
+        "ci90": [
+          0.057,
+          1.022
+        ],
+        "spearman": 0.205,
+        "n_stations": 26
+      },
+      "flat_share_vs_predicted_spearman": 0.124,
+      "predicted_winter_above_nameplate_share": 0.707,
+      "realized_share_vs_nameplate_capped_nonflat_median": 0.809,
+      "flat_units_winter_over_nameplate_median": 1.0,
+      "flat_share_by_size_quartile": {
+        "(0.309, 3.2]": 0.978,
+        "(3.2, 40.0]": 0.535,
+        "(40.0, 57.0]": 0.234,
+        "(57.0, 422.0]": 0.136
+      },
+      "unit_r2_temperature_only": 0.008,
+      "unit_r2_nameplate_capped_temperature": 0.185,
+      "unit_r2_split_flat_vs_temperature": {
+        "total": 0.524,
+        "first": 0.518,
+        "second": 0.006
+      },
+      "km_sensitivity": {
+        "100": {
+          "n_units": 1007,
+          "flat_share": 0.459,
+          "realized_share_nonflat_median": 0.587
+        },
+        "150": {
+          "n_units": 1271,
+          "flat_share": 0.474,
+          "realized_share_nonflat_median": 0.573
+        },
+        "200": {
+          "n_units": 1530,
+          "flat_share": 0.452,
+          "realized_share_nonflat_median": 0.55
+        }
+      }
+    },
+    "oil_turbine": {
+      "n_units": 815,
+      "n_stations": 21,
+      "mw_summer": 5564,
+      "flat_share": 0.723,
+      "flat_share_mw": 0.218,
+      "reported_median_all": 1.0,
+      "reported_median_nonflat": 1.2,
+      "reported_q10_q90_nonflat": [
+        1.081,
+        1.338
+      ],
+      "winter_below_summer_share": 0.002,
+      "primary_variant": "typical|heavy-duty frame",
+      "predicted_median_primary": 1.248,
+      "predicted_median_by_variant": {
+        "typical|heavy-duty frame": 1.248,
+        "typical|aeroderivative": 1.269,
+        "typical|frame, fixed pressure ratio": 1.246,
+        "extreme|heavy-duty frame": 1.382,
+        "extreme|aeroderivative": 1.417,
+        "extreme|frame, fixed pressure ratio": 1.379
+      },
+      "predicted_range_all_variants": [
+        1.1,
+        1.54
+      ],
+      "realized_share_of_predicted_uplift_nonflat_median": 1.007,
+      "realized_share_of_predicted_uplift_all_median": 0.0,
+      "station_fit_all_units": {
+        "slope": -0.606,
+        "ci90": [
+          -1.839,
+          0.06
+        ],
+        "spearman": -0.378,
+        "n_stations": 18
+      },
+      "station_fit_nonflat_units": {
+        "slope": -0.886,
+        "ci90": [
+          -1.781,
+          0.452
+        ],
+        "spearman": -0.154,
+        "n_stations": 12
+      },
+      "flat_share_vs_predicted_spearman": 0.506,
+      "predicted_winter_above_nameplate_share": 0.789,
+      "realized_share_vs_nameplate_capped_nonflat_median": 1.02,
+      "flat_units_winter_over_nameplate_median": 1.0,
+      "flat_share_by_size_quartile": {
+        "(0.019, 0.73]": 0.646,
+        "(0.73, 1.8]": 0.983,
+        "(1.8, 2.5]": 0.97,
+        "(2.5, 93.38]": 0.286
+      },
+      "unit_r2_temperature_only": 0.123,
+      "unit_r2_nameplate_capped_temperature": 0.332,
+      "unit_r2_split_flat_vs_temperature": {
+        "total": 0.771,
+        "first": 0.709,
+        "second": 0.062
+      },
+      "km_sensitivity": {
+        "100": {
+          "n_units": 602,
+          "flat_share": 0.694,
+          "realized_share_nonflat_median": 1.007
+        },
+        "150": {
+          "n_units": 815,
+          "flat_share": 0.723,
+          "realized_share_nonflat_median": 1.007
+        },
+        "200": {
+          "n_units": 1071,
+          "flat_share": 0.766,
+          "realized_share_nonflat_median": 1.007
+        }
+      }
+    },
+    "combined_cycle": {
+      "n_units": 903,
+      "n_stations": 28,
+      "mw_summer": 130973,
+      "flat_share": 0.243,
+      "flat_share_mw": 0.173,
+      "reported_median_all": 1.052,
+      "reported_median_nonflat": 1.076,
+      "reported_q10_q90_nonflat": [
+        1.003,
+        1.193
+      ],
+      "winter_below_summer_share": 0.074,
+      "primary_variant": "typical|wet_tower|no floor",
+      "predicted_median_primary": 1.193,
+      "predicted_median_by_variant": {
+        "typical|wet_tower|no floor": 1.193,
+        "typical|wet_tower|choke floor 27 C": 1.18,
+        "typical|dry|no floor": 1.218,
+        "typical|dry|choke floor 27 C": 1.214,
+        "typical|once_through|no floor": 1.198,
+        "typical|once_through|choke floor 27 C": 1.186,
+        "extreme|wet_tower|no floor": 1.278,
+        "extreme|wet_tower|choke floor 27 C": 1.251,
+        "extreme|dry|no floor": 1.312,
+        "extreme|dry|choke floor 27 C": 1.294,
+        "extreme|once_through|no floor": 1.273,
+        "extreme|once_through|choke floor 27 C": 1.256
+      },
+      "predicted_range_all_variants": [
+        1.075,
+        1.455
+      ],
+      "realized_share_of_predicted_uplift_nonflat_median": 0.399,
+      "realized_share_of_predicted_uplift_all_median": 0.3,
+      "station_fit_all_units": {
+        "slope": 0.081,
+        "ci90": [
+          -0.343,
+          0.383
+        ],
+        "spearman": 0.017,
+        "n_stations": 28
+      },
+      "station_fit_nonflat_units": {
+        "slope": 0.183,
+        "ci90": [
+          -0.077,
+          0.471
+        ],
+        "spearman": 0.177,
+        "n_stations": 26
+      },
+      "flat_share_vs_predicted_spearman": 0.079,
+      "predicted_winter_above_nameplate_share": 0.703,
+      "realized_share_vs_nameplate_capped_nonflat_median": 0.666,
+      "flat_units_winter_over_nameplate_median": 0.935,
+      "flat_share_by_size_quartile": {
+        "(0.119, 54.0]": 0.459,
+        "(54.0, 147.0]": 0.266,
+        "(147.0, 192.5]": 0.103,
+        "(192.5, 763.0]": 0.137
+      },
+      "realized_share_vs_choke_floor_nonflat_median": 0.44,
+      "unit_r2_temperature_only": 0.001,
+      "unit_r2_nameplate_capped_temperature": 0.038,
+      "unit_r2_split_flat_vs_temperature": {
+        "total": 0.233,
+        "first": 0.232,
+        "second": 0.001
+      },
+      "km_sensitivity": {
+        "100": {
+          "n_units": 650,
+          "flat_share": 0.26,
+          "realized_share_nonflat_median": 0.434
+        },
+        "150": {
+          "n_units": 903,
+          "flat_share": 0.243,
+          "realized_share_nonflat_median": 0.399
+        },
+        "200": {
+          "n_units": 1057,
+          "flat_share": 0.221,
+          "realized_share_nonflat_median": 0.429
+        }
+      }
+    },
+    "fossil_steam": {
+      "n_units": 202,
+      "n_stations": 25,
+      "mw_summer": 58921,
+      "flat_share": 0.604,
+      "flat_share_mw": 0.544,
+      "reported_median_all": 1.0,
+      "reported_median_nonflat": 1.013,
+      "reported_q10_q90_nonflat": [
+        0.996,
+        1.046
+      ],
+      "winter_below_summer_share": 0.059,
+      "primary_variant": "typical|wet_tower|no floor",
+      "predicted_median_primary": 1.076,
+      "predicted_median_by_variant": {
+        "typical|wet_tower|no floor": 1.076,
+        "typical|wet_tower|choke floor 27 C": 1.028,
+        "typical|dry|no floor": 1.109,
+        "typical|dry|choke floor 27 C": 1.087,
+        "typical|once_through|no floor": 1.063,
+        "typical|once_through|choke floor 27 C": 1.026,
+        "extreme|wet_tower|no floor": 1.117,
+        "extreme|wet_tower|choke floor 27 C": 1.039,
+        "extreme|dry|no floor": 1.165,
+        "extreme|dry|choke floor 27 C": 1.111,
+        "extreme|once_through|no floor": 1.063,
+        "extreme|once_through|choke floor 27 C": 1.026
+      },
+      "predicted_range_all_variants": [
+        1.004,
+        1.203
+      ],
+      "realized_share_of_predicted_uplift_nonflat_median": 0.153,
+      "realized_share_of_predicted_uplift_all_median": 0.0,
+      "station_fit_all_units": {
+        "slope": -0.002,
+        "ci90": [
+          -0.156,
+          0.143
+        ],
+        "spearman": -0.027,
+        "n_stations": 18
+      },
+      "station_fit_nonflat_units": {
+        "slope": -0.058,
+        "ci90": [
+          -0.18,
+          0.082
+        ],
+        "spearman": -0.154,
+        "n_stations": 12
+      },
+      "flat_share_vs_predicted_spearman": 0.179,
+      "predicted_winter_above_nameplate_share": 0.55,
+      "realized_share_vs_nameplate_capped_nonflat_median": 0.19,
+      "flat_units_winter_over_nameplate_median": 0.932,
+      "flat_share_by_size_quartile": {
+        "(0.999, 89.25]": 0.725,
+        "(89.25, 250.0]": 0.608,
+        "(250.0, 486.475]": 0.571,
+        "(486.475, 987.3]": 0.51
+      },
+      "realized_share_vs_choke_floor_nonflat_median": 0.372,
+      "unit_r2_temperature_only": 0.009,
+      "unit_r2_nameplate_capped_temperature": 0.01,
+      "unit_r2_split_flat_vs_temperature": {
+        "total": 0.028,
+        "first": 0.018,
+        "second": 0.01
+      },
+      "km_sensitivity": {
+        "100": {
+          "n_units": 147,
+          "flat_share": 0.605,
+          "realized_share_nonflat_median": 0.125
+        },
+        "150": {
+          "n_units": 202,
+          "flat_share": 0.604,
+          "realized_share_nonflat_median": 0.153
+        },
+        "200": {
+          "n_units": 263,
+          "flat_share": 0.597,
+          "realized_share_nonflat_median": 0.147
+        }
+      }
+    },
+    "nuclear": {
+      "n_units": 74,
+      "n_stations": 12,
+      "mw_summer": 41033,
+      "flat_share": 0.068,
+      "flat_share_mw": 0.084,
+      "reported_median_all": 1.026,
+      "reported_median_nonflat": 1.026,
+      "reported_q10_q90_nonflat": [
+        1.017,
+        1.038
+      ],
+      "winter_below_summer_share": 0.0,
+      "primary_variant": "typical|wet_tower|no floor",
+      "predicted_median_primary": 1.097,
+      "predicted_median_by_variant": {
+        "typical|wet_tower|no floor": 1.097,
+        "typical|wet_tower|choke floor 27 C": 1.036,
+        "typical|dry|no floor": 1.152,
+        "typical|dry|choke floor 27 C": 1.13,
+        "typical|once_through|no floor": 1.083,
+        "typical|once_through|choke floor 27 C": 1.042,
+        "extreme|wet_tower|no floor": 1.137,
+        "extreme|wet_tower|choke floor 27 C": 1.051,
+        "extreme|dry|no floor": 1.194,
+        "extreme|dry|choke floor 27 C": 1.152,
+        "extreme|once_through|no floor": 1.083,
+        "extreme|once_through|choke floor 27 C": 1.042
+      },
+      "predicted_range_all_variants": [
+        1.026,
+        1.275
+      ],
+      "realized_share_of_predicted_uplift_nonflat_median": 0.256,
+      "realized_share_of_predicted_uplift_all_median": 0.256,
+      "station_fit_all_units": {
+        "slope": 0.196,
+        "ci90": [
+          -0.116,
+          0.434
+        ],
+        "spearman": 0.643,
+        "n_stations": 7
+      },
+      "station_fit_nonflat_units": {
+        "slope": 0.241,
+        "ci90": [
+          0.079,
+          0.392
+        ],
+        "spearman": 0.771,
+        "n_stations": 6
+      },
+      "flat_share_vs_predicted_spearman": 0.0,
+      "predicted_winter_above_nameplate_share": 0.676,
+      "realized_share_vs_nameplate_capped_nonflat_median": 0.422,
+      "flat_units_winter_over_nameplate_median": 0.973,
+      "flat_share_by_size_quartile": {
+        "(74.729, 207.61]": 0.0,
+        "(207.61, 486.64]": 0.059,
+        "(486.64, 861.0]": 0.158,
+        "(861.0, 1205.0]": 0.056
+      },
+      "realized_share_vs_choke_floor_nonflat_median": 0.588,
+      "unit_r2_temperature_only": 0.129,
+      "unit_r2_nameplate_capped_temperature": 0.022,
+      "unit_r2_split_flat_vs_temperature": {
+        "total": 0.487,
+        "first": 0.323,
+        "second": 0.163
+      },
+      "km_sensitivity": {
+        "100": {
+          "n_units": 48,
+          "flat_share": 0.104,
+          "realized_share_nonflat_median": 0.255
+        },
+        "150": {
+          "n_units": 74,
+          "flat_share": 0.068,
+          "realized_share_nonflat_median": 0.256
+        },
+        "200": {
+          "n_units": 86,
+          "flat_share": 0.093,
+          "realized_share_nonflat_median": 0.257
+        }
+      }
+    },
+    "control_wind": {
+      "n_units": 260,
+      "n_stations": 21,
+      "mw_summer": 31701,
+      "flat_share": 0.988,
+      "flat_share_mw": 0.996,
+      "reported_median_all": 1.0,
+      "reported_median_nonflat": 0.976,
+      "reported_q10_q90_nonflat": [
+        0.948,
+        2.595
+      ],
+      "winter_below_summer_share": 0.008,
+      "primary_variant": "typical|no thermal model",
+      "predicted_median_primary": 1.0,
+      "predicted_median_by_variant": {
+        "typical|no thermal model": 1.0,
+        "extreme|no thermal model": 1.0
+      },
+      "predicted_range_all_variants": [
+        1.0,
+        1.0
+      ]
+    },
+    "control_solar": {
+      "n_units": 2252,
+      "n_stations": 31,
+      "mw_summer": 54407,
+      "flat_share": 0.925,
+      "flat_share_mw": 0.972,
+      "reported_median_all": 1.0,
+      "reported_median_nonflat": 0.796,
+      "reported_q10_q90_nonflat": [
+        0.5,
+        0.9
+      ],
+      "winter_below_summer_share": 0.074,
+      "primary_variant": "typical|no thermal model",
+      "predicted_median_primary": 1.0,
+      "predicted_median_by_variant": {
+        "typical|no thermal model": 1.0,
+        "extreme|no thermal model": 1.0
+      },
+      "predicted_range_all_variants": [
+        1.0,
+        1.0
+      ]
+    },
+    "control_battery": {
+      "n_units": 259,
+      "n_stations": 23,
+      "mw_summer": 17941,
+      "flat_share": 1.0,
+      "flat_share_mw": 1.0,
+      "reported_median_all": 1.0,
+      "reported_median_nonflat": null,
+      "reported_q10_q90_nonflat": null,
+      "winter_below_summer_share": 0.0,
+      "primary_variant": "typical|no thermal model",
+      "predicted_median_primary": 1.0,
+      "predicted_median_by_variant": {
+        "typical|no thermal model": 1.0,
+        "extreme|no thermal model": 1.0
+      },
+      "predicted_range_all_variants": [
+        1.0,
+        1.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "hypothesis": "temperature explains under half the rating error in all three asset classes",
+  "conductors_ambient_share_max": 0.295,
+  "conductors_second_variable": "wind",
+  "transformers_ambient_share_by_site": {
+    "denver": 0.501,
+    "duluth": 0.594,
+    "helena": 0.529,
+    "houston": 0.295,
+    "phoenix": 0.413,
+    "san_francisco": 0.048
+  },
+  "transformers_design": "120% peak on 0.5 pu base; hottest vs coldest 7-day mean diurnal week; 2 h vs 12 h peak",
+  "transformers_second_variable": "peak duration (through the oil time constant)",
+  "generators_temperature_r2_by_group": {
+    "gas_turbine": 0.008,
+    "oil_turbine": 0.123,
+    "combined_cycle": 0.001,
+    "fossil_steam": 0.009,
+    "nuclear": 0.129
+  },
+  "generators_second_variable": "reporting (identical summer and winter values) and the generator nameplate",
+  "verdict_by_asset": {
+    "conductors": true,
+    "transformers": false,
+    "generators": true
+  },
+  "verdict": "fails"
+}

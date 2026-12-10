@@ -70,7 +70,7 @@ def render() -> str:
     return "\n".join([BEGIN, "", "### Session 1: typical-year weather, seven climates", "",
                       f"Case: {case}. Bracket = reported calms set to 1.03 m/s (low) and 0 m/s (high); "
                       "headroom and variance shares are for the 0 m/s treatment.", "", table, "", *findings, "",
-                      render_actual(), "", render_session3(), "", END])
+                      render_actual(), "", render_session3(), "", render_session4(), "", END])
 
 
 def render_actual() -> str:
@@ -209,6 +209,84 @@ def render_session3() -> str:
     sob = ROOT / "results" / "sensitivity_sobol.json"
     if sob.exists():
         lines.append(render_sobol(json.loads(sob.read_text())))
+    return "\n".join(lines)
+
+
+def render_session4() -> str:
+    h = json.loads((ROOT / "results" / "generation_headline.json").read_text())
+    c = json.loads((ROOT / "results" / "cross_track.json").read_text())
+    gg = h["groups"]
+    gt, cc, nu = gg["gas_turbine"], gg["combined_cycle"], gg["nuclear"]
+    q = list(gt["flat_share_by_size_quartile"].items())
+    lo_cut = f"{float(q[0][0].split(',')[1].strip(' ]')):g}"
+    hi_cut = f"{float(q[-1][0].split(',')[0].strip(' (')):g}"
+
+    def _and(xs):
+        xs = list(xs)
+        return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
+    fit = gt["station_fit_nonflat_units"]
+    ctrl = [gg[k]["flat_share"] for k in ("control_wind", "control_solar", "control_battery")]
+    r2s = c["generators_temperature_r2_by_group"]
+    tx = c["transformers_ambient_share_by_site"]
+    over = {k: v for k, v in tx.items() if v >= 0.5}
+    under = {k: v for k, v in tx.items() if v < 0.5}
+    tn = {**NAMES, **NICE}
+    lines = [
+        "### Session 4: generators, the cross-track test, and thermal inertia", "",
+        f"Generator units come from NREL ReEDS's unit table (built from the EIA-NEMS unit database) and are matched to the "
+        f"nearest of {h['stations']} TMY3 stations within {h['max_km']:.0f} km. Seasons follow EIA's capacity definitions. "
+        f"Predicted ratios use the station's typical summer-afternoon and winter-morning temperatures; the extreme bracket "
+        f"uses the 99th and 1st percentiles.", "",
+        f"16. **Thermodynamics predicts a winter gain the capacity table mostly does not carry.** For {gt['n_units']:,} gas "
+        f"turbines near {gt['n_stations']} stations, an air-standard Brayton model predicts winter capacity a median "
+        f"{pct(gt['predicted_median_primary'] - 1, 0)} above summer ({pct(gt['predicted_range_all_variants'][0] - 1, 0)} to "
+        f"{pct(gt['predicted_range_all_variants'][1] - 1, 0)} across sites, turbine types and the bracket). The table carries a "
+        f"median {pct(gt['reported_median_all'] - 1, 1)}: {pct(gt['flat_share'], 0)} of units ({pct(gt['flat_share_mw'], 0)} of MW) "
+        f"have identical summer and winter values, and the habit falls with size ({pct(q[0][1], 0)} of units at or below "
+        f"{lo_cut} MW are flat, {pct(q[-1][1], 0)} above {hi_cut} MW). Units with different values carry a median "
+        f"{pct(gt['reported_median_nonflat'] - 1, 0)}, {pct(gt['realized_share_of_predicted_uplift_nonflat_median'], 0)} of the "
+        f"predicted gain, and their station medians follow climate at {fit['slope']:.2f} of the physics slope (90% interval "
+        f"{fit['ci90'][0]:.2f} to {fit['ci90'][1]:.2f}, {fit['n_stations']} stations). The generator's nameplate, an electrical "
+        f"rating, is the second limit: thermodynamics alone would push {pct(gt['predicted_winter_above_nameplate_share'], 0)} of "
+        f"units past it in winter, and capping the prediction there raises the realized share to "
+        f"{pct(gt['realized_share_vs_nameplate_capped_nonflat_median'], 0)}. Combined cycles: {pct(cc['flat_share'], 0)} flat, "
+        f"units with different values realize {pct(cc['realized_share_of_predicted_uplift_nonflat_median'], 0)} "
+        f"({pct(cc['realized_share_vs_nameplate_capped_nonflat_median'], 0)} with the nameplate cap). Nuclear units realize "
+        f"{pct(nu['realized_share_of_predicted_uplift_nonflat_median'], 0)} of a Carnot-form prediction and "
+        f"{pct(nu['realized_share_vs_choke_floor_nonflat_median'], 0)} once last-stage choking is represented as a 27 deg C "
+        f"condenser floor; their station medians rank with climate (Spearman {nu['station_fit_nonflat_units']['spearman']:.2f}, "
+        f"{nu['station_fit_nonflat_units']['n_stations']} stations). As a check on reporting habits, wind, solar and battery "
+        f"entries are {pct(min(ctrl), 0)} to {pct(max(ctrl), 0)} flat. Whether identical values are the "
+        f"owner's report or an imputation upstream cannot be told from this table.",
+        f"17. **The pre-stated cross-track test fails, at transformers.** Before any track was built, the project plan said every "
+        f"rating here is written against air temperature but fails on a second variable it ignores, and that the idea survives "
+        f"only if temperature explains under half the rating error in all three asset classes. It holds for conductors "
+        f"(ambient at most {pct(c['conductors_ambient_share_max'], 0)}, wind the rest) and generators (site temperature explains "
+        f"{min(r2s.values()):.3f} to {max(r2s.values()):.2f} of the variance in reported seasonal ratios across five thermal "
+        f"groups; in gas turbines, whether a unit's two values are identical takes a Shapley share of "
+        f"{gt['unit_r2_split_flat_vs_temperature']['first']:.2f}). It fails for transformers: over hottest-vs-coldest week and 2-hour-vs-12-hour peak, the week explains "
+        f"{pct(min(over.values()), 0)} to {pct(max(over.values()), 0)} of log-aging variance at "
+        f"{_and(tn[k] for k in over)}, though only {pct(min(under.values()), 0)} to {pct(max(under.values()), 0)} at "
+        f"{_and(tn[k] for k in under)}. The design ranges set these shares; a narrower duration range would raise them.",
+    ]
+    tr = json.loads((ROOT / "results" / "transient_headline.json").read_text())
+    ps, pa = tr["pessimistic_static"], tr["pessimistic_aar"]
+    ex = tr["pessimistic_aar_over_static_degree_hours"]
+    drop = [ps["peak_c_steady_max"] - ps["peak_c_transient_max"], pa["peak_c_steady_max"] - pa["peak_c_transient_max"]]
+    lines.append(
+        f"18. **Thermal inertia trims steady-state overheating, and trims AAR's least.** Marching the conductor minute by minute "
+        f"through the same hourly weather and current (Drake's heat capacity about 1,245 J per m per K from its geometry, varied "
+        f"plus or minus 20%), the time actually spent above 75 deg C at the pessimistic end is "
+        f"{_r(ps['time_over_ratio_transient_to_steady'], 0)} of the steady-state count for the static rule and "
+        f"{_r(pa['time_over_ratio_transient_to_steady'], 0)} for AAR ({_r(ps['time_over_ratio_across_heat_capacity'], 0)} and "
+        f"{_r(pa['time_over_ratio_across_heat_capacity'], 0)} across the heat-capacity range), degree-hours fall to "
+        f"{_r(ps['degree_hours_ratio'], 0)} and {_r(pa['degree_hours_ratio'], 0)}, and the hottest moment drops "
+        f"{min(drop):.1f} to {max(drop):.1f} deg C. The conductor's heat capacity absorbs more of static's overshoot than "
+        f"AAR's. At the {ex['n_exposed']} "
+        f"site-years with at least {ex['exposed_min_static_degree_hours']:.0f} static degree-hours per line-year, AAR's "
+        f"degree-hours over static's rise from {ex['steady_exposed'][0]:.2f} to {ex['steady_exposed'][1]:.2f} times in steady state "
+        f"to {ex['transient_exposed'][0]:.2f} to {ex['transient_exposed'][1]:.2f} times. Weather is still held constant within "
+        f"each hour, since no open sub-hourly record reached this workspace.")
     return "\n".join(lines)
 
 

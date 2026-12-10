@@ -1,0 +1,160 @@
+"""Session 4: generator seasonal capacity (track 5) and the cross-track hypothesis."""
+
+import hashlib
+import json
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import pytest
+
+from ratinggap import generation as g
+
+ROOT = Path(__file__).resolve().parents[1]
+RES = ROOT / "results"
+K0 = g.K0
+
+
+# ---------- physics invariants ----------
+
+@pytest.mark.parametrize("gt", [g.FRAME, g.AERO, g.FRAME_FIXED_PI])
+def test_gas_turbine_is_one_at_iso_and_falls_with_heat(gt):
+    assert float(g.gas_turbine_power(gt, g.T_ISO)) == pytest.approx(1.0)
+    p = g.gas_turbine_power(gt, K0 + np.arange(-20, 46, 1.0))
+    assert np.all(np.diff(p) < 0)
+    slope = float(g.gas_turbine_power(gt, K0 + 16) - g.gas_turbine_power(gt, K0 + 14)) / 2
+    assert -0.009 < slope < -0.005  # 0.5 to 0.9 % per K, the usual textbook band
+
+
+def test_combined_cycle_steam_share_and_identity():
+    m, far, w_c, w_t, t4 = g._gt_state(g.FRAME, g.T_ISO)
+    p_gt = m * ((1 + far) * w_t - w_c)
+    tc = K0 + 40.0
+    total = g.combined_cycle_power(g.FRAME, g.T_ISO, tc, tc) * 1.0
+    assert total == pytest.approx(1.0)
+    f = g._steam_carnot_fraction(g.FRAME, tc)
+    q = m * (1 + far) * g.CP_GAS * (t4 - g.T_STACK)
+    p_st = q * f * (1 - tc / g._log_mean(t4, g.T_STACK))
+    assert p_st / (p_st + p_gt) == pytest.approx(1 / 3)
+    assert 0 < f < 1
+
+
+def test_ratios_are_one_when_seasons_match():
+    for t in (-10.0, 15.0, 35.0):
+        assert float(g.gas_turbine_power(g.FRAME, K0 + t) / g.gas_turbine_power(g.FRAME, K0 + t)) == 1.0
+        tc = g.condenser_temp_k("wet_tower", t, t - 5, t)
+        assert float(g.steam_power(tc, g.TM_FOSSIL_K) / g.steam_power(tc, g.TM_FOSSIL_K)) == 1.0
+
+
+def test_condenser_rules():
+    assert float(g.condenser_temp_k("wet_tower", 30, 20, 25)) == pytest.approx(K0 + 35)
+    assert float(g.condenser_temp_k("dry", 30, 20, 25)) == pytest.approx(K0 + 55)
+    assert float(g.condenser_temp_k("once_through", 30, 20, -5)) == pytest.approx(K0 + 14)
+    with pytest.raises(ValueError):
+        g.condenser_temp_k("pond", 30, 20, 25)
+    assert g.steam_power(K0 + 20, g.TM_NUCLEAR_K) > g.steam_power(K0 + 40, g.TM_NUCLEAR_K)
+
+
+# ---------- data integrity ----------
+
+def test_units_file_matches_source_record_and_rule():
+    src = (ROOT / "data" / "generators" / "SOURCE.txt").read_text()
+    sha = hashlib.sha256((ROOT / "data" / "generators" / "units.csv.gz").read_bytes()).hexdigest()
+    assert sha in src
+    u = pd.read_csv(ROOT / "data" / "generators" / "units.csv.gz")
+    assert "PA" not in set(u.state)
+    assert "plant_name" not in u.columns
+    assert u.unit_key.is_unique
+
+
+def test_climate_stations():
+    c = pd.read_csv(ROOT / "data" / "climate" / "tmy3_seasons.csv")
+    assert len(c) == 32 and "PA" not in set(c.state)
+    assert (c.t_s_hot >= c.t_s_typ).all() and (c.t_w_cold <= c.t_w_typ).all()
+    assert (c.twb_s_typ <= c.t_s_typ).all()
+
+
+# ---------- pinned results ----------
+
+def test_generation_pinned():
+    h = json.loads((RES / "generation_headline.json").read_text())["groups"]
+    gt = h["gas_turbine"]
+    assert gt["n_units"] > 1000 and gt["n_stations"] >= 30
+    assert 0.4 < gt["flat_share"] < 0.55 and gt["flat_share_mw"] < 0.25
+    assert gt["predicted_median_primary"] > gt["reported_median_nonflat"] > gt["reported_median_all"] > 1.0
+    assert gt["realized_share_vs_nameplate_capped_nonflat_median"] > gt["realized_share_of_predicted_uplift_nonflat_median"]
+    assert gt["station_fit_nonflat_units"]["ci90"][0] > 0  # unflat turbines do track climate
+    sizes = list(gt["flat_share_by_size_quartile"].values())
+    assert sizes[0] > 0.9 and sizes[-1] < 0.2  # flat reporting is a small-unit habit
+    for k in ("control_wind", "control_solar", "control_battery"):
+        assert h[k]["flat_share"] > 0.9
+    for k in ("gas_turbine", "combined_cycle", "fossil_steam"):
+        assert h[k]["unit_r2_temperature_only"] < 0.05
+    nu = h["nuclear"]
+    assert nu["realized_share_vs_choke_floor_nonflat_median"] > nu["realized_share_of_predicted_uplift_nonflat_median"]
+
+
+def test_station_medians_not_units_carry_the_climate_test():
+    u = pd.read_csv(RES / "generation_units.csv.gz")
+    d = u[u.group == "gas_turbine"]
+    assert d.groupby("station").pred.nunique().max() == 1  # predictions vary only by station
+
+
+def test_cross_track_verdict():
+    c = json.loads((RES / "cross_track.json").read_text())
+    assert c["verdict_by_asset"]["conductors"] and c["verdict_by_asset"]["generators"]
+    assert not c["verdict_by_asset"]["transformers"]  # the pre-stated hypothesis fails here, and the README says so
+    assert c["verdict"] == "fails"
+
+
+# ---------- conductor thermal inertia ----------
+
+def test_blocks_merge_and_pad():
+    from ratinggap import transient as tr
+    ex = np.zeros(20, bool)
+    ex[[3, 4, 6, 15]] = True
+    assert tr.blocks(ex) == [(2, 9), (14, 18)]
+    assert tr.blocks(np.zeros(5, bool)) == []
+
+
+def test_drake_heat_capacity_from_geometry():
+    from ratinggap.assets import DRAKE_HEAT_CAPACITY as hc
+    total = hc.aluminium_kg_per_m + hc.steel_kg_per_m
+    assert 1.55 < total < 1.70  # 26/7 Drake weighs about 1.63 kg/m
+    assert 1150 < hc.per_metre(20.0) < 1350 and hc.per_metre(75.0) > hc.per_metre(20.0)
+
+
+def _houston_hours(n, start=4000):
+    from ratinggap import physics, weather
+    from ratinggap.assets import DRAKE
+    from ratinggap.static_error import _hourly_inputs
+    site = {s.site_id: s for s in weather.load_manifest(which=None)}["houston"]
+    meta, df = weather.load_site(site)
+    span = physics.make_span(DRAKE, 0.5, 0.5, meta["latitude"], meta["longitude"], meta["elevation_m"], 0.0)
+    wind, wdir = _hourly_inputs(df, span, 0.0, "perpendicular")
+    sl = slice(start, start + n)
+    return span, df.time_utc.to_numpy()[sl], df.ambient_c.to_numpy(float)[sl], wind[sl], wdir[sl], df.ghi_wm2.to_numpy(float)[sl]
+
+
+def test_transient_converges_to_steady_state_and_respects_heat_capacity():
+    from ratinggap import physics, transient as tr
+    from ratinggap.assets import DRAKE_HEAT_CAPACITY as hc
+    span, t, amb, w, d, ghi = _houston_hours(1)
+    t, amb, w, d, ghi = (np.repeat(x, 6) for x in (t, amb, w, d, ghi))  # one hour's weather held for six hours
+    m = physics.thermal_model(span, t[:1], amb[:1], w[:1], d[:1], ghi_wm2=ghi[:1])
+    ss = float(np.asarray(m.compute_conductor_temperature(np.array([1200.0]), min_temperature=amb[:1],
+                                                           max_temperature=500, tolerance=0.01))[0])
+    r = tr.simulate_block(span, t, amb, w, d, ghi, np.full((6, 2), 1200.0), [amb[0], amb[0]], hc, [1.0, 3.0], 500.0)
+    assert r["peak_c"][0] == pytest.approx(ss, abs=0.2)       # settles on the steady state
+    assert r["peak_c"][1] <= r["peak_c"][0] + 1e-9            # more heat capacity never runs hotter from cold
+
+
+def test_transient_pinned():
+    p = RES / "transient_headline.json"
+    if not p.exists():
+        pytest.skip("run scripts/run_transient.py")
+    h = json.loads(p.read_text())
+    for k in ("pessimistic_static", "pessimistic_aar"):
+        lo, hi = h[k]["degree_hours_ratio"]
+        assert hi <= 1.0  # inertia only trims overheating when weather and current are held per hour
+        assert h[k]["peak_c_transient_max"] <= h[k]["peak_c_steady_max"] + 0.5

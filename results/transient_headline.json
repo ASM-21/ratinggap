@@ -1,0 +1,172 @@
+{
+  "case": "consequence layer at 1.2 x static demand peak; Drake heat capacity 1245 J/m/K at 20 C, scaled (0.8, 1.0, 1.2); 60 s steps",
+  "flagged_excluded": [
+    "austin_tx"
+  ],
+  "pessimistic_static": {
+    "n_site_years": 7,
+    "time_over_ratio_transient_to_steady": [
+      0.18,
+      0.73
+    ],
+    "time_over_ratio_across_heat_capacity": [
+      0.05,
+      0.78
+    ],
+    "hours_touching_ratio": [
+      0.8,
+      1.56
+    ],
+    "degree_hours_ratio": [
+      0.06,
+      0.6
+    ],
+    "peak_c_steady_max": 95.8,
+    "peak_c_transient_max": 94.4
+  },
+  "pessimistic_aar": {
+    "n_site_years": 7,
+    "time_over_ratio_transient_to_steady": [
+      0.4,
+      0.76
+    ],
+    "time_over_ratio_across_heat_capacity": [
+      0.28,
+      0.81
+    ],
+    "hours_touching_ratio": [
+      1.0,
+      1.6
+    ],
+    "degree_hours_ratio": [
+      0.19,
+      0.66
+    ],
+    "peak_c_steady_max": 100.6,
+    "peak_c_transient_max": 100.1
+  },
+  "pessimistic_aar_over_static_degree_hours": {
+    "steady": [
+      1.0,
+      2.51
+    ],
+    "transient": [
+      1.0,
+      10.25
+    ],
+    "exposed_min_static_degree_hours": 100.0,
+    "steady_exposed": [
+      1.28,
+      1.78
+    ],
+    "transient_exposed": [
+      1.35,
+      1.96
+    ],
+    "n_exposed": 4,
+    "per_site_year": {
+      "houston_TMY3": [
+        1.28,
+        1.35
+      ],
+      "orlando_TMY3": [
+        1.47,
+        1.87
+      ],
+      "orlando_fl_2016": [
+        1.49,
+        1.62
+      ],
+      "orlando_fl_2017": [
+        1.78,
+        1.96
+      ],
+      "san_francisco_TMY3": [
+        1.0,
+        1.0
+      ],
+      "berkeley_ca_2016": [
+        1.29,
+        1.65
+      ],
+      "berkeley_ca_2017": [
+        2.51,
+        10.25
+      ]
+    }
+  },
+  "optimistic_static": {
+    "n_site_years": 4,
+    "time_over_ratio_transient_to_steady": [
+      0.22,
+      0.5
+    ],
+    "time_over_ratio_across_heat_capacity": [
+      0.1,
+      0.61
+    ],
+    "hours_touching_ratio": [
+      0.75,
+      1.56
+    ],
+    "degree_hours_ratio": [
+      0.1,
+      0.32
+    ],
+    "peak_c_steady_max": 83.8,
+    "peak_c_transient_max": 83.1
+  },
+  "optimistic_aar": {
+    "n_site_years": 4,
+    "time_over_ratio_transient_to_steady": [
+      0.46,
+      0.65
+    ],
+    "time_over_ratio_across_heat_capacity": [
+      0.37,
+      0.73
+    ],
+    "hours_touching_ratio": [
+      1.28,
+      1.57
+    ],
+    "degree_hours_ratio": [
+      0.4,
+      0.49
+    ],
+    "peak_c_steady_max": 93.0,
+    "peak_c_transient_max": 91.6
+  },
+  "optimistic_aar_over_static_degree_hours": {
+    "steady": [
+      2.46,
+      18.6
+    ],
+    "transient": [
+      3.24,
+      71.43
+    ],
+    "exposed_min_static_degree_hours": 100.0,
+    "steady_exposed": null,
+    "transient_exposed": null,
+    "n_exposed": 0,
+    "per_site_year": {
+      "houston_TMY3": [
+        2.46,
+        3.24
+      ],
+      "orlando_TMY3": [
+        5.74,
+        9.23
+      ],
+      "orlando_fl_2016": [
+        18.6,
+        71.43
+      ],
+      "orlando_fl_2017": [
+        4.06,
+        6.48
+      ]
+    }
+  }
+}

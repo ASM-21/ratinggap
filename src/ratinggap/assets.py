@@ -76,3 +76,33 @@ NREL_69KV_CLASS = ConductorSpec(
 )
 
 CONDUCTORS = {"drake": DRAKE, "nrel_69kv": NREL_69KV_CLASS}
+
+
+@dataclass(frozen=True)
+class HeatCapacity:
+    """Per-metre masses and specific heats for transient runs: c(T) = c20 (1 + beta (T - 20))."""
+    aluminium_kg_per_m: float
+    steel_kg_per_m: float
+    aluminium_c20_j_per_kg_k: float = 897.0
+    aluminium_beta_per_k: float = 3.8e-4
+    steel_c20_j_per_kg_k: float = 481.0
+    steel_beta_per_k: float = 1.0e-4
+    source: str = ""
+
+    def per_metre(self, temperature_c):
+        dt = temperature_c - 20.0
+        return (self.aluminium_kg_per_m * self.aluminium_c20_j_per_kg_k * (1 + self.aluminium_beta_per_k * dt)
+                + self.steel_kg_per_m * self.steel_c20_j_per_kg_k * (1 + self.steel_beta_per_k * dt))
+
+
+_KCMIL_M2 = 0.506707e-6  # one kcmil in square metres, by definition of the circular mil
+DRAKE_HEAT_CAPACITY = HeatCapacity(
+    aluminium_kg_per_m=795 * _KCMIL_M2 * 2703.0 * 1.02,
+    steel_kg_per_m=7 * 3.141592653589793 / 4 * (DRAKE.core_diameter_m / 3) ** 2 * 7780.0 * 1.006,
+    source=(
+        "Masses from geometry: 795 kcmil of aluminium (2703 kg/m3) and seven steel strands filling the 10.4 mm core "
+        "(7780 kg/m3), with stranding lay factors 1.02 and 1.006 (assumptions). Total about 1.63 kg/m. Specific heats are "
+        "handbook values for aluminium and steel near 20 C with linear temperature coefficients; the transient run varies "
+        "total heat capacity by plus or minus 20%."
+    ),
+)
