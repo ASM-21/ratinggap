@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ratinggap"
-version = "0.2.0"
+version = "0.3.0"
 description = "How wrong static thermal ratings of grid hardware are, in which direction, and which assumption carries the error"
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.10"
 authors = [{ name = "Andrew Morrissey" }]
-keywords = ["dynamic line rating", "ambient-adjusted rating", "IEEE 738", "CIGRE 601", "conductor ampacity", "heat transfer", "transmission"]
+keywords = ["dynamic line rating", "ambient-adjusted rating", "IEEE 738", "CIGRE 601", "conductor ampacity", "heat transfer", "transmission", "FERC Order 881", "transformer aging", "IEEE C57.91", "Sobol sensitivity"]
 dependencies = [
   "numpy>=1.24",
   "pandas>=2.0",
@@ -20,6 +20,8 @@ dependencies = [
 [project.optional-dependencies]
 test = ["pytest>=7"]
 extract = ["h5py>=3.8"]  # only for scripts/extract_nsrdb.py
+transformer = ["transformer-thermal-model==0.7.0"]  # MPL-2.0, IEC cross-check in scripts/run_transformer.py
+sensitivity = ["SALib==1.6.0"]  # MIT, scripts/run_sensitivity.py
 
 [project.urls]
 Repository = "https://github.com/ASM-21/ratinggap"

@@ -35,4 +35,15 @@ This product includes third-party material under its own licence:
    Project 2, energy meter data from the ASHRAE Great Energy Predictor III competition.
    Sci Data 7, 368. https://doi.org/10.1038/s41597-020-00712-x
 
+6. data/carboncast/load_temp_2020_2021.csv.gz: hourly in-region generation (summed across fuels)
+   and aggregated regional weather for ERCO, FPL and CISO, 2020-2021, extracted from
+   carbonfirst/CarbonCast (https://github.com/carbonfirst/CarbonCast) at commit
+   12d6989beb30d2d1a48ea8ef8c0c83745d4dac9d. Apache-2.0, see LICENSES/CarbonCast-Apache-2.0.md.
+   CarbonCast compiled the generation from the EIA hourly grid monitor and the weather from the
+   GFS forecast archive. Extraction: scripts/extract_carboncast.py; source file hashes in
+   data/carboncast/SOURCE.txt.
+
 Runtime dependency linerate (Statnett SF, MIT licence) is installed from PyPI, not vendored.
+Optional extras install transformer-thermal-model (Alliander N.V. and contributors, MPL-2.0),
+used only as a cross-check in scripts/run_transformer.py, and SALib (MIT), used only in
+scripts/run_sensitivity.py. Neither is vendored or modified.

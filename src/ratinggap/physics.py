@@ -51,8 +51,12 @@ def kasten_czeplak_ghi(clear_ghi, oktas):
     return np.asarray(clear_ghi, dtype=float) * (1 - 0.75 * (n / 8.0) ** 3.4)
 
 
-class MeasuredSolarIEEE738(IEEE738):
-    """IEEE 738 with solar heating from measured GHI or a fixed intensity."""
+class _MeasuredSolar:
+    """Solar input from measured GHI or a fixed intensity, identical across standards.
+
+    The clear-sky intensity on the conductor always comes from IEEE 738's sun-angle model,
+    so that switching to CIGRE 601 changes convection and radiation only, not solar input.
+    """
 
     def __init__(self, span, weather, time, ghi_wm2=None, fixed_intensity_wm2=None):
         super().__init__(span, weather, time)
@@ -60,6 +64,7 @@ class MeasuredSolarIEEE738(IEEE738):
             raise ValueError("give exactly one of ghi_wm2 or fixed_intensity_wm2")
         self._ghi = None if ghi_wm2 is None else np.asarray(ghi_wm2, dtype=float)
         self._fixed = fixed_intensity_wm2
+        self._ieee_geometry = IEEE738(span, weather, time) if self._ghi is not None else None
 
     def sin_solar_altitude(self):
         return sin_solar_altitude(self.span.latitude, self.span.longitude, self.time)
@@ -67,7 +72,7 @@ class MeasuredSolarIEEE738(IEEE738):
     def compute_global_radiation_intensity(self):
         if self._fixed is not None:
             return np.asarray(self._fixed, dtype=float)
-        clear_on_conductor = np.asarray(super().compute_global_radiation_intensity(), dtype=float)
+        clear_on_conductor = np.asarray(self._ieee_geometry.compute_global_radiation_intensity(), dtype=float)
         sun_up = self.sin_solar_altitude() > SUN_UP_SIN_ALT
         ghi_clear = ieee_clear_sky_ghi(self.span.latitude, self.span.longitude,
                                        self.span.conductor_altitude, self.time)
@@ -75,6 +80,17 @@ class MeasuredSolarIEEE738(IEEE738):
             k = np.where(ghi_clear > 1.0, self._ghi / ghi_clear, 0.0)
         k = np.clip(k, 0.0, MAX_CLEARNESS)
         return np.where(sun_up, np.clip(clear_on_conductor, 0, None) * k, 0.0)
+
+
+class MeasuredSolarIEEE738(_MeasuredSolar, IEEE738):
+    """IEEE 738 with solar heating from measured GHI or a fixed intensity."""
+
+
+class MeasuredSolarCigre601(_MeasuredSolar, Cigre601):
+    """CIGRE TB 601 convection and radiation with the same solar input as MeasuredSolarIEEE738."""
+
+
+MODELS = {"ieee": MeasuredSolarIEEE738, "cigre": MeasuredSolarCigre601}
 
 
 def make_span(spec: ConductorSpec, eps: float, alpha: float, lat: float, lon: float,
@@ -88,20 +104,34 @@ def make_span(spec: ConductorSpec, eps: float, alpha: float, lat: float, lon: fl
     return linerate.Span(conductor=spec.to_linerate(eps, alpha), start_tower=a, end_tower=b, num_conductors=1)
 
 
-def ampacity(span, time, ambient_c, wind_ms, wind_dir_rad, tmax_c, ghi_wm2=None,
-             fixed_intensity_wm2=None, tolerance_a=0.01):
+def thermal_model(span, time, ambient_c, wind_ms, wind_dir_rad, ghi_wm2=None,
+                  fixed_intensity_wm2=None, standard="ieee"):
     w = linerate.Weather(air_temperature=ambient_c, wind_direction=wind_dir_rad,
                          wind_speed=wind_ms, ground_albedo=0.1)
-    m = MeasuredSolarIEEE738(span, w, time, ghi_wm2=ghi_wm2, fixed_intensity_wm2=fixed_intensity_wm2)
+    return MODELS[standard](span, w, time, ghi_wm2=ghi_wm2, fixed_intensity_wm2=fixed_intensity_wm2)
+
+
+def ampacity(span, time, ambient_c, wind_ms, wind_dir_rad, tmax_c, ghi_wm2=None,
+             fixed_intensity_wm2=None, tolerance_a=0.01, standard="ieee"):
+    m = thermal_model(span, time, ambient_c, wind_ms, wind_dir_rad, ghi_wm2, fixed_intensity_wm2, standard)
     return np.asarray(m.compute_steady_state_ampacity(tmax_c, tolerance=tolerance_a), dtype=float)
 
 
-def static_ampacity(span, tmax_c, tolerance_a=0.01):
+def conductor_temperature(span, time, ambient_c, wind_ms, wind_dir_rad, current_a, ghi_wm2=None,
+                          fixed_intensity_wm2=None, standard="ieee"):
+    """Steady-state conductor temperature carrying `current_a` [deg C]."""
+    m = thermal_model(span, time, ambient_c, wind_ms, wind_dir_rad, ghi_wm2, fixed_intensity_wm2, standard)
+    # bracket from ambient upward: below ambient the IEEE natural-convection term is undefined
+    return np.asarray(m.compute_conductor_temperature(current_a, min_temperature=ambient_c, max_temperature=500.0,
+                                                      tolerance=0.05), dtype=float)
+
+
+def static_ampacity(span, tmax_c, tolerance_a=0.01, standard="ieee"):
     """Book rating: 40 C, 0.61 m/s perpendicular, 1000 W/m2 on the conductor."""
     perpendicular = np.radians(np.degrees(span.conductor_azimuth) + STATIC_ATTACK_DEG)
     return float(ampacity(span, np.datetime64("2017-07-01T12:00"), STATIC_AMBIENT_C, STATIC_WIND_MS,
                           perpendicular, tmax_c, fixed_intensity_wm2=STATIC_SOLAR_WM2,
-                          tolerance_a=tolerance_a))
+                          tolerance_a=tolerance_a, standard=standard))
 
 
 def cigre601_ampacity(span, time, ambient_c, wind_ms, wind_dir_rad, tmax_c, tolerance_a=0.01):

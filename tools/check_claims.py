@@ -31,8 +31,14 @@ REQUIRED = [
     "CC BY-SA 4.0",
     "log-law",
     "cannot separate",
+    "perfect ambient forecast",
+    "controlled experiment",
+    "set after seeing",
+    "not any line's actual flow",
+    "never saw",
 ]
-FORBIDDEN_CLAIMS = ["proves", "for the first time", "novel finding", "we discovered", "always unsafe", "never unsafe"]
+FORBIDDEN_CLAIMS = ["proves", "for the first time", "novel finding", "we discovered", "always unsafe", "never unsafe",
+                    "validated against measured", "measured conductor temperatures show"]
 # Assembled from parts so this file does not trip its own scan.
 EMPLOYER_MARKERS = ["P" + "PL", "Penn" + "sylvania", "internal " + "use only", "confid" + "ential"]
 SCAN_SUFFIXES = {".md", ".py", ".toml", ".cff", ".yml", ".yaml", ".txt", ".csv", ".json"}

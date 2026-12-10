@@ -1,0 +1,269 @@
+{
+  "case": "Drake 75 C, e = a = 0.5, 4 azimuths; demand follows a fitted temperature-driven load shape and peaks at the stated multiple of the static rating",
+  "load_model_r2": {
+    "ERCO": 0.8623,
+    "FPL": 0.9077,
+    "CISO": 0.7662
+  },
+  "flagged_excluded": [
+    "austin_tx"
+  ],
+  "pessimistic": {
+    "static_peak1_exceed_hours": [
+      0.0,
+      47.2
+    ],
+    "static_peak1_coincidence_factor": [
+      0.0,
+      0.208
+    ],
+    "static_peak12_exceed_hours": [
+      0.8,
+      137.4
+    ],
+    "aar_peak12_exceed_hours": [
+      0.8,
+      162.8
+    ],
+    "aar_peak12_coincidence_factor": [
+      0.001,
+      0.109
+    ],
+    "unloaded_unsafe_ratio_aar_over_static": [
+      5.6,
+      358.9
+    ],
+    "exceed_hours_ratio_aar_over_static_peak12": [
+      1.0,
+      1.24
+    ],
+    "degree_hours_ratio_aar_over_static_peak12": [
+      1.0,
+      2.51
+    ],
+    "aar_peak12_max_temp_c": 100.6,
+    "static_peak12_max_temp_c": 95.8,
+    "aar_uplift_all": [
+      0.322,
+      0.438
+    ],
+    "aar_uplift_peak": [
+      0.124,
+      0.274
+    ],
+    "dlr_uplift_peak": [
+      0.585,
+      1.184
+    ],
+    "aar_capture_peak": [
+      0.163,
+      0.252
+    ]
+  },
+  "peak_hours_pessimistic": {
+    "houston_TMY3": {
+      "aar_uplift_all": 0.352,
+      "aar_uplift_peak": 0.126,
+      "dlr_uplift_all": 0.843,
+      "dlr_uplift_peak": 0.653,
+      "aar_capture_peak": 0.172,
+      "aar_unsafe_share_peak": 0.0611
+    },
+    "austin_tx_2016": {
+      "aar_uplift_all": 0.339,
+      "aar_uplift_peak": 0.103,
+      "dlr_uplift_all": 0.457,
+      "dlr_uplift_peak": 0.347,
+      "aar_capture_peak": 0.176,
+      "aar_unsafe_share_peak": 0.3881
+    },
+    "austin_tx_2017": {
+      "aar_uplift_all": 0.334,
+      "aar_uplift_peak": 0.091,
+      "dlr_uplift_all": 0.475,
+      "dlr_uplift_peak": 0.262,
+      "aar_capture_peak": 0.155,
+      "aar_unsafe_share_peak": 0.4497
+    },
+    "orlando_TMY3": {
+      "aar_uplift_all": 0.335,
+      "aar_uplift_peak": 0.153,
+      "dlr_uplift_all": 0.853,
+      "dlr_uplift_peak": 0.803,
+      "aar_capture_peak": 0.185,
+      "aar_unsafe_share_peak": 0.024
+    },
+    "orlando_fl_2016": {
+      "aar_uplift_all": 0.322,
+      "aar_uplift_peak": 0.124,
+      "dlr_uplift_all": 0.773,
+      "dlr_uplift_peak": 0.585,
+      "aar_capture_peak": 0.163,
+      "aar_unsafe_share_peak": 0.1716
+    },
+    "orlando_fl_2017": {
+      "aar_uplift_all": 0.323,
+      "aar_uplift_peak": 0.133,
+      "dlr_uplift_all": 0.772,
+      "dlr_uplift_peak": 0.654,
+      "aar_capture_peak": 0.166,
+      "aar_unsafe_share_peak": 0.1524
+    },
+    "san_francisco_TMY3": {
+      "aar_uplift_all": 0.438,
+      "aar_uplift_peak": 0.274,
+      "dlr_uplift_all": 1.105,
+      "dlr_uplift_peak": 1.184,
+      "aar_capture_peak": 0.227,
+      "aar_unsafe_share_peak": 0.0245
+    },
+    "berkeley_ca_2016": {
+      "aar_uplift_all": 0.421,
+      "aar_uplift_peak": 0.262,
+      "dlr_uplift_all": 0.966,
+      "dlr_uplift_peak": 1.043,
+      "aar_capture_peak": 0.246,
+      "aar_unsafe_share_peak": 0.0267
+    },
+    "berkeley_ca_2017": {
+      "aar_uplift_all": 0.424,
+      "aar_uplift_peak": 0.244,
+      "dlr_uplift_all": 0.958,
+      "dlr_uplift_peak": 0.919,
+      "aar_capture_peak": 0.252,
+      "aar_unsafe_share_peak": 0.0605
+    }
+  },
+  "optimistic": {
+    "static_peak1_exceed_hours": [
+      0.0,
+      0.8
+    ],
+    "static_peak1_coincidence_factor": [
+      0.0,
+      0.3
+    ],
+    "static_peak12_exceed_hours": [
+      0.0,
+      2.2
+    ],
+    "aar_peak12_exceed_hours": [
+      0.0,
+      6.2
+    ],
+    "aar_peak12_coincidence_factor": [
+      0.0,
+      0.024
+    ],
+    "unloaded_unsafe_ratio_aar_over_static": [
+      69.9,
+      171.4
+    ],
+    "exceed_hours_ratio_aar_over_static_peak12": [
+      2.44,
+      6.25
+    ],
+    "degree_hours_ratio_aar_over_static_peak12": [
+      2.46,
+      18.6
+    ],
+    "aar_peak12_max_temp_c": 93.0,
+    "static_peak12_max_temp_c": 83.8,
+    "aar_uplift_all": [
+      0.322,
+      0.438
+    ],
+    "aar_uplift_peak": [
+      0.124,
+      0.274
+    ],
+    "dlr_uplift_peak": [
+      0.673,
+      1.192
+    ],
+    "aar_capture_peak": [
+      0.179,
+      0.257
+    ]
+  },
+  "peak_hours_optimistic": {
+    "houston_TMY3": {
+      "aar_uplift_all": 0.352,
+      "aar_uplift_peak": 0.126,
+      "dlr_uplift_all": 0.897,
+      "dlr_uplift_peak": 0.673,
+      "aar_capture_peak": 0.184,
+      "aar_unsafe_share_peak": 0.02
+    },
+    "austin_tx_2016": {
+      "aar_uplift_all": 0.339,
+      "aar_uplift_peak": 0.103,
+      "dlr_uplift_all": 0.753,
+      "dlr_uplift_peak": 0.601,
+      "aar_capture_peak": 0.17,
+      "aar_unsafe_share_peak": 0.0102
+    },
+    "austin_tx_2017": {
+      "aar_uplift_all": 0.334,
+      "aar_uplift_peak": 0.091,
+      "dlr_uplift_all": 0.762,
+      "dlr_uplift_peak": 0.572,
+      "aar_capture_peak": 0.158,
+      "aar_unsafe_share_peak": 0.0109
+    },
+    "orlando_TMY3": {
+      "aar_uplift_all": 0.335,
+      "aar_uplift_peak": 0.153,
+      "dlr_uplift_all": 0.891,
+      "dlr_uplift_peak": 0.809,
+      "aar_capture_peak": 0.188,
+      "aar_unsafe_share_peak": 0.0103
+    },
+    "orlando_fl_2016": {
+      "aar_uplift_all": 0.322,
+      "aar_uplift_peak": 0.124,
+      "dlr_uplift_all": 0.845,
+      "dlr_uplift_peak": 0.683,
+      "aar_capture_peak": 0.18,
+      "aar_unsafe_share_peak": 0.0131
+    },
+    "orlando_fl_2017": {
+      "aar_uplift_all": 0.323,
+      "aar_uplift_peak": 0.133,
+      "dlr_uplift_all": 0.851,
+      "dlr_uplift_peak": 0.74,
+      "aar_capture_peak": 0.179,
+      "aar_unsafe_share_peak": 0.0108
+    },
+    "san_francisco_TMY3": {
+      "aar_uplift_all": 0.438,
+      "aar_uplift_peak": 0.274,
+      "dlr_uplift_all": 1.149,
+      "dlr_uplift_peak": 1.192,
+      "aar_capture_peak": 0.23,
+      "aar_unsafe_share_peak": 0.0086
+    },
+    "berkeley_ca_2016": {
+      "aar_uplift_all": 0.421,
+      "aar_uplift_peak": 0.262,
+      "dlr_uplift_all": 1.031,
+      "dlr_uplift_peak": 1.055,
+      "aar_capture_peak": 0.248,
+      "aar_unsafe_share_peak": 0.004
+    },
+    "berkeley_ca_2017": {
+      "aar_uplift_all": 0.424,
+      "aar_uplift_peak": 0.244,
+      "dlr_uplift_all": 1.028,
+      "dlr_uplift_peak": 0.946,
+      "aar_capture_peak": 0.257,
+      "aar_unsafe_share_peak": 0.0103
+    }
+  },
+  "flagged_pessimistic_peak12_exceed_hours": {
+    "austin_tx_2016_aar": 313.1,
+    "austin_tx_2016_static": 245.1,
+    "austin_tx_2017_aar": 312.3,
+    "austin_tx_2017_static": 251.9
+  }
+}

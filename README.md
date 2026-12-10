@@ -2,7 +2,7 @@
 
 How wrong are static thermal ratings on grid hardware, in which direction, and which assumption carries the error?
 
-A thermal rating is mostly an assumption about the surrounding air. This repo tests that claim with heat-transfer models and public weather data, starting with overhead line conductors. Session 1 built the shared layer and the first slice of the two-way static-error track on seven US climates. Session 2 tests that slice against actual-year station and reanalysis weather.
+A thermal rating is mostly an assumption about the surrounding air. This repo tests that claim with heat-transfer models and public weather data, starting with overhead line conductors. Session 1 built the shared layer and the first slice of the two-way static-error track on seven US climates. Session 2 tests that slice against actual-year station and reanalysis weather. Session 3 asks what the gap costs: how ambient-adjusted ratings (FERC Order 881) fare against weather-true ratings, whether unsafe hours ever meet enough load to overheat a line, how the same question looks for distribution transformer insulation, whether a cheap weather statistic predicts the result at stations it was not tuned on, and which of the analyst's own choices moves the answer most.
 
 > **Independence.** This is an independent personal project, not affiliated with, reviewed by, or endorsed by any employer, and not produced on employer time or systems. It uses public data and synthetic models only. It contains no non-public, proprietary, customer, or utility-internal data, and it does not evaluate any specific utility's or grid operator's ratings.
 
@@ -48,6 +48,17 @@ Same rating case. Station data (NOAA ISD via Building Data Genome 2) adds a seco
 8. **Reanalysis gives point values, and wind height alone moves them about twofold.** NSRDB 2017 wind corrected to 10 m gives 0.07% (Sioux Falls SD) to 0.75% (Goodwin Creek MS); at its native 2 m the same sites give 0.13% to 1.25%.
 9. **Wind still carries the error.** Wind explains at least 79% of error variance in every actual-year case; ambient at most 23%. Replacing modeled cloudy-sky solar with clear sky moves any station result by at most 0.40 percentage points of line-hours.
 
+### Session 3: ambient-adjusted ratings, load, transformers, and an out-of-sample test
+
+Same conductor case unless stated. AAR follows FERC Order 881: hourly ambient with a perfect forecast, 0.61 m/s perpendicular wind, full sun by day and none at night. Station-years where more than 10% of hours report wind without a direction (Austin, 29% of hours) are reported apart; that rule was set after seeing them.
+
+10. **AAR trades a rare static error for a common one.** AAR lifts the rating a mean 29% to 55% above static, claiming 34% to 53% of the weather-true gain (34% to 48% without exceeding the weather-true rating). It keeps the wind assumption and drops the two margins that were hiding it, 40 deg C air and full sun at night, so its rating exceeds the weather-true rating in 3.4% to 23.4% of line-hours at the pessimistic end and 1.2% to 11.7% at the optimistic end, against 0.04% to 7.17% for the static rule (median 26 times as often). Reanalysis wind, which has no calm reports, gives 4.3% to 11.7%. 46% to 81% of AAR-unsafe line-hours fall at night, against 50% of all hours. Austin's missing directions push it to 50% to 52% at the pessimistic end.
+11. **Most of that risk lands on lightly loaded hours.** Take a line whose demand follows a heat-driven load shape (fitted on 2020-21 balancing-area data, R-squared 0.77 to 0.91) and peaks 20% above the static rating. Only 0.1% to 10.9% of AAR-unsafe hours carry enough current to overheat it. Serving that demand on AAR instead of capping it at static gives 1.00 to 1.24 times the static rule's overheated hours at the pessimistic end (1 to 163 hours per line-year), but they run hotter: up to 2.5 times the degree-hours above 75 deg C and a peak of 101 deg C against 96 deg C. At the optimistic end AAR overheats at most 6 hours per line-year.
+12. **AAR headroom is thinnest when demand needs it.** Averaged over all hours AAR adds 32% to 44% to the static rating; in the top 5% of demand hours it adds 12% to 27%, while the weather-true rating sits 58% to 118% above static in those same hours. AAR claims 16% to 25% of the peak-hour headroom.
+13. **Transformer nameplates hide a seasonal gap measured in aging, not amps (controlled experiment).** A 65 deg C-rise distribution transformer model (IEEE C57.91 Clause 7 exponential equations, own implementation) carrying the same 120% two-hour evening peak on a 50% base ages its insulation 2.8 (San Francisco) to 181 (Duluth) times faster in the hottest week than the coldest week of the same TMY3 file. A winter peak can reach 1.32 to 1.70 per unit before it ages insulation as much as that summer peak. Stretching the peak from 2 to 12 hours, closer to a long heating-season peak, multiplies winter aging 51 to 78 times and summer aging 21 to 51 times (more in winter at every site), cutting the seasonal ratio to 2.2 to 82. Varying the rise split, loss ratio and oil time constant moves the 2-hour ratio within 2.6 to 208. Alliander's IEC 60076-7 model (MPL-2.0) on the same inputs agrees on peak hot spot within 2.6 deg C and on daily aging within a factor of 1.02 to 1.26; minute by minute the two differ by up to 14 deg C in the first minutes after a load step, where the two standards' winding dynamics and time stepping differ.
+14. **A weather-file count ranks unseen stations, but cannot set their level.** The share of hours with reported wind at or below 2.0 m/s and air at or above 25 deg C, times 0.23, was chosen by leave-one-out error on the seven TMY3 sites and then frozen. On 18 station-years it never saw, its Spearman rank correlation with the modeled pessimistic unsafe share is 0.85 (one-sided permutation p = 0.00005), and 0.74 (p = 0.007) on the 11 more than 200 km from any training site. Calm share alone ranks them at 0.62 and mean air temperature at 0.76. Levels do not transfer: the screen predicts a median 0.57 times the station result and 2.8 times the reanalysis result, so the wind data source sets the level.
+15. **The analyst's calm choice outweighs every other modelling choice at station sites.** Six choices were varied together and ranked by Sobol total-order index (256 base samples, Saltelli design, 2048 runs per site): at Tempe 2017 the value given to a reported calm has a total index of 0.88 (plus or minus 0.21) and surface emissivity and absorptivity 0.16, and the unsafe share runs 0.07% to 9.22% across the choices; at Orlando 2016 the value given to a reported calm has a total index of 0.96 (plus or minus 0.38) and surface emissivity and absorptivity 0.30, and the unsafe share runs 0.00% to 7.43% across the choices. At the reanalysis site (Goodwin Creek MS 2017), which has no calm reports or missing directions, those two indices are 0.000 and 0.000, as they must be, and surface emissivity and absorptivity (0.67) and roughness length (0.30) take over, the latter because its 2 m wind has to be carried to conductor height. The choice of standard never exceeds 0.02.
+
 <!-- findings:end -->
 
 Variance shares are covariance shares of a Shapley decomposition, so they sum to 100% across wind, ambient and solar; a factor can exceed 100% when another factor moves against it.
@@ -63,6 +74,11 @@ For every hour of a typical year, every site and four line orientations (0, 45, 
 - **Actual-year station weather:** NOAA ISD hourly data for 2016 and 2017 near Tempe, Orlando, Austin, Minneapolis and Berkeley, extracted from Building Data Genome 2 (`scripts/extract_bdg2.py`, CC BY-SA 4.0). The source has no irradiance, so GHI comes from reported cloud cover with the Kasten and Czeplak (1980) model applied to IEEE 738's clear-sky flux; hours with no cloud report are treated as clear. Gaps up to 3 hours are interpolated. Non-calm hours with no reported direction get their own bracket: parallel to the line at the pessimistic end, perpendicular at the optimistic end.
 - **Actual-year reanalysis weather:** NSRDB 2017 at eight SURFRAD locations, 30-minute, from NREL/rex test data (`scripts/extract_nsrdb.py`). Its wind is MERRA-2 at 2 m with no calm reports; it is run raw and corrected to 10 m with a neutral log-law profile (roughness length 0.03 m).
 - **Conductors:** Drake 795 kcmil ACSR with the IEEE 738 Annex B inputs, and NREL's 69 kV representative conductor (`src/ratinggap/assets.py`, every property with its source).
+- **Ambient-adjusted ratings (session 3):** the Order 881 rule as written into 18 CFR 35.28(b)(12): the hour's ambient temperature (a perfect forecast, the most favourable case for AAR), no solar heating at night, and the static wind assumption kept (`src/ratinggap/aar.py`).
+- **Load (session 3):** a temperature-driven hourly load shape, hour-by-daytype dummies plus cooling and heating degree terms on the hour and the trailing 24 hours, fitted to 2020-21 hourly in-region generation and regional weather for ERCOT, FPL and CAISO as compiled by CarbonCast from the EIA hourly grid monitor and the GFS forecast archive (`src/ratinggap/load_shape.py`). It is then driven by each weather file's own temperature and scaled so demand peaks once a year at 1.0 or 1.2 times the static rating. Conductor temperature in exceeded hours is solved in steady state (`src/ratinggap/consequence.py`).
+- **Transformers (session 3):** the IEEE C57.91 Clause 7 exponential top-oil and hot-spot equations as restated openly by Staszewski and Rebizant (Energies, 2025, CC BY 4.0), with the IEEE aging acceleration factor referenced to 110 deg C, implemented from those equations (`src/ratinggap/transformer.py`). Design days are the hottest and coldest 7-day mean diurnal cycles of each TMY3 file; Alliander's IEC 60076-7 model is the cross-check.
+- **Screen (session 3):** a one-parameter count of low-wind, warm hours, chosen by leave-one-out error on the seven TMY3 sites and scored once on 18 station-years (`src/ratinggap/screen.py`).
+- **Sensitivity (session 3):** Sobol indices from a Saltelli design over six analyst choices varied together, using SALib (`src/ratinggap/sensitivity.py`).
 
 ## Scope conditions
 
@@ -72,14 +88,18 @@ These results hold only under the following conditions, each of which the falsif
 - Airport wind is used at its 10 m measurement height and is not height-corrected to conductor height; only the 2 m reanalysis wind is log-law corrected, and the roughness length is an assumption.
 - Station GHI is modeled from cloud cover, not measured; station sites assume sea-level air because the source carries no elevation (static and hourly ratings share it). NSRDB temperatures have 1 deg C resolution.
 - Two actual years at five metros and one reanalysis year at eight locations; no year-to-year climate trend is claimed.
-- IEEE 738 convection only. In calm air CIGRE TB 601 rates Drake about 11% lower (`tests/test_physics.py`), so the choice of standard moves the unsafe share; not yet quantified.
+- IEEE 738 convection in the headline cases. In calm air CIGRE TB 601 rates Drake about 11% lower (`tests/test_physics.py`); the Sobol run (finding 15) varies the standard alongside the other choices.
 - Steady state at hourly averages; no conductor thermal inertia and no within-hour wind variability.
 - Material limit of 75 deg C only. Clearance-limited temperatures are not yet checked.
 - The static rating uses the same emissivity and absorptivity as the hourly rating; surface aging is a separate axis.
+- AAR assumes a perfect ambient forecast. Real forecasts add error, and owners may add a margin for it; neither is modeled, so finding 10 is the AAR rule itself, not any owner's implementation of it.
+- The load shape is a balancing-area generation proxy driven by single-station temperature, not any line's actual flow. Lines are assumed to be loaded in proportion to that shape, which is the case most favourable to coincidence. Exceedance hours are steady-state; a conductor's thermal time constant would trim short overshoots.
+- The transformer track is a controlled experiment on synthetic design days with a stylised block peak, not measured loads. The 55/25 K rise split, loss ratio 5 and time constants are stated assumptions, varied in `scripts/run_transformer.py`; the Clause 7 equations are a simplification the standard itself describes.
+- The screen is tuned on seven sites. Two of the five station metros (Tempe, Berkeley) and two of the eight reanalysis sites (Golden, Table Mountain) sit within 60 km of a training site, which is why the score for sites more than 200 km away is reported separately.
 
 ## Prior art
 
-NREL's 2024 national study (Brown et al., preliminary) rated about 52,000 US lines hourly for 2007 to 2013 on modeled WIND Toolkit and NSRDB weather, and INL reports (2023, 2024) measured how often ambient-adjusted ratings exceeded weather-true ratings on western lines. This repo replicates the static-vs-hourly comparison on open station weather and adds the explicit unsafe-hour share by climate, the calm bracket, and the driver decomposition.
+NREL's 2024 national study (Brown et al., preliminary) rated about 52,000 US lines hourly for 2007 to 2013 on modeled WIND Toolkit and NSRDB weather, and INL reports (2023, 2024) measured how often ambient-adjusted ratings exceeded weather-true ratings on western lines. This repo replicates the static-vs-hourly comparison on open station weather and adds the explicit unsafe-hour share by climate, the calm bracket, and the driver decomposition. Session 3's AAR result restates the INL direction of travel on open data; what it adds is the load coincidence, the peak-hour headroom, and the night split. Transformer aging under seasonal ambient is textbook material (the Clause 7 model exists to compute it); the contribution here is the like-for-like seasonal ratio and its erosion with peak duration on open weather.
 
 ## Why you can trust the numbers
 
@@ -87,6 +107,8 @@ NREL's 2024 national study (Brown et al., preliminary) rated about 52,000 US lin
 - Three independent implementations (linerate IEEE 738, linerate CIGRE 601, NREL's `physics.py` vendored under BSD-3) agree within 4% at static conditions, and the calm-air IEEE vs CIGRE gap is pinned.
 - The Shapley terms sum to the total to 1e-12, and all-static inputs reproduce the static rating.
 - Every headline value is recomputed from the raw weather files by `tests/test_static_error.py` and `tests/test_actual_year.py` and must match `results/headline.json` and `results/actual_year_headline.json`.
+- Session 3 adds identity and invariant tests (`tests/test_session3.py`): AAR equals the static rating at 40 deg C in daylight, the transformer model returns 110 deg C and unit aging at rated load and 30 deg C, the top-oil rise reaches 63.2% after one time constant, the screen recovers a planted rule, and a half-loaded line exceeds only when the weather-true rating falls below half the static rating.
+- The transformer model is checked against an independent implementation of a different standard (Alliander's IEC 60076-7 code), and the screen is scored on data it never saw, with a permutation test and a far-site subset.
 - Extracted data files are pinned by SHA-256 in `src/ratinggap/weather.py`, and the extraction scripts verify the source files' hashes.
 - `tools/check_claims.py` fails the build if the findings block drifts from `results/`, if the independence statement or scope conditions are removed, or if the prose overclaims.
 
@@ -96,6 +118,11 @@ NREL's 2024 national study (Brown et al., preliminary) rated about 52,000 US lin
 pip install -e '.[test]'
 python scripts/run_static_error.py      # about 2.5 minutes, writes results/
 python scripts/run_actual_year.py       # about 4 minutes
+python scripts/run_aar.py               # about 4 minutes
+python scripts/run_consequence.py       # about 30 seconds
+pip install -e '.[transformer]' && python scripts/run_transformer.py   # seconds; the extra is the IEC cross-check
+python scripts/run_screen.py            # seconds; needs the two runs above it in results/
+pip install -e '.[sensitivity]' && python scripts/run_sensitivity.py 256   # about 30 minutes
 python tools/findings.py --write        # regenerates the findings block
 python -m pytest -q
 python tools/check_claims.py
@@ -103,4 +130,4 @@ python tools/check_claims.py
 
 ## Licence
 
-Code: Apache-2.0, Copyright 2026 Andrew Morrissey. Vendored NREL weather files and code keep their BSD-3-Clause licences. The Building Data Genome 2 extract in `data/bdg2/` keeps its CC BY-SA 4.0 licence, so redistributed derivatives of that file must stay CC BY-SA. See `NOTICE` and `LICENSES/`.
+Code: Apache-2.0, Copyright 2026 Andrew Morrissey. Vendored NREL weather files and code keep their BSD-3-Clause licences. The Building Data Genome 2 extract in `data/bdg2/` keeps its CC BY-SA 4.0 licence, so redistributed derivatives of that file must stay CC BY-SA. The CarbonCast extract in `data/carboncast/` is Apache-2.0. The optional extras install Alliander's transformer-thermal-model (MPL-2.0) and SALib (MIT) from PyPI; neither is vendored. See `NOTICE` and `LICENSES/`.

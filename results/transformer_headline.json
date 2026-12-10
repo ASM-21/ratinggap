@@ -1,0 +1,75 @@
+{
+  "design": "0.5 pu base, one daily peak from 17:00, hottest vs coldest 7-day mean diurnal ambient at the same TMY3 site, 5-day spin-up, 5-minute steps",
+  "season_ratio_120pct_2h": {
+    "phoenix": 28.3,
+    "houston": 15.2,
+    "denver": 71.5,
+    "duluth": 181.4,
+    "helena": 92.0,
+    "san_francisco": 2.8
+  },
+  "season_ratio_120pct_12h": {
+    "phoenix": 15.1,
+    "houston": 8.7,
+    "denver": 21.1,
+    "duluth": 81.6,
+    "helena": 31.1,
+    "san_francisco": 2.2
+  },
+  "winter_peak_equal_to_summer_120pct_2h": {
+    "phoenix": 1.587,
+    "houston": 1.512,
+    "denver": 1.648,
+    "duluth": 1.704,
+    "helena": 1.66,
+    "san_francisco": 1.32
+  },
+  "cold_aging_multiplier_2h_to_12h_at_120pct": {
+    "phoenix": 50.7,
+    "houston": 58.3,
+    "denver": 71.2,
+    "duluth": 78.4,
+    "helena": 73.2,
+    "san_francisco": 63.2
+  },
+  "hot_aging_multiplier_2h_to_12h_at_120pct": {
+    "phoenix": 27.0,
+    "houston": 33.4,
+    "denver": 21.0,
+    "duluth": 35.3,
+    "helena": 24.8,
+    "san_francisco": 51.1
+  },
+  "season_ratio_120pct_2h_across_variants": {
+    "denver": [
+      61.5,
+      78.4
+    ],
+    "duluth": [
+      147.1,
+      207.8
+    ],
+    "helena": [
+      77.1,
+      103.1
+    ],
+    "houston": [
+      13.7,
+      16.3
+    ],
+    "phoenix": [
+      25.0,
+      30.6
+    ],
+    "san_francisco": [
+      2.6,
+      2.9
+    ]
+  },
+  "iec_cross_check_max_peak_hot_spot_diff_c": 2.61,
+  "iec_cross_check_max_pointwise_diff_c": 14.0,
+  "iec_cross_check_aging_ratio_range": [
+    1.017,
+    1.265
+  ]
+}

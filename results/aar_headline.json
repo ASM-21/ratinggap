@@ -1,0 +1,120 @@
+{
+  "case": "Drake 75 C, emissivity = absorptivity = 0.5, 4 azimuths pooled; AAR = hourly ambient (perfect forecast), 0.61 m/s perpendicular, 1000 W/m2 by day and 0 at night",
+  "n_cases": 42,
+  "flag_rule": "station-years with more than 10% of hours reporting wind without a direction are reported separately (rule set after seeing the result)",
+  "flagged": {
+    "austin_tx_2016": 0.2913,
+    "austin_tx_2017": 0.2947
+  },
+  "flagged_aar_unsafe_pessimistic": {
+    "austin_tx_2016": 0.5246,
+    "austin_tx_2017": 0.4969
+  },
+  "nominal_capture_range": [
+    0.3439,
+    0.5296
+  ],
+  "safe_capture_range": [
+    0.3407,
+    0.4826
+  ],
+  "mean_aar_uplift_range": [
+    0.2854,
+    0.5472
+  ],
+  "mean_dlr_uplift_range": [
+    0.6298,
+    1.3295
+  ],
+  "aar_unsafe_pessimistic_range": [
+    0.0337,
+    0.2341
+  ],
+  "aar_unsafe_optimistic_range": [
+    0.0121,
+    0.1167
+  ],
+  "by_source": {
+    "tmy3": {
+      "aar_unsafe_pessimistic": [
+        0.0337,
+        0.209
+      ],
+      "aar_unsafe_optimistic": [
+        0.0121,
+        0.0493
+      ],
+      "static_unsafe_pessimistic": [
+        0.0007,
+        0.0225
+      ]
+    },
+    "bdg2": {
+      "aar_unsafe_pessimistic": [
+        0.0992,
+        0.2341
+      ],
+      "aar_unsafe_optimistic": [
+        0.018,
+        0.0334
+      ],
+      "static_unsafe_pessimistic": [
+        0.0004,
+        0.0717
+      ]
+    },
+    "nsrdb": {
+      "aar_unsafe_pessimistic": [
+        0.0433,
+        0.1167
+      ],
+      "aar_unsafe_optimistic": [
+        0.0433,
+        0.1167
+      ],
+      "static_unsafe_pessimistic": [
+        0.0007,
+        0.0075
+      ]
+    }
+  },
+  "aar_over_static_unsafe_ratio_median_pessimistic": 26.49,
+  "aar_over_static_unsafe_ratio_range_pessimistic": [
+    3.26,
+    358.93
+  ],
+  "night_share_of_aar_unsafe_median": 0.697,
+  "night_share_of_aar_unsafe_range": [
+    0.463,
+    0.8057
+  ],
+  "night_share_of_hours_median": 0.5,
+  "calm_share_of_aar_unsafe_pessimistic_range": [
+    0.5782,
+    0.8147
+  ],
+  "median_overrating_when_unsafe_pessimistic_range": [
+    0.0731,
+    0.2643
+  ],
+  "nsrdb_aar_unsafe": {
+    "desert_rock_nv": 0.1024,
+    "golden_co": 0.0979,
+    "table_mountain_co": 0.1167,
+    "fort_peck_mt": 0.0477,
+    "lamont_ok": 0.0495,
+    "sioux_falls_sd": 0.0433,
+    "goodwin_creek_ms": 0.1032,
+    "bondville_il": 0.0575
+  },
+  "nsrdb_night_share": {
+    "desert_rock_nv": 0.7548,
+    "golden_co": 0.7384,
+    "table_mountain_co": 0.7477,
+    "fort_peck_mt": 0.68,
+    "lamont_ok": 0.73,
+    "sioux_falls_sd": 0.7384,
+    "goodwin_creek_ms": 0.6959,
+    "bondville_il": 0.6823
+  }
+}

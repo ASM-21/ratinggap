@@ -70,7 +70,7 @@ def render() -> str:
     return "\n".join([BEGIN, "", "### Session 1: typical-year weather, seven climates", "",
                       f"Case: {case}. Bracket = reported calms set to 1.03 m/s (low) and 0 m/s (high); "
                       "headroom and variance shares are for the 0 m/s treatment.", "", table, "", *findings, "",
-                      render_actual(), "", END])
+                      render_actual(), "", render_session3(), "", END])
 
 
 def render_actual() -> str:
@@ -125,6 +125,118 @@ def render_actual() -> str:
         f"points of line-hours.",
     ]
     return "\n".join(lines)
+
+
+def _r(pair, nd=1, scale=100.0, unit="%"):
+    lo, hi = f"{scale * pair[0]:.{nd}f}{unit}", f"{scale * pair[1]:.{nd}f}{unit}"
+    return lo if lo == hi else f"{lo} to {hi}"
+
+
+def render_session3() -> str:
+    a = json.loads((ROOT / "results" / "aar_headline.json").read_text())
+    c = json.loads((ROOT / "results" / "consequence_headline.json").read_text())
+    x = json.loads((ROOT / "results" / "transformer_headline.json").read_text())
+    s = json.loads((ROOT / "results" / "screen.json").read_text())
+    cp, co = c["pessimistic"], c["optimistic"]
+    bs = a["by_source"]
+    flag_unk = min(a["flagged"].values()), max(a["flagged"].values())
+    flag_unsafe = min(a["flagged_aar_unsafe_pessimistic"].values()), max(a["flagged_aar_unsafe_pessimistic"].values())
+    static_all = [min(v["static_unsafe_pessimistic"][0] for v in bs.values()), max(v["static_unsafe_pessimistic"][1] for v in bs.values())]
+    tn = {**NAMES, **NICE}
+    ratio2, ratio12, eq = x["season_ratio_120pct_2h"], x["season_ratio_120pct_12h"], x["winter_peak_equal_to_summer_120pct_2h"]
+    dc, dh = x["cold_aging_multiplier_2h_to_12h_at_120pct"], x["hot_aging_multiplier_2h_to_12h_at_120pct"]
+    hi_r, lo_r = max(ratio2, key=ratio2.get), min(ratio2, key=ratio2.get)
+    var = x["season_ratio_120pct_2h_across_variants"]
+    sc = s["screen"]
+    lines = [
+        "### Session 3: ambient-adjusted ratings, load, transformers, and an out-of-sample test", "",
+        "Same conductor case unless stated. AAR follows FERC Order 881: hourly ambient with a perfect forecast, "
+        "0.61 m/s perpendicular wind, full sun by day and none at night. Station-years where more than 10% of hours "
+        f"report wind without a direction (Austin, {_r(flag_unk, 0)} of hours) are reported apart; "
+        "that rule was set after seeing them.", "",
+        f"10. **AAR trades a rare static error for a common one.** AAR lifts the rating a mean {_r(a['mean_aar_uplift_range'], 0)} "
+        f"above static, claiming {_r(a['nominal_capture_range'], 0)} of the weather-true gain ({_r(a['safe_capture_range'], 0)} "
+        f"without exceeding the weather-true rating). It keeps the wind assumption and drops the two margins that were "
+        f"hiding it, 40 deg C air and full sun at night, so its rating exceeds the weather-true rating in "
+        f"{_r(a['aar_unsafe_pessimistic_range'])} of line-hours at the pessimistic end and {_r(a['aar_unsafe_optimistic_range'])} "
+        f"at the optimistic end, against {_r(static_all, 2)} for the static rule (median {a['aar_over_static_unsafe_ratio_median_pessimistic']:.0f} "
+        f"times as often). Reanalysis wind, which has no calm reports, gives {_r(bs['nsrdb']['aar_unsafe_pessimistic'])}. "
+        f"{_r(a['night_share_of_aar_unsafe_range'], 0)} of AAR-unsafe line-hours fall at night, against "
+        f"{pct(a['night_share_of_hours_median'], 0)} of all hours. Austin's missing directions push it to "
+        f"{_r(flag_unsafe, 0)} at the pessimistic end.",
+        f"11. **Most of that risk lands on lightly loaded hours.** Take a line whose demand follows a heat-driven load shape "
+        f"(fitted on 2020-21 balancing-area data, R-squared {min(c['load_model_r2'].values()):.2f} to "
+        f"{max(c['load_model_r2'].values()):.2f}) and peaks 20% above the static rating. Only "
+        f"{_r(cp['aar_peak12_coincidence_factor'])} of AAR-unsafe hours carry enough current to overheat it. "
+        f"Serving that demand on AAR instead of capping it at static gives "
+        f"{cp['exceed_hours_ratio_aar_over_static_peak12'][0]:.2f} to {cp['exceed_hours_ratio_aar_over_static_peak12'][1]:.2f} "
+        f"times the static rule's overheated hours at the pessimistic end ({cp['aar_peak12_exceed_hours'][0]:.0f} to "
+        f"{cp['aar_peak12_exceed_hours'][1]:.0f} hours per line-year), but they run hotter: up to "
+        f"{cp['degree_hours_ratio_aar_over_static_peak12'][1]:.1f} times the degree-hours above 75 deg C and a peak of "
+        f"{cp['aar_peak12_max_temp_c']:.0f} deg C against {cp['static_peak12_max_temp_c']:.0f} deg C. At the optimistic end "
+        f"AAR overheats at most {co['aar_peak12_exceed_hours'][1]:.0f} hours per line-year.",
+        f"12. **AAR headroom is thinnest when demand needs it.** Averaged over all hours AAR adds "
+        f"{_r(cp['aar_uplift_all'], 0)} to the static rating; in the top 5% of demand hours it adds {_r(cp['aar_uplift_peak'], 0)}, "
+        f"while the weather-true rating sits {_r(cp['dlr_uplift_peak'], 0)} above static in those same hours. AAR claims "
+        f"{_r(cp['aar_capture_peak'], 0)} of the peak-hour headroom.",
+        f"13. **Transformer nameplates hide a seasonal gap measured in aging, not amps (controlled experiment).** A 65 deg C-rise "
+        f"distribution transformer model (IEEE C57.91 Clause 7 exponential equations, own implementation) carrying the same "
+        f"120% two-hour evening peak on a 50% base ages its insulation {ratio2[lo_r]:.1f} ({tn[lo_r]}) to {ratio2[hi_r]:.0f} "
+        f"({tn[hi_r]}) times faster in the hottest week than the coldest week of the same TMY3 file. A winter peak can reach "
+        f"{min(eq.values()):.2f} to {max(eq.values()):.2f} per unit before it ages insulation as much as that summer peak. "
+        f"Stretching the peak from 2 to 12 hours, closer to a long heating-season peak, multiplies winter aging "
+        f"{min(dc.values()):.0f} to {max(dc.values()):.0f} times and summer aging {min(dh.values()):.0f} to "
+        f"{max(dh.values()):.0f} times (more in winter at every site), cutting the "
+        f"seasonal ratio to {min(ratio12.values()):.1f} to {max(ratio12.values()):.0f}. Varying the rise split, loss ratio and oil "
+        f"time constant moves the 2-hour ratio within {min(v[0] for v in var.values()):.1f} to {max(v[1] for v in var.values()):.0f}. "
+        f"Alliander's IEC 60076-7 model (MPL-2.0) on the same inputs agrees on peak hot spot within "
+        f"{x['iec_cross_check_max_peak_hot_spot_diff_c']:.1f} deg C and on daily aging within a factor of "
+        f"{x['iec_cross_check_aging_ratio_range'][0]:.2f} to {x['iec_cross_check_aging_ratio_range'][1]:.2f}; minute by minute "
+        f"the two differ by up to {x['iec_cross_check_max_pointwise_diff_c']:.0f} deg C in the first minutes after a load step, "
+        f"where the two standards' winding dynamics and time stepping differ.",
+        f"14. **A weather-file count ranks unseen stations, but cannot set their level.** The share of hours with reported wind "
+        f"at or below {sc['w0_ms']:.1f} m/s and air at or above {sc['t0_c']:.0f} deg C, times {sc['slope']:.2f}, was chosen by "
+        f"leave-one-out error on the seven TMY3 sites and then frozen. On {s['holdout_all']['n']} station-years it never saw, its "
+        f"Spearman rank correlation with the modeled pessimistic unsafe share is {s['holdout_all']['spearman']:.2f} (one-sided "
+        f"permutation p = {s['holdout_all']['permutation_p_one_sided']:.5f}), and {s['holdout_far']['spearman']:.2f} "
+        f"(p = {s['holdout_far']['permutation_p_one_sided']:.3f}) on the {s['holdout_far']['n']} more than "
+        f"{s['holdout_far']['km_threshold']:.0f} km from any training site. Calm share alone ranks them at "
+        f"{s['baseline_calm_share_all']['spearman']:.2f} and mean air temperature at {s['baseline_mean_ambient_spearman_all']:.2f}. "
+        f"Levels do not transfer: the screen predicts a median {s['holdout_bdg2']['median_pred_over_truth']:.2f} times the "
+        f"station result and {s['holdout_nsrdb']['median_pred_over_truth']:.1f} times the reanalysis result, so the wind data "
+        f"source sets the level.",
+    ]
+    sob = ROOT / "results" / "sensitivity_sobol.json"
+    if sob.exists():
+        lines.append(render_sobol(json.loads(sob.read_text())))
+    return "\n".join(lines)
+
+
+def render_sobol(d: dict) -> str:
+    label = {"calm_ms": "the value given to a reported calm", "unknown_attack_deg": "the angle given to wind with no direction",
+             "cond_height_m": "conductor height", "log10_z0": "roughness length", "eps_alpha": "surface emissivity and absorptivity",
+             "standard": "IEEE 738 vs CIGRE TB 601"}
+    site_name = {"tempe_az_2017": "Tempe 2017", "orlando_fl_2016": "Orlando 2016", "goodwin_creek_ms_2017": "Goodwin Creek MS 2017"}
+    station = [k for k in d["sites"] if k != "goodwin_creek_ms_2017"]
+    parts = []
+    for k in station:
+        v = d["sites"][k]
+        st = v["ST"]
+        ranked = sorted(st, key=st.get, reverse=True)
+        parts.append(f"at {site_name[k]} {label[ranked[0]]} has a total index of {st[ranked[0]]:.2f} "
+                     f"(plus or minus {v['ST_conf'][ranked[0]]:.2f}) and {label[ranked[1]]} {st[ranked[1]]:.2f}, and the "
+                     f"unsafe share runs {pct(v['unsafe_min'])} to {pct(v['unsafe_max'])} across the choices")
+    g = d["sites"]["goodwin_creek_ms_2017"]
+    gst = g["ST"]
+    gr = [k for k in sorted(gst, key=gst.get, reverse=True) if k not in ("calm_ms", "unknown_attack_deg")]
+    std_max = max(v["ST"]["standard"] for v in d["sites"].values())
+    return (f"15. **The analyst's calm choice outweighs every other modelling choice at station sites.** Six choices were "
+            f"varied together and ranked by Sobol total-order index ({d['N']} base samples, Saltelli design, "
+            f"{d['sites'][station[0]]['n_runs']} runs per site): " + "; ".join(parts) + ". At the reanalysis site "
+            f"(Goodwin Creek MS 2017), which has no calm reports or missing directions, those two indices are "
+            f"{abs(gst['calm_ms']):.3f} and {abs(gst['unknown_attack_deg']):.3f}, as they must be, and "
+            f"{label[gr[0]]} ({gst[gr[0]]:.2f}) and {label[gr[1]]} ({gst[gr[1]]:.2f}) take over, the latter because its 2 m "
+            f"wind has to be carried to conductor height. The choice of standard never exceeds {std_max:.2f}.")
 
 
 def replace_block(text: str, block: str) -> str:

@@ -1,0 +1,185 @@
+{
+  "screen": {
+    "w0_ms": 2.0,
+    "t0_c": 25.0,
+    "slope": 0.2317,
+    "train_loo_mae": 0.0018,
+    "train_n": 7
+  },
+  "holdout_all": {
+    "n": 18,
+    "spearman": 0.847,
+    "mae": 0.0064,
+    "max_abs_err": 0.0199,
+    "top_quartile_hit_rate": 1.0,
+    "median_pred_over_truth": 0.79,
+    "permutation_p_one_sided": 5e-05
+  },
+  "holdout_far": {
+    "n": 11,
+    "spearman": 0.736,
+    "mae": 0.0063,
+    "max_abs_err": 0.0156,
+    "top_quartile_hit_rate": 1.0,
+    "median_pred_over_truth": 0.83,
+    "permutation_p_one_sided": 0.00715,
+    "km_threshold": 200.0,
+    "keys": [
+      "bdg2:orlando_fl:2016",
+      "bdg2:orlando_fl:2017",
+      "bdg2:austin_tx:2016",
+      "bdg2:austin_tx:2017",
+      "bdg2:minneapolis_mn:2016",
+      "bdg2:minneapolis_mn:2017",
+      "nsrdb:desert_rock_nv:2017",
+      "nsrdb:fort_peck_mt:2017",
+      "nsrdb:sioux_falls_sd:2017",
+      "nsrdb:goodwin_creek_ms:2017",
+      "nsrdb:bondville_il:2017"
+    ]
+  },
+  "holdout_bdg2": {
+    "n": 10,
+    "spearman": 0.964,
+    "mae": 0.0072,
+    "max_abs_err": 0.0199,
+    "top_quartile_hit_rate": 0.5,
+    "median_pred_over_truth": 0.57
+  },
+  "holdout_nsrdb": {
+    "n": 8,
+    "spearman": 0.929,
+    "mae": 0.0055,
+    "max_abs_err": 0.0156,
+    "top_quartile_hit_rate": 1.0,
+    "median_pred_over_truth": 2.79
+  },
+  "baseline_calm_share_all": {
+    "n": 18,
+    "spearman": 0.622,
+    "mae": 0.0092,
+    "max_abs_err": 0.0348,
+    "top_quartile_hit_rate": 1.0,
+    "median_pred_over_truth": 0.22
+  },
+  "baseline_mean_ambient_spearman_all": 0.756,
+  "per_station_year": {
+    "bdg2:tempe_az:2016": {
+      "truth": 0.0443,
+      "screen": 0.0244,
+      "km_to_nearest_training_site": 6
+    },
+    "bdg2:tempe_az:2017": {
+      "truth": 0.0438,
+      "screen": 0.0261,
+      "km_to_nearest_training_site": 6
+    },
+    "bdg2:orlando_fl:2016": {
+      "truth": 0.0226,
+      "screen": 0.0188,
+      "km_to_nearest_training_site": 1366
+    },
+    "bdg2:orlando_fl:2017": {
+      "truth": 0.0203,
+      "screen": 0.0134,
+      "km_to_nearest_training_site": 1366
+    },
+    "bdg2:austin_tx:2016": {
+      "truth": 0.0343,
+      "screen": 0.0246,
+      "km_to_nearest_training_site": 230
+    },
+    "bdg2:austin_tx:2017": {
+      "truth": 0.0314,
+      "screen": 0.0232,
+      "km_to_nearest_training_site": 230
+    },
+    "bdg2:minneapolis_mn:2016": {
+      "truth": 0.0049,
+      "screen": 0.002,
+      "km_to_nearest_training_site": 221
+    },
+    "bdg2:minneapolis_mn:2017": {
+      "truth": 0.0034,
+      "screen": 0.0014,
+      "km_to_nearest_training_site": 221
+    },
+    "bdg2:berkeley_ca:2016": {
+      "truth": 0.0004,
+      "screen": 0.0001,
+      "km_to_nearest_training_site": 31
+    },
+    "bdg2:berkeley_ca:2017": {
+      "truth": 0.0011,
+      "screen": 0.0004,
+      "km_to_nearest_training_site": 31
+    },
+    "nsrdb:desert_rock_nv:2017": {
+      "truth": 0.0035,
+      "screen": 0.0191,
+      "km_to_nearest_training_site": 509
+    },
+    "nsrdb:golden_co:2017": {
+      "truth": 0.0012,
+      "screen": 0.0031,
+      "km_to_nearest_training_site": 47
+    },
+    "nsrdb:table_mountain_co:2017": {
+      "truth": 0.0013,
+      "screen": 0.0042,
+      "km_to_nearest_training_site": 59
+    },
+    "nsrdb:fort_peck_mt:2017": {
+      "truth": 0.0015,
+      "screen": 0.0029,
+      "km_to_nearest_training_site": 550
+    },
+    "nsrdb:lamont_ok:2017": {
+      "truth": 0.0019,
+      "screen": 0.0052,
+      "km_to_nearest_training_site": 137
+    },
+    "nsrdb:sioux_falls_sd:2017": {
+      "truth": 0.0007,
+      "screen": 0.0023,
+      "km_to_nearest_training_site": 487
+    },
+    "nsrdb:goodwin_creek_ms:2017": {
+      "truth": 0.0075,
+      "screen": 0.02,
+      "km_to_nearest_training_site": 702
+    },
+    "nsrdb:bondville_il:2017": {
+      "truth": 0.0024,
+      "screen": 0.0067,
+      "km_to_nearest_training_site": 815
+    }
+  },
+  "grid_loo_mae_top5": [
+    {
+      "w0_ms": 2.0,
+      "t0_c": 25.0,
+      "loo_mae": 0.0018
+    },
+    {
+      "w0_ms": 1.5,
+      "t0_c": 25.0,
+      "loo_mae": 0.0019
+    },
+    {
+      "w0_ms": 0.0,
+      "t0_c": 35.0,
+      "loo_mae": 0.0019
+    },
+    {
+      "w0_ms": 0.5,
+      "t0_c": 35.0,
+      "loo_mae": 0.0019
+    },
+    {
+      "w0_ms": 1.5,
+      "t0_c": 15.0,
+      "loo_mae": 0.0028
+    }
+  ]
+}
