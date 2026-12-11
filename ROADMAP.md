@@ -16,3 +16,6 @@ What would make the result stronger, in rough order of value.
    temperature history instead of fixing it.
 6. **Transformer load from public metering.** Replace the synthetic residential shape with public
    feeder or smart-meter load profiles where they exist.
+7. **Real EV and heat pump interval data for Track 9.** Replace the synthetic sessions and heat pump
+   model with public charging-session and metered heat pump data, and rerun the design-day
+   comparison on saturationpoint's feeder population directly.

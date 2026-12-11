@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0 (2026-12-11)
+
+Track 9: new EV and heat pump load on a service transformer. Runs the IEEE C57.91 normal-life limit
+over every day of the typical year and compares it with nameplate and with the two-design-day check
+that saturationpoint's track R.2 uses. Verdict: the design days hold for heat pumps and overstate
+EV room by a median of three homes in ten; a design day with stacked charging closes most of the
+gap. Five claims and 13 falsification scenarios; E2 and E4 each fail in two cases, stated in
+FINDINGS.md. Earlier results are unchanged.
+
 ## 0.1.0 (2026-12-11)
 
 First release. Eight tracks: IEEE 738 heat balance, typical-year weather, four rating methods,

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ratinggap"
-version = "0.1.0"
+version = "0.2.0"
 description = "Rules of thumb, tested: how wrong static thermal ratings of lines and transformers are, and which assumption carries the error."
 readme = "README.md"
 license = "Apache-2.0"

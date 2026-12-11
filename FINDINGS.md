@@ -134,6 +134,107 @@ choices, at every station (table in results/results.json, `falsify_lines`):
 Transformer claims ("nameplate is conservative at a 120 C hot-spot limit" and "the hot-spot limit binds
 before aging") held across 7 changes to time constants, loss ratio, exponents and load shape.
 
+## Track 9: new EV and heat pump load on a service transformer
+
+**Rule tested:** a two-design-day thermal check (the coldest and the hottest day of the year, each
+repeated to a daily steady state) tells you how much EV and heat pump load a service transformer can
+take. It is the method [saturationpoint](https://github.com/ASM-21/saturationpoint) uses in its track
+R.2 to restate its transformer limit from nameplate to IEEE C57.91. This track checks that method
+against every day of the typical year. **Verdict: it holds for heat pumps and overstates for EVs.**
+
+The setup is synthetic: one service transformer serves 10 gas-heated homes with central air, sized so
+their existing annual peak is 80% of nameplate (31.1 kVA at Greensboro,
+27.3 at Miami, 26.9 at Sand Point). Homes adopt an EV, a heat
+pump or both in random order, and each of 30 draws also redraws how
+the cars are driven; the numbers are medians over draws. "Fits" means the C57.91 normal-life limit
+holds: the hot spot never passes 120 C and no day ages the insulation faster than a normal day.
+
+**1. Nameplate is conservative for new load too.** With unmanaged Level 2 charging, nameplate admits
+0% of homes at every station, because over a
+full year one car eventually lands in the evening peak hour of the peak day. The full-year thermal limit
+admits 30% at Greensboro,
+10% at Miami and
+30% at Sand Point. For heat pumps the step is
+from 20% to 50%
+at Greensboro. This agrees in direction with saturationpoint's track R.2.
+
+**2. For heat pumps the design days are close.** Heat pump load follows the weather, so the coldest day
+sets it. At Greensboro the full year binds on the winter design day in
+100% of draws, and the design-day check gives
+the same answer as the full year (50% of homes). At
+Sand Point, which needs heat nearly all year, the binding day is a different cold day in every draw and
+the design days overstate by one home in 77%
+of draws, though the median homes that fit is the same (50%).
+
+**3. For EVs the design days overstate by about three homes in ten.** The day that sets an EV limit is
+the day the charging sessions happen to stack, and the weather does not pick that day: with unmanaged
+charging the binding day is one of the two design days in only
+10% of draws at Greensboro,
+0% at Miami and
+10% at Sand Point. The design-day
+check admits 50% of homes at Greensboro
+against 30% over the full year,
+50% against
+10% at Miami and
+60% against
+30% at Sand Point. It overstates in
+90% of draws at Greensboro and
+by a median of 3 homes at
+each station. It never understated.
+
+**4. A stacked design day mostly fixes it.** Putting every car's session at the mean arrival time with
+the 90th percentile energy for that day's temperature overstates the unmanaged full year in
+0% of draws at all three stations,
+and is low by a median of 2
+homes at Greensboro. It is less reliable for the timer: at Sand Point the stacked check still overstates
+the timer case in 43% of draws.
+
+**5. kVA added is not margin used.** For unmanaged EVs the limit binds in summer at Greensboro at a peak
+of 1.47x nameplate (binding day mean
+27 C), and heat pumps bind at
+1.64x on the coldest day
+(-11 C): cold air buys the heat pump more peak. At
+Sand Point the order flips: heat pumps bind at 1.54x and
+EVs at 1.78x, because a heat pump runs for
+most of a cold day and heats the oil through, while a car charges for a few hours.
+
+**6. A midnight timer fits more cars on one transformer, then ages it far faster.** A single-boundary
+timer moves the first cars off the evening peak, so
+40% of homes fit at Greensboro against
+30% unmanaged. Once every home has an EV the
+timer starts them all at midnight, and the insulation ages at
+23 times the normal rate over the year
+at Greensboro against 0.6 unmanaged
+(302 against
+7.7 at Miami,
+530 against
+5.3 at Sand Point). Staggering the
+start over four hours fits 60% at Greensboro
+and ages at 0.08 times normal with
+every home charging. saturationpoint's claim 2 finds the timer worse at the feeder level; at the scale of
+one ten-home transformer the timer helps the first cars and the harm arrives with high adoption. That
+narrows its claim rather than contradicting it.
+
+**Track 9 falsification.** Five claims were rerun under 13
+single changes (transformer sizing, homes per transformer, charger size, daily driving, arrival spread,
+the cold-weather EV penalty, heat pump sizing and supply temperature, oil time constant, loss ratio),
+42 station-scenarios in all, with 10 draws each (table in
+results/results.json, `falsify_electrification`):
+
+- **E1, "the thermal limit admits at least as many homes as nameplate", held in every case**, for every
+  kind of new load.
+- **E2, "design days overstate unmanaged EV room by at least one home", failed in
+  2 cases**, both where the
+  transformer is already at nameplate before any EV (Greensboro and Miami). There almost no car fits by
+  any check, so there is no room to overstate.
+- **E3, "for heat pumps the design days land within one home of the full year", held in every case.**
+- **E4, "a stacked design day overstates unmanaged EV room in at most 10% of draws", failed in
+  2 cases**: six homes per
+  transformer at Miami and 11.5 kW chargers at Sand Point. The stacked check is a better design day,
+  not a sure one.
+- **E5, "the midnight timer ages the transformer faster than unmanaged charging once every home has an
+  EV", held in every case.**
+
 ## What this does not show
 
 - A typical meteorological year is twelve real months from different years. It under-represents
@@ -150,5 +251,9 @@ before aging") held across 7 changes to time constants, loss ratio, exponents an
   0.77 m).
 - The transformer load is synthetic. It is shaped by each station's own temperatures, but no real
   feeder metering was used, and the parameters are typical values for a 65 C rise oil-natural unit.
+- Track 9's homes, cars and heat pumps are synthetic. Ten homes per transformer, one Level 2 charger
+  per EV home, flat thermostats (no morning recovery after a setback) and hourly load steps are all
+  assumptions; hourly steps smooth charging spikes shorter than an hour. The comparison with
+  saturationpoint is of method, on this repo's own load model, not a rerun of its feeders.
 - Nothing here describes any utility's actual ratings practice. The static assumption set is a common
   planning convention written out explicitly so it can be changed.

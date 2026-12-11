@@ -114,3 +114,36 @@ exponents and load shapes.
 
 A claim is reported as *untested*, not as passing, when the attribution is undefined (for example,
 when an intermediate assumption set leaves no thermal headroom and the log ratio is infinite).
+
+## Track 9. New EV and heat pump load on a service transformer
+
+One service transformer serves `N = 10` homes. Their base load is Track 7's weather-driven shape
+scaled to 10,500 kWh a year each (assumed, roughly the US residential average), at a 0.95 power
+factor, and the transformer is sized so the base annual peak is 0.8 of nameplate. Homes adopt new
+load one at a time in a random order; each of 30 draws redraws the order, the EV sessions and the
+heat pump homes, and results are medians over draws.
+
+- **EV.** One 7.2 kW Level 2 charger per EV home. A home session on 85% of days, arrival
+  `N(18.5 h, 1.75 h)` clipped to 14:00 to 23:45, energy lognormal (sigma 0.6) with a mean need of
+  9 kWh a day, raised by 2% per C of daily mean below 10 C for range loss and cabin heat. Unmanaged
+  charging starts on arrival; the timer starts everyone at midnight; staggered starts assign each
+  home one of midnight, 01:00, 02:00 or 03:00. The same sessions feed all three strategies.
+- **Heat pump.** Heat demand `UA (T_balance - T)` per home, `UA` lognormal around 0.30 kW/K
+  (sigma 0.3), balance 15.5 C plus or minus 1.5 C. An air-source heat pump with the Staffell et al.
+  (2012) COP regression `6.08 - 0.09 dT + 0.0005 dT^2`, `dT = 40 C - T` (floored at 15 K), sized
+  to the station's 1% coldest hour and losing or gaining 2% of capacity per C away from it, with
+  resistance backup for any shortfall. Cooling is unchanged, because the home already had central air.
+- **Limits.** Nameplate (hourly load at most 1.0 per unit). C57.91 normal life over the full year:
+  the 5-minute hot spot never above 120 C and no day's equivalent aging `F_EQA` above 1, which is
+  saturationpoint's track R.2 criterion applied to all 365 days. The same criterion on the two
+  design days only (lowest and highest daily mean temperature, each day's load and air repeated four
+  times to a daily steady state). The design-day check with stacked charging (every EV arrives at
+  18:30 with the 90th percentile session energy for that day). Annual normal aging (year's mean
+  `F_AA` at most 1) and a 140 C hot spot are reported too.
+- **Homes that fit** is the number of adopting homes before the first adoption level that breaks
+  the limit. The binding day is the day with the smallest margin to either limit, in kelvin.
+
+Falsification (claims E1 to E5 in FINDINGS.md) reruns the track with 10 draws under one change at a
+time: transformer sized for 0.6 or 1.0 of base peak, 6 or 15 homes, 11.5 kW chargers, 6 or 13 kWh a
+day, arrivals spread over 3 h, no cold-weather EV penalty, a heat pump sized to 0.8 of design load,
+a 50 C supply temperature, a 5 h oil time constant and a loss ratio of 5.
