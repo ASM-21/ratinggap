@@ -1,0 +1,31 @@
+ratinggap
+Copyright 2026 Andrew Morrissey
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Data
+----
+ratinggap reads, at run time, three typical-meteorological-year weather files
+that are distributed inside the pvlib-python package (BSD 3-Clause License,
+https://github.com/pvlib/pvlib-python):
+
+  * 723170TYA.CSV  (TMY3, Greensboro Piedmont Triad International, NC)
+  * 703165TY.csv   (TMY3, Sand Point, AK)
+  * 12839.tm2      (TMY2, Miami, FL)
+
+The TMY2 and TMY3 data sets were produced by the U.S. National Renewable
+Energy Laboratory. They are not redistributed in this repository; they are
+loaded from the installed pvlib package.
+
+Standards
+---------
+The physical models follow the methods of IEEE Std 738-2006 (overhead
+conductor temperature and current) and IEEE Std C57.91-2011 (loading of
+mineral-oil-immersed transformers). The standards are cited, not reproduced.
+Equations are implemented from their published forms, and the IEEE 738
+worked-example values appear only as test targets.
+
+Independence
+------------
+This is independent personal work, separate from the author's employer.
+Nothing from that job is connected to it or used in it.

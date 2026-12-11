@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use ratinggap, please cite it as below."
+title: "ratinggap: how wrong static thermal ratings of lines and transformers are, and which assumption carries the error"
+type: software
+authors:
+  - family-names: Morrissey
+    given-names: Andrew
+    orcid: "https://orcid.org/0009-0004-8758-2687"
+repository-code: "https://github.com/ASM-21/ratinggap"
+license: Apache-2.0
+version: 0.1.0
+date-released: "2026-12-11"
+keywords:
+  - thermal rating
+  - ampacity
+  - IEEE 738
+  - IEEE C57.91
+  - ambient-adjusted rating
+  - dynamic line rating
+  - transformer aging
+  - heat transfer

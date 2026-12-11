@@ -1,0 +1,1436 @@
+{
+ "version": "0.1.0",
+ "data": {
+  "greensboro": {
+   "name": "Greensboro Piedmont Triad Int",
+   "climate": "humid subtropical, inland",
+   "latitude": 36.1,
+   "source": "measured (TMY, typical-year composite)"
+  },
+  "miami": {
+   "name": "Miami",
+   "climate": "tropical, coastal",
+   "latitude": 25.8,
+   "source": "measured (TMY, typical-year composite)"
+  },
+  "sandpoint": {
+   "name": "Sand Point",
+   "climate": "subarctic maritime, windy",
+   "latitude": 55.317,
+   "source": "measured (TMY, typical-year composite)"
+  }
+ },
+ "track1": {
+  "q_s": 22.460234626772795,
+  "q_c": 82.08309633569729,
+  "q_r": 39.10545461346049,
+  "ampacity_a": 1025.3603200725527,
+  "published": {
+   "q_s": 22.45,
+   "q_c": 81.93,
+   "q_r": 39.1,
+   "ampacity_a": 1025.0
+  }
+ },
+ "lines": {
+  "design_sag_m": 8.518754479876518,
+  "knee_point_c": 136.10000000000002,
+  "stations": {
+   "greensboro": {
+    "design_ambient": {
+     "annual": 36.0,
+     "summer": 36.0,
+     "winter": 32.0,
+     "static_qs_w_m": 23.87956945068306
+    },
+    "static_rating_a": 765.457741409688,
+    "wind_measured_frac": 1.0,
+    "calm_frac": 0.11986301369863013,
+    "september_calm_frac": 0.40555555555555556,
+    "methods": {
+     "static": {
+      "hours": 35040,
+      "frac_nonconservative": 0.010017123287671233,
+      "median_shortfall_when_over": 0.0713687652063185,
+      "p95_shortfall_when_over": 0.22401076595442082,
+      "worst_shortfall": 0.27796554795709477,
+      "median_headroom_ratio": 1.8510946674451436,
+      "p05_headroom_ratio": 1.1487563637303564,
+      "mean_headroom_ratio": 1.8399244403920356,
+      "ci95_frac_nonconservative": [
+       0.00670662100456621,
+       0.013670091324200913
+      ],
+      "by_azimuth": {
+       "0": 0.011073059360730594,
+       "45": 0.009474885844748858,
+       "90": 0.009474885844748858,
+       "135": 0.01004566210045662
+      }
+     },
+     "seasonal": {
+      "hours": 35040,
+      "frac_nonconservative": 0.011101598173515982,
+      "median_shortfall_when_over": 0.07011334818507009,
+      "p95_shortfall_when_over": 0.22221047628703633,
+      "worst_shortfall": 0.27796554795709477,
+      "median_headroom_ratio": 1.7979759295318711,
+      "p05_headroom_ratio": 1.1431315139311466,
+      "mean_headroom_ratio": 1.7755987330064495,
+      "ci95_frac_nonconservative": [
+       0.007646974885844749,
+       0.014755279680365295
+      ],
+      "by_azimuth": {
+       "0": 0.012100456621004566,
+       "45": 0.010958904109589041,
+       "90": 0.010388127853881279,
+       "135": 0.010958904109589041
+      }
+     },
+     "aar": {
+      "hours": 35040,
+      "frac_nonconservative": 0.14706050228310502,
+      "median_shortfall_when_over": 0.17781533003692296,
+      "p95_shortfall_when_over": 0.19801038424014117,
+      "worst_shortfall": 0.3159513075478291,
+      "median_headroom_ratio": 1.3351137096135606,
+      "p05_headroom_ratio": 0.8137306184364229,
+      "mean_headroom_ratio": 1.3248317977727653,
+      "ci95_frac_nonconservative": [
+       0.13101812214611872,
+       0.16481235730593607
+      ],
+      "by_azimuth": {
+       "0": 0.15365296803652967,
+       "45": 0.16061643835616438,
+       "90": 0.13835616438356163,
+       "135": 0.13561643835616438
+      }
+     }
+    },
+    "aar_wind_sweep": {
+     "0.00": {
+      "frac_nonconservative": 0.0023687214611872146,
+      "median_gain_over_static": 1.1276749835652828
+     },
+     "0.20": {
+      "frac_nonconservative": 0.0781392694063927,
+      "median_gain_over_static": 1.1520064108225192
+     },
+     "0.30": {
+      "frac_nonconservative": 0.09843036529680366,
+      "median_gain_over_static": 1.2350661063035313
+     },
+     "0.40": {
+      "frac_nonconservative": 0.12111872146118721,
+      "median_gain_over_static": 1.302342673196844
+     },
+     "0.50": {
+      "frac_nonconservative": 0.13835616438356163,
+      "median_gain_over_static": 1.3552743994310454
+     },
+     "0.61": {
+      "frac_nonconservative": 0.14706050228310502,
+      "median_gain_over_static": 1.4118532810664097
+     }
+    },
+    "aar_bad_profile": {
+     "night_frac": 0.746749466330293,
+     "wind_below_static_frac": 0.8189404230545313,
+     "calm_frac": 0.8150591888220454,
+     "static_also_bad_frac": 0.06811566078012808
+    },
+    "attribution_static": {
+     "share_of_variation": {
+      "ambient": 0.28328155735308747,
+      "wind_speed": 0.4628607306384932,
+      "wind_angle": 0.1278459140843828,
+      "solar": 0.12601179792403652
+     },
+     "n_shortfall_rows": 351,
+     "share_of_shortfall": {
+      "ambient": -0.0,
+      "wind_speed": 0.7560243633222599,
+      "wind_angle": 0.24245132692878046,
+      "solar": 0.0015243097489597661
+     },
+     "mean_log_gain": {
+      "ambient": 0.24427499200993083,
+      "wind_speed": 0.34123445388762125,
+      "wind_angle": -0.11024212071292662,
+      "solar": 0.10853890830741811
+     },
+     "rows_dropped_nonfinite": 0
+    },
+    "attribution_aar": {
+     "share_of_variation": {
+      "ambient": 0.0,
+      "wind_speed": 0.7442898094272842,
+      "wind_angle": 0.19744914189492602,
+      "solar": 0.058261048677789806
+     },
+     "n_shortfall_rows": 5153,
+     "share_of_shortfall": {
+      "ambient": -0.0,
+      "wind_speed": 0.6355296600029244,
+      "wind_angle": 0.36416662363282487,
+      "solar": 0.000303716364250639
+     },
+     "mean_log_gain": {
+      "ambient": 0.0,
+      "wind_speed": 0.32568687156199283,
+      "wind_angle": -0.09783344296485942,
+      "solar": 0.028730515714014457
+     },
+     "rows_dropped_nonfinite": 0
+    },
+    "aar_overtemp": {
+     "frac_hours_over_mot": 0.14706050228310502,
+     "median_tc_when_over": 101.1489873753292,
+     "p95_tc_when_over": 109.36899590341389,
+     "max_tc": 113.76438211570934,
+     "median_extra_sag_m": 0.8299853625835443,
+     "p95_extra_sag_m": 1.0805015494322756,
+     "max_extra_sag_m": 1.2125262200923537,
+     "frac_hours_extra_sag_over_0p3m": 0.12519977168949772
+    },
+    "static_overtemp": {
+     "frac_hours_over_mot": 0.010017123287671233,
+     "max_tc": 92.57792502129084
+    }
+   },
+   "miami": {
+    "design_ambient": {
+     "annual": 34.0,
+     "summer": 34.0,
+     "winter": 31.0,
+     "static_qs_w_m": 23.32264915436051
+    },
+    "static_rating_a": 802.9179073930285,
+    "wind_measured_frac": 0.8730593607305936,
+    "calm_frac": 0.02089041095890411,
+    "september_calm_frac": 0.07777777777777778,
+    "methods": {
+     "static": {
+      "hours": 35040,
+      "frac_nonconservative": 0.0025399543378995435,
+      "median_shortfall_when_over": 0.07202942120439686,
+      "p95_shortfall_when_over": 0.20684385030411195,
+      "worst_shortfall": 0.28639614661096535,
+      "median_headroom_ratio": 1.7893411136605764,
+      "p05_headroom_ratio": 1.2469484480333295,
+      "mean_headroom_ratio": 1.7855574835675454,
+      "ci95_frac_nonconservative": [
+       0.0015125570776255708,
+       0.0037107591324200906
+      ],
+      "by_azimuth": {
+       "0": 0.002511415525114155,
+       "45": 0.0021689497716894978,
+       "90": 0.0028538812785388126,
+       "135": 0.002625570776255708
+      }
+     },
+     "seasonal": {
+      "hours": 35040,
+      "frac_nonconservative": 0.002625570776255708,
+      "median_shortfall_when_over": 0.07167636622574236,
+      "p95_shortfall_when_over": 0.20679512626409693,
+      "worst_shortfall": 0.28639614661096535,
+      "median_headroom_ratio": 1.7539352299826547,
+      "p05_headroom_ratio": 1.2304262157110655,
+      "mean_headroom_ratio": 1.742462053725569,
+      "ci95_frac_nonconservative": [
+       0.0015981735159817352,
+       0.003824200913242009
+      ],
+      "by_azimuth": {
+       "0": 0.002625570776255708,
+       "45": 0.002397260273972603,
+       "90": 0.0028538812785388126,
+       "135": 0.002625570776255708
+      }
+     },
+     "aar": {
+      "hours": 35040,
+      "frac_nonconservative": 0.05171232876712329,
+      "median_shortfall_when_over": 0.09928081076146927,
+      "p95_shortfall_when_over": 0.19700343723471364,
+      "worst_shortfall": 0.3065231880665922,
+      "median_headroom_ratio": 1.4545107606061256,
+      "p05_headroom_ratio": 0.9914562783556276,
+      "mean_headroom_ratio": 1.467540376983697,
+      "ci95_frac_nonconservative": [
+       0.045348173515981735,
+       0.058904823059360734
+      ],
+      "by_azimuth": {
+       "0": 0.05787671232876712,
+       "45": 0.04041095890410959,
+       "90": 0.05319634703196347,
+       "135": 0.055365296803652965
+      }
+     }
+    },
+    "aar_wind_sweep": {
+     "0.00": {
+      "frac_nonconservative": 0.0010273972602739725,
+      "median_gain_over_static": 1.0014253884950164
+     },
+     "0.20": {
+      "frac_nonconservative": 0.01797945205479452,
+      "median_gain_over_static": 1.0330328971072957
+     },
+     "0.30": {
+      "frac_nonconservative": 0.022488584474885845,
+      "median_gain_over_static": 1.1106198090471162
+     },
+     "0.40": {
+      "frac_nonconservative": 0.030679223744292237,
+      "median_gain_over_static": 1.1683469362433898
+     },
+     "0.50": {
+      "frac_nonconservative": 0.043036529680365296,
+      "median_gain_over_static": 1.2141381639256852
+     },
+     "0.61": {
+      "frac_nonconservative": 0.05171232876712329,
+      "median_gain_over_static": 1.2612149658857499
+     }
+    },
+    "aar_bad_profile": {
+     "night_frac": 0.8675496688741722,
+     "wind_below_static_frac": 0.41997792494481234,
+     "calm_frac": 0.40397350993377484,
+     "static_also_bad_frac": 0.04911699779249448
+    },
+    "attribution_static": {
+     "share_of_variation": {
+      "ambient": 0.14694064470274662,
+      "wind_speed": 0.5926546399784239,
+      "wind_angle": 0.1441419945396569,
+      "solar": 0.11626272077917249
+     },
+     "n_shortfall_rows": 89,
+     "share_of_shortfall": {
+      "ambient": -0.0,
+      "wind_speed": 0.48996361535109456,
+      "wind_angle": 0.5072850354542137,
+      "solar": 0.0027513491946917195
+     },
+     "mean_log_gain": {
+      "ambient": 0.11850371719075077,
+      "wind_speed": 0.46783791168366473,
+      "wind_angle": -0.1162466803571807,
+      "solar": 0.09319473582039159
+     },
+     "rows_dropped_nonfinite": 0
+    },
+    "attribution_aar": {
+     "share_of_variation": {
+      "ambient": 0.0,
+      "wind_speed": 0.7735450381132057,
+      "wind_angle": 0.18189392706693427,
+      "solar": 0.04456103481985995
+     },
+     "n_shortfall_rows": 1812,
+     "share_of_shortfall": {
+      "ambient": -0.0,
+      "wind_speed": 0.30797030068219466,
+      "wind_angle": 0.6916082504365947,
+      "solar": 0.00042144888121072
+     },
+     "mean_log_gain": {
+      "ambient": 0.0,
+      "wind_speed": 0.44359058721759914,
+      "wind_angle": -0.10616023172544431,
+      "solar": 0.02541745844840281
+     },
+     "rows_dropped_nonfinite": 0
+    },
+    "aar_overtemp": {
+     "frac_hours_over_mot": 0.05171232876712329,
+     "median_tc_when_over": 87.32859499718643,
+     "p95_tc_when_over": 102.99096743781922,
+     "max_tc": 104.9140213303865,
+     "median_extra_sag_m": 0.3977672637791043,
+     "p95_extra_sag_m": 0.8865379699819655,
+     "max_extra_sag_m": 0.9453218364935747,
+     "frac_hours_extra_sag_over_0p3m": 0.03133561643835617
+    },
+    "static_overtemp": {
+     "frac_hours_over_mot": 0.0025399543378995435,
+     "max_tc": 94.70352225424813
+    }
+   },
+   "sandpoint": {
+    "design_ambient": {
+     "annual": 20.0,
+     "summer": 20.0,
+     "winter": 11.0,
+     "static_qs_w_m": 22.43280385337282
+    },
+    "static_rating_a": 972.5296959414535,
+    "wind_measured_frac": 0.8184931506849316,
+    "calm_frac": 0.07636986301369864,
+    "september_calm_frac": 0.04861111111111111,
+    "methods": {
+     "static": {
+      "hours": 35040,
+      "frac_nonconservative": 0.02542808219178082,
+      "median_shortfall_when_over": 0.023774306762880417,
+      "p95_shortfall_when_over": 0.11540698232657348,
+      "worst_shortfall": 0.20491234080188322,
+      "median_headroom_ratio": 1.7896415386303026,
+      "p05_headroom_ratio": 1.0465702626587783,
+      "mean_headroom_ratio": 1.7946816356110038,
+      "ci95_frac_nonconservative": [
+       0.01809289383561644,
+       0.03328053652968036
+      ],
+      "by_azimuth": {
+       "0": 0.025570776255707764,
+       "45": 0.026141552511415526,
+       "90": 0.025342465753424658,
+       "135": 0.024657534246575342
+      }
+     },
+     "seasonal": {
+      "hours": 35040,
+      "frac_nonconservative": 0.056735159817351596,
+      "median_shortfall_when_over": 0.030955057749910916,
+      "p95_shortfall_when_over": 0.0974834326662597,
+      "worst_shortfall": 0.2101182204130878,
+      "median_headroom_ratio": 1.713097553573483,
+      "p05_headroom_ratio": 0.9911380062767987,
+      "mean_headroom_ratio": 1.715882819591912,
+      "ci95_frac_nonconservative": [
+       0.04691566780821918,
+       0.06801583904109589
+      ],
+      "by_azimuth": {
+       "0": 0.057534246575342465,
+       "45": 0.05730593607305936,
+       "90": 0.05639269406392694,
+       "135": 0.05570776255707763
+      }
+     },
+     "aar": {
+      "hours": 35040,
+      "frac_nonconservative": 0.10205479452054794,
+      "median_shortfall_when_over": 0.16776646612836782,
+      "p95_shortfall_when_over": 0.18283989583650276,
+      "worst_shortfall": 0.24009624428426177,
+      "median_headroom_ratio": 1.4934685396500202,
+      "p05_headroom_ratio": 0.8312848051044923,
+      "mean_headroom_ratio": 1.4874758539170385,
+      "ci95_frac_nonconservative": [
+       0.08906820776255707,
+       0.1156970605022831
+      ],
+      "by_azimuth": {
+       "0": 0.1002283105022831,
+       "45": 0.10376712328767124,
+       "90": 0.10068493150684932,
+       "135": 0.10353881278538812
+      }
+     }
+    },
+    "aar_wind_sweep": {
+     "0.00": {
+      "frac_nonconservative": 0.0014269406392694063,
+      "median_gain_over_static": 0.9836666396214366
+     },
+     "0.20": {
+      "frac_nonconservative": 0.03493150684931507,
+      "median_gain_over_static": 0.9928825386479727
+     },
+     "0.30": {
+      "frac_nonconservative": 0.057562785388127855,
+      "median_gain_over_static": 1.0599761265073886
+     },
+     "0.40": {
+      "frac_nonconservative": 0.08835616438356164,
+      "median_gain_over_static": 1.1175387330093838
+     },
+     "0.50": {
+      "frac_nonconservative": 0.0942351598173516,
+      "median_gain_over_static": 1.1663316026886568
+     },
+     "0.61": {
+      "frac_nonconservative": 0.10205479452054794,
+      "median_gain_over_static": 1.210418184509872
+     }
+    },
+    "aar_bad_profile": {
+     "night_frac": 0.7002237136465325,
+     "wind_below_static_frac": 0.8238255033557047,
+     "calm_frac": 0.7483221476510067,
+     "static_also_bad_frac": 0.24916107382550334
+    },
+    "attribution_static": {
+     "share_of_variation": {
+      "ambient": 0.16534462738791753,
+      "wind_speed": 0.6082465719507701,
+      "wind_angle": 0.13178060717996354,
+      "solar": 0.09462819348134882
+     },
+     "n_shortfall_rows": 891,
+     "share_of_shortfall": {
+      "ambient": -0.0,
+      "wind_speed": 0.7597661765434588,
+      "wind_angle": 0.24018559010965826,
+      "solar": 4.8233346883010086e-05
+     },
+     "mean_log_gain": {
+      "ambient": 0.13149823353185372,
+      "wind_speed": 0.45230385477943696,
+      "wind_angle": -0.1048048390303284,
+      "solar": 0.07523758260316352
+     },
+     "rows_dropped_nonfinite": 0
+    },
+    "attribution_aar": {
+     "share_of_variation": {
+      "ambient": 0.0,
+      "wind_speed": 0.7870368254327248,
+      "wind_angle": 0.1662547579315586,
+      "solar": 0.04670841663571664
+     },
+     "n_shortfall_rows": 3576,
+     "share_of_shortfall": {
+      "ambient": -0.0,
+      "wind_speed": 0.6280672510322903,
+      "wind_angle": 0.37189164164131244,
+      "solar": 4.110732639720417e-05
+     },
+     "mean_log_gain": {
+      "ambient": 0.0,
+      "wind_speed": 0.43865679283886216,
+      "wind_angle": -0.09833488371585139,
+      "solar": 0.02760504476544075
+     },
+     "rows_dropped_nonfinite": 0
+    },
+    "aar_overtemp": {
+     "frac_hours_over_mot": 0.10205479452054794,
+     "median_tc_when_over": 103.59737415687235,
+     "p95_tc_when_over": 109.74176674108807,
+     "max_tc": 111.8354249264298,
+     "median_extra_sag_m": 0.9051029310555938,
+     "p95_extra_sag_m": 1.0917500458192855,
+     "max_extra_sag_m": 1.1547489359226883,
+     "frac_hours_extra_sag_over_0p3m": 0.09163812785388128
+    },
+    "static_overtemp": {
+     "frac_hours_over_mot": 0.02542808219178082,
+     "max_tc": 96.89751990113919
+    }
+   }
+  },
+  "sag_creep_sensitivity": {
+   "0ue": {
+    "knee_point_c": 136.10000000000002,
+    "extra_sag_75_to_100_m": 0.7945857958529636
+   },
+   "300ue": {
+    "knee_point_c": 116.9,
+    "extra_sag_75_to_100_m": 0.7944719963347389
+   },
+   "600ue": {
+    "knee_point_c": 98.60000000000001,
+    "extra_sag_75_to_100_m": 0.7721516207839798
+   }
+  },
+  "transient": {
+   "time_constant_s_static_wind": 711.0,
+   "time_constant_s_calm": 932.0,
+   "frac_hours_over_mot_plus5_steady": 0.09149877899877899,
+   "frac_hours_over_mot_plus5_transient": 0.12069787851037851,
+   "frac_hours_over_mot_plus5_transient_at_hour_mark": 0.08586118742368742,
+   "per_station_transient_over_mot_plus5": {
+    "greensboro": 0.1784569597069597,
+    "miami": 0.055860805860805864,
+    "sandpoint": 0.12777586996336995
+   }
+  }
+ },
+ "transformers": {
+  "params": {
+   "d_to_r": 55.0,
+   "d_h_r": 25.0,
+   "r_loss": 4.0,
+   "n": 0.8,
+   "m": 0.8,
+   "tau_to_h": 3.0,
+   "tau_w_h": 0.08,
+   "rated_ambient_c": 30.0
+  },
+  "stations": {
+   "greensboro": {
+    "load_factor": 0.5077877121345119,
+    "equal_aging_peak": 1.6110892771240641,
+    "equal_aging_peak_rated_ambient": 1.5549452321397952,
+    "equal_aging_continuous_actual_ambient": 1.1009287916455819,
+    "share_load_shape": 0.8620030703448063,
+    "share_ambient": 0.13799692965519375,
+    "hotspot_110_peak": 1.0632320686727519,
+    "hotspot_120_peak": 1.1593989674979492,
+    "hotspot_140_peak": 1.3342369099466076,
+    "nameplate_peak_annual_faa": 0.005113416593876391,
+    "nameplate_peak_max_hotspot": 103.79687315973356,
+    "continuous_nameplate_annual_faa": 0.30423384751520177,
+    "continuous_nameplate_max_hotspot": 115.6
+   },
+   "miami": {
+    "load_factor": 0.5784195472160716,
+    "equal_aging_peak": 1.430602621432443,
+    "equal_aging_peak_rated_ambient": 1.4048730241327207,
+    "equal_aging_continuous_actual_ambient": 1.0436818811538915,
+    "share_load_shape": 0.9149618881077151,
+    "share_ambient": 0.08503811189228495,
+    "hotspot_110_peak": 1.0711204384388642,
+    "hotspot_120_peak": 1.164873790421628,
+    "hotspot_140_peak": 1.3392402621826331,
+    "nameplate_peak_annual_faa": 0.020625234393863396,
+    "nameplate_peak_max_hotspot": 102.78216356962399,
+    "continuous_nameplate_annual_faa": 0.6037422784066556,
+    "continuous_nameplate_max_hotspot": 113.9
+   },
+   "sandpoint": {
+    "load_factor": 0.5862048535335874,
+    "equal_aging_peak": 1.7275530110532582,
+    "equal_aging_peak_rated_ambient": 1.4308400992587105,
+    "equal_aging_continuous_actual_ambient": 1.2062359379649878,
+    "share_load_shape": 0.6561689916011467,
+    "share_ambient": 0.3438310083988533,
+    "hotspot_110_peak": 1.3944716965716437,
+    "hotspot_120_peak": 1.4744262933919696,
+    "hotspot_140_peak": 1.6267045750990057,
+    "nameplate_peak_annual_faa": 0.000834650189800516,
+    "nameplate_peak_max_hotspot": 66.08199591738911,
+    "continuous_nameplate_annual_faa": 0.07232671095979101,
+    "continuous_nameplate_max_hotspot": 99.4
+   }
+  }
+ },
+ "falsify_lines": {
+  "scenarios": {
+   "baseline": {
+    "greensboro": {
+     "static_nonconservative": 0.010017123287671233,
+     "aar_nonconservative": 0.14706050228310502,
+     "static_median_headroom": 1.8510946674451436,
+     "wind_share_of_static_shortfall": 0.9984756902510403,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.0025399543378995435,
+     "aar_nonconservative": 0.05171232876712329,
+     "static_median_headroom": 1.7893411136605764,
+     "wind_share_of_static_shortfall": 0.9972486508053082,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.02542808219178082,
+     "aar_nonconservative": 0.10205479452054794,
+     "static_median_headroom": 1.7896415386303026,
+     "wind_share_of_static_shortfall": 0.999951766653117,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "calm reported as 0.5 m/s": {
+    "greensboro": {
+     "static_nonconservative": 0.003110730593607306,
+     "aar_nonconservative": 0.1338755707762557,
+     "static_median_headroom": 1.8510946674451436,
+     "wind_share_of_static_shortfall": 0.9977581393119631,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.001569634703196347,
+     "aar_nonconservative": 0.0495148401826484,
+     "static_median_headroom": 1.7893411136605764,
+     "wind_share_of_static_shortfall": 0.9952928148480842,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.007734018264840182,
+     "aar_nonconservative": 0.09092465753424657,
+     "static_median_headroom": 1.7896415386303026,
+     "wind_share_of_static_shortfall": 0.9999708426461485,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "calm reported as 1.0 m/s": {
+    "greensboro": {
+     "static_nonconservative": 0.0013698630136986301,
+     "aar_nonconservative": 0.06566780821917809,
+     "static_median_headroom": 1.8526096908861798,
+     "wind_share_of_static_shortfall": 0.9974444740314772,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.0010844748858447489,
+     "aar_nonconservative": 0.037071917808219175,
+     "static_median_headroom": 1.7893411136605764,
+     "wind_share_of_static_shortfall": 0.9946618644906421,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.0024257990867579907,
+     "aar_nonconservative": 0.043807077625570776,
+     "static_median_headroom": 1.7896415386303026,
+     "wind_share_of_static_shortfall": 1.0,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "calm reported as 1.5 m/s (3 knots)": {
+    "greensboro": {
+     "static_nonconservative": 0.0007420091324200913,
+     "aar_nonconservative": 0.04668949771689498,
+     "static_median_headroom": 1.8614445586201707,
+     "wind_share_of_static_shortfall": 0.9962596005808633,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.0007420091324200913,
+     "aar_nonconservative": 0.03079337899543379,
+     "static_median_headroom": 1.7893411136605764,
+     "wind_share_of_static_shortfall": 0.9934511556894761,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.0005422374429223744,
+     "aar_nonconservative": 0.028025114155251142,
+     "static_median_headroom": 1.7896415386303026,
+     "wind_share_of_static_shortfall": 0.9999392088291255,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "wind angle at least 45 deg": {
+    "greensboro": {
+     "static_nonconservative": 0.009503424657534247,
+     "aar_nonconservative": 0.12060502283105023,
+     "static_median_headroom": 1.9613157305679798,
+     "wind_share_of_static_shortfall": 0.9985209488401625,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.0015981735159817352,
+     "aar_nonconservative": 0.022031963470319636,
+     "static_median_headroom": 1.8975704312120656,
+     "wind_share_of_static_shortfall": 0.999020546262344,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.024001141552511415,
+     "aar_nonconservative": 0.08607305936073059,
+     "static_median_headroom": 1.908101612137174,
+     "wind_share_of_static_shortfall": 0.9999481059971583,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "wind always perpendicular": {
+    "greensboro": {
+     "static_nonconservative": 0.009503424657534247,
+     "aar_nonconservative": 0.1204337899543379,
+     "static_median_headroom": 2.061977759436202,
+     "wind_share_of_static_shortfall": 0.9985333828191175,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.0015981735159817352,
+     "aar_nonconservative": 0.021689497716894976,
+     "static_median_headroom": 1.9992102223105328,
+     "wind_share_of_static_shortfall": 0.9990241308467287,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.023829908675799087,
+     "aar_nonconservative": 0.08299086757990867,
+     "static_median_headroom": 2.0060325373721786,
+     "wind_share_of_static_shortfall": 0.9999476053723603,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "station wind x0.7 (sheltered span)": {
+    "greensboro": {
+     "static_nonconservative": 0.011757990867579908,
+     "aar_nonconservative": 0.19454908675799087,
+     "static_median_headroom": 1.6918535007270252,
+     "wind_share_of_static_shortfall": 0.9982171878323925,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.004252283105022831,
+     "aar_nonconservative": 0.089412100456621,
+     "static_median_headroom": 1.630560719671674,
+     "wind_share_of_static_shortfall": 0.9973003775633029,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.027796803652968036,
+     "aar_nonconservative": 0.12945205479452054,
+     "static_median_headroom": 1.630082952107896,
+     "wind_share_of_static_shortfall": 0.9999235644455378,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "station wind x1.3 (exposed span)": {
+    "greensboro": {
+     "static_nonconservative": 0.009589041095890411,
+     "aar_nonconservative": 0.1303082191780822,
+     "static_median_headroom": 1.9827549712202566,
+     "wind_share_of_static_shortfall": 0.998466161061656,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.001969178082191781,
+     "aar_nonconservative": 0.03550228310502283,
+     "static_median_headroom": 1.919314714816252,
+     "wind_share_of_static_shortfall": 0.9979086922984033,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.02454337899543379,
+     "aar_nonconservative": 0.09220890410958904,
+     "static_median_headroom": 1.919993531551786,
+     "wind_share_of_static_shortfall": 0.999949895180292,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "max operating temp 100 C": {
+    "greensboro": {
+     "static_nonconservative": 0.028767123287671233,
+     "aar_nonconservative": 0.14911529680365296,
+     "static_median_headroom": 1.5783115606001696,
+     "wind_share_of_static_shortfall": 0.9995408113293285,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.02060502283105023,
+     "aar_nonconservative": 0.053738584474885845,
+     "static_median_headroom": 1.5899950213417298,
+     "wind_share_of_static_shortfall": 0.9997590553168474,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.06324200913242009,
+     "aar_nonconservative": 0.10450913242009133,
+     "static_median_headroom": 1.6405368028318308,
+     "wind_share_of_static_shortfall": 0.9999855320433276,
+     "L1": false,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "max operating temp 50 C": {
+    "greensboro": {
+     "static_nonconservative": 0.0013984018264840182,
+     "aar_nonconservative": 0.13906963470319636,
+     "static_median_headroom": 6.711093754692291,
+     "wind_share_of_static_shortfall": 0.0,
+     "L1": true,
+     "L2": true,
+     "L3": null,
+     "shortfall_rows_dropped_nonfinite": 22548
+    },
+    "miami": {
+     "static_nonconservative": 0.0004280821917808219,
+     "aar_nonconservative": 0.04800228310502283,
+     "static_median_headroom": 3.5769471878133015,
+     "wind_share_of_static_shortfall": 0.0,
+     "L1": true,
+     "L2": true,
+     "L3": null,
+     "shortfall_rows_dropped_nonfinite": 11839
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.003110730593607306,
+     "aar_nonconservative": 0.09911529680365297,
+     "static_median_headroom": 2.243297817231466,
+     "wind_share_of_static_shortfall": 0.9994158566948221,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "national design ambient 40 C": {
+    "greensboro": {
+     "static_nonconservative": 0.0048515981735159815,
+     "aar_nonconservative": 0.14706050228310502,
+     "static_median_headroom": 2.0006716465115146,
+     "wind_share_of_static_shortfall": 0.9976991899609733,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.0005993150684931507,
+     "aar_nonconservative": 0.05171232876712329,
+     "static_median_headroom": 1.9982204612053,
+     "wind_share_of_static_shortfall": 0.9971381501285962,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.0,
+     "aar_nonconservative": 0.10205479452054794,
+     "static_median_headroom": 2.3974853504390676,
+     "wind_share_of_static_shortfall": 0.0,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "design ambient 5 C below station max": {
+    "greensboro": {
+     "static_nonconservative": 0.02026255707762557,
+     "aar_nonconservative": 0.14706050228310502,
+     "static_median_headroom": 1.7055398858674573,
+     "wind_share_of_static_shortfall": 0.9916603057036664,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.018921232876712327,
+     "aar_nonconservative": 0.05171232876712329,
+     "static_median_headroom": 1.6592400988930227,
+     "wind_share_of_static_shortfall": 0.9925180764982887,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.05507990867579909,
+     "aar_nonconservative": 0.10205479452054794,
+     "static_median_headroom": 1.7004961162548184,
+     "wind_share_of_static_shortfall": 0.999465926351585,
+     "L1": false,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "static wind 1.0 m/s": {
+    "greensboro": {
+     "static_nonconservative": 0.04480593607305936,
+     "aar_nonconservative": 0.2120148401826484,
+     "static_median_headroom": 1.6259543247710087,
+     "wind_share_of_static_shortfall": 0.999624674155545,
+     "L1": false,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.026740867579908675,
+     "aar_nonconservative": 0.10271118721461187,
+     "static_median_headroom": 1.57681392048165,
+     "wind_share_of_static_shortfall": 0.9995172563068592,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.08855593607305937,
+     "aar_nonconservative": 0.1421232876712329,
+     "static_median_headroom": 1.5922447784267382,
+     "wind_share_of_static_shortfall": 0.9999805568987066,
+     "L1": false,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "ground albedo 0.2": {
+    "greensboro": {
+     "static_nonconservative": 0.011815068493150685,
+     "aar_nonconservative": 0.14945776255707763,
+     "static_median_headroom": 1.844955127415374,
+     "wind_share_of_static_shortfall": 0.9481878452108599,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.00305365296803653,
+     "aar_nonconservative": 0.052968036529680365,
+     "static_median_headroom": 1.7825391143699596,
+     "wind_share_of_static_shortfall": 0.954119583896903,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.027026255707762556,
+     "aar_nonconservative": 0.10251141552511416,
+     "static_median_headroom": 1.7868859180237668,
+     "wind_share_of_static_shortfall": 0.9971855406986442,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "smaller conductor (Linnet)": {
+    "greensboro": {
+     "static_nonconservative": 0.017865296803652966,
+     "aar_nonconservative": 0.15970319634703195,
+     "static_median_headroom": 1.7901890535645937,
+     "wind_share_of_static_shortfall": 0.9993347233428113,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.01769406392694064,
+     "aar_nonconservative": 0.05801940639269407,
+     "static_median_headroom": 1.737238895867573,
+     "wind_share_of_static_shortfall": 0.9996785447104266,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.06609589041095891,
+     "aar_nonconservative": 0.1069634703196347,
+     "static_median_headroom": 1.7525403010989429,
+     "wind_share_of_static_shortfall": 0.999986073643809,
+     "L1": false,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "larger conductor (Falcon)": {
+    "greensboro": {
+     "static_nonconservative": 0.006449771689497717,
+     "aar_nonconservative": 0.1437214611872146,
+     "static_median_headroom": 1.9035407219806797,
+     "wind_share_of_static_shortfall": 0.9975423402751401,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.0018835616438356165,
+     "aar_nonconservative": 0.04648972602739726,
+     "static_median_headroom": 1.832008394909633,
+     "wind_share_of_static_shortfall": 0.996696105261481,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.00716324200913242,
+     "aar_nonconservative": 0.1,
+     "static_median_headroom": 1.8184996111307206,
+     "wind_share_of_static_shortfall": 0.9997869273822271,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "measured-wind hours only": {
+    "greensboro": {
+     "static_nonconservative": 0.010017123287671233,
+     "aar_nonconservative": 0.14706050228310502,
+     "static_median_headroom": 1.8510946674451436,
+     "wind_share_of_static_shortfall": 0.9984756902510403,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.002909257322175732,
+     "aar_nonconservative": 0.05272620292887029,
+     "static_median_headroom": 1.7926511850613074,
+     "wind_share_of_static_shortfall": 0.9972486508053082,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.021199442119944213,
+     "aar_nonconservative": 0.09504881450488145,
+     "static_median_headroom": 1.8083648595047894,
+     "wind_share_of_static_shortfall": 0.9999293927571047,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   },
+   "source months before 2000 only": {
+    "greensboro": {
+     "static_nonconservative": 0.005139802631578948,
+     "aar_nonconservative": 0.1127672697368421,
+     "static_median_headroom": 1.9017495350891278,
+     "wind_share_of_static_shortfall": 0.996942189192478,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "miami": {
+     "static_nonconservative": 0.0025399543378995435,
+     "aar_nonconservative": 0.05171232876712329,
+     "static_median_headroom": 1.7893411136605764,
+     "wind_share_of_static_shortfall": 0.9972486508053082,
+     "L1": true,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    },
+    "sandpoint": {
+     "static_nonconservative": 0.032124391727493914,
+     "aar_nonconservative": 0.10146745742092457,
+     "static_median_headroom": 1.7660507937426506,
+     "wind_share_of_static_shortfall": 0.9999978494875669,
+     "L1": false,
+     "L2": true,
+     "L3": true,
+     "shortfall_rows_dropped_nonfinite": 0
+    }
+   }
+  },
+  "verdict": {
+   "L1": {
+    "holds_everywhere": false,
+    "failures": [
+     "max operating temp 100 C @ sandpoint",
+     "design ambient 5 C below station max @ sandpoint",
+     "static wind 1.0 m/s @ greensboro",
+     "static wind 1.0 m/s @ sandpoint",
+     "smaller conductor (Linnet) @ sandpoint",
+     "source months before 2000 only @ sandpoint"
+    ],
+    "untested": [],
+    "n_failures": 6,
+    "n_untested": 0
+   },
+   "L2": {
+    "holds_everywhere": true,
+    "failures": [],
+    "untested": [],
+    "n_failures": 0,
+    "n_untested": 0
+   },
+   "L3": {
+    "holds_everywhere": true,
+    "failures": [],
+    "untested": [
+     "max operating temp 50 C @ greensboro",
+     "max operating temp 50 C @ miami"
+    ],
+    "n_failures": 0,
+    "n_untested": 2
+   },
+   "n_scenarios": 17,
+   "n_cases": 54,
+   "max_static_nonconservative": 0.08855593607305937,
+   "min_aar_minus_static": 0.02009132420091324
+  }
+ },
+ "falsify_transformers": {
+  "scenarios": {
+   "baseline": {
+    "greensboro": {
+     "equal_aging_peak": 1.6110892771240641,
+     "hotspot_120_peak": 1.1593989674979492,
+     "hotspot_140_peak": 1.3342369099466076,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    },
+    "miami": {
+     "equal_aging_peak": 1.430602621432443,
+     "hotspot_120_peak": 1.164873790421628,
+     "hotspot_140_peak": 1.3392402621826331,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    },
+    "sandpoint": {
+     "equal_aging_peak": 1.7275530110532582,
+     "hotspot_120_peak": 1.4744262933919696,
+     "hotspot_140_peak": 1.6267045750990057,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    }
+   },
+   "top-oil time constant 2 h": {
+    "greensboro": {
+     "equal_aging_peak": 1.5774716733662097,
+     "hotspot_120_peak": 1.1294684112735673,
+     "hotspot_140_peak": 1.302052660009413,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    },
+    "miami": {
+     "equal_aging_peak": 1.4021380259364444,
+     "hotspot_120_peak": 1.1369223858870354,
+     "hotspot_140_peak": 1.3069435997249654,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    },
+    "sandpoint": {
+     "equal_aging_peak": 1.6909359539301811,
+     "hotspot_120_peak": 1.4387653755782555,
+     "hotspot_140_peak": 1.5872626996844863,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    }
+   },
+   "top-oil time constant 5 h": {
+    "greensboro": {
+     "equal_aging_peak": 1.6628970983336093,
+     "hotspot_120_peak": 1.2038691070870369,
+     "hotspot_140_peak": 1.3856957270842993,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    },
+    "miami": {
+     "equal_aging_peak": 1.474607679458765,
+     "hotspot_120_peak": 1.209386600196369,
+     "hotspot_140_peak": 1.3906948946296038,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    },
+    "sandpoint": {
+     "equal_aging_peak": 1.7850298987528916,
+     "hotspot_120_peak": 1.5312898550036116,
+     "hotspot_140_peak": 1.6896107914922855,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    }
+   },
+   "loss ratio R = 3": {
+    "greensboro": {
+     "equal_aging_peak": 1.6224792928435774,
+     "hotspot_120_peak": 1.1608506742629896,
+     "hotspot_140_peak": 1.3425326928409616,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    },
+    "miami": {
+     "equal_aging_peak": 1.4370651723862118,
+     "hotspot_120_peak": 1.1672222451336323,
+     "hotspot_140_peak": 1.3477027898745497,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    },
+    "sandpoint": {
+     "equal_aging_peak": 1.7426561864287347,
+     "hotspot_120_peak": 1.487207621881021,
+     "hotspot_140_peak": 1.6440325147356154,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    }
+   },
+   "loss ratio R = 6": {
+    "greensboro": {
+     "equal_aging_peak": 1.5987973310940253,
+     "hotspot_120_peak": 1.1571548499165496,
+     "hotspot_140_peak": 1.3254669939451054,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    },
+    "miami": {
+     "equal_aging_peak": 1.4235793175833973,
+     "hotspot_120_peak": 1.162412598188021,
+     "hotspot_140_peak": 1.3302931201682484,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    },
+    "sandpoint": {
+     "equal_aging_peak": 1.7113784733014072,
+     "hotspot_120_peak": 1.4608810855102046,
+     "hotspot_140_peak": 1.60830921685128,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    }
+   },
+   "exponents n = m = 1.0": {
+    "greensboro": {
+     "equal_aging_peak": 1.5202173623800035,
+     "hotspot_120_peak": 1.1378505540805788,
+     "hotspot_140_peak": 1.273764878549015,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    },
+    "miami": {
+     "equal_aging_peak": 1.3777113399361143,
+     "hotspot_120_peak": 1.1421529679281741,
+     "hotspot_140_peak": 1.2776074100699681,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    },
+    "sandpoint": {
+     "equal_aging_peak": 1.6114170762367028,
+     "hotspot_120_peak": 1.3805695969393967,
+     "hotspot_140_peak": 1.4945704051919881,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    }
+   },
+   "heating-dominated load": {
+    "greensboro": {
+     "equal_aging_peak": 1.9506106122060998,
+     "hotspot_120_peak": 1.478343820144292,
+     "hotspot_140_peak": 1.6303869920436556,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    },
+    "miami": {
+     "equal_aging_peak": 1.6004111656115088,
+     "hotspot_120_peak": 1.3157552161291515,
+     "hotspot_140_peak": 1.4783803595935383,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    },
+    "sandpoint": {
+     "equal_aging_peak": 1.8344412494918658,
+     "hotspot_120_peak": 1.4744334344826404,
+     "hotspot_140_peak": 1.6267124773315662,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    }
+   },
+   "flatter load (night floor 0.75)": {
+    "greensboro": {
+     "equal_aging_peak": 1.482037612227837,
+     "hotspot_120_peak": 1.1110674968342489,
+     "hotspot_140_peak": 1.2831561151327988,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    },
+    "miami": {
+     "equal_aging_peak": 1.3098676041251553,
+     "hotspot_120_peak": 1.1264691398263704,
+     "hotspot_140_peak": 1.294873943004794,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    },
+    "sandpoint": {
+     "equal_aging_peak": 1.6060137602366897,
+     "hotspot_120_peak": 1.425446876307921,
+     "hotspot_140_peak": 1.5725361616197997,
+     "T1_conservative": true,
+     "T2_hotspot_binds": true
+    }
+   }
+  },
+  "verdict": {
+   "T1_conservative": {
+    "holds_everywhere": true,
+    "failures": [],
+    "n_failures": 0
+   },
+   "T2_hotspot_binds": {
+    "holds_everywhere": true,
+    "failures": [],
+    "n_failures": 0
+   },
+   "n_scenarios": 7
+  }
+ }
+}
