@@ -6,6 +6,8 @@ Documentation only; no code, results or claims changed.
 
 - README opens with the rule and verdict on one line, matching the other Rules of thumb, tested
   repos, and the independence note now also says the repo describes no utility's ratings practice.
+- Related work now cites Engel et al. (2021), a field measurement of ambient-adjusted rating
+  overstatement at night on a 115 kV line, and narrows what this repository adds to the attribution.
 - Added release notes for 0.2.0 (`docs/RELEASE_NOTES_v0.2.0.md`), project URLs in `pyproject.toml`,
   and EV and heat pump keywords in `pyproject.toml` and `CITATION.cff`.
 
