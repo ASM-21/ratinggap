@@ -1,6 +1,6 @@
 """Run every track and write results/results.json and results/claims.json.
 
-    python -m ratinggap.pipeline            # full run (about two minutes)
+    python -m ratinggap.pipeline            # full run (about six minutes)
     python -m ratinggap.pipeline --figures  # also redraw docs/figures/*.png
 
 claims.json is the flat list of every number FINDINGS.md quotes; the findings
@@ -18,6 +18,7 @@ import numpy as np
 from . import __version__
 from .attribution import attribute_station, summarize
 from .falsify import run_all as falsify_lines
+from .electrification import electrification_track, falsify_electrification
 from .falsify import run_transformer as falsify_transformers
 from .heat_balance import DRAKE, ampacity, conductor_temperature, convective_loss, radiative_loss
 from .heat_balance import solar_gain_ieee, solar_geometry_ieee
@@ -203,6 +204,10 @@ def run(figures: bool = False) -> dict:
         "falsify_lines": falsify_lines(stations),
         "falsify_transformers": falsify_transformers(stations),
     }
+    # Track 9: new EV and heat pump load on a service transformer, full year vs design days.
+    res["electrification"] = electrification_track(stations, draws=30)
+    res["falsify_electrification"] = falsify_electrification(stations, draws=10,
+                                                             baseline=res["electrification"])
     (ROOT / "results").mkdir(exist_ok=True)
     (ROOT / "results" / "results.json").write_text(json.dumps(res, indent=1, default=float) + "\n")
     claims = {k: v for k, v in flatten(res).items() if isinstance(v, (int, float, bool, type(None), str))}

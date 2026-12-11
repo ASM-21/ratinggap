@@ -110,3 +110,28 @@ def draw_all(stations: dict, res: dict, out: Path) -> None:
     fig.tight_layout()
     fig.savefig(out / "transformer_peak.png", dpi=150)
     plt.close(fig)
+
+    # 5. Track 9: homes that fit on one service transformer, by limit and by kind of new load.
+    el = res.get("electrification")
+    if el:
+        scen = [("ev_unmanaged", "EV"), ("ev_timer", "EV\ntimer"), ("ev_staggered", "EV\nstaggered"),
+                ("hp", "Heat\npump"), ("ev_hp", "EV +\nheat pump")]
+        crit = [("nameplate", "Nameplate", MUTED, "s"), ("full_year", "C57.91, full year", INK, "o"),
+                ("design_days", "C57.91, two design days", C["aar"], "^"),
+                ("design_days_stacked", "Design days, stacked charging", C["static"], "v")]
+        fig, axes = plt.subplots(1, 3, figsize=(11, 3.6), sharey=True)
+        x = np.arange(len(scen))
+        for ax, key in zip(axes, el["stations"]):
+            sc = el["stations"][key]["scenarios"]
+            for j, (c, lab, col, mk) in enumerate(crit):
+                ax.plot(x + (j - 1.5) * 0.12, [100 * sc[s][f"share_{c}"] for s, _ in scen], mk,
+                        color=col, ms=6, label=lab, ls="none")
+            ax.set_xticks(x, [l for _, l in scen], fontsize=8)
+            ax.set_title(LABEL[key], fontsize=10, color=INK)
+            ax.set_ylim(-5, 105)
+            _style(ax)
+        axes[0].set_ylabel("Homes that fit (% of 10, median)", fontsize=9, color=INK)
+        axes[0].legend(fontsize=7.5, frameon=False, loc="upper left")
+        fig.tight_layout()
+        fig.savefig(out / "electrification_fit.png", dpi=150)
+        plt.close(fig)

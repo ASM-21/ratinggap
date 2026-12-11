@@ -1,5 +1,5 @@
 {
- "version": "0.1.0",
+ "version": "0.2.0",
  "data": {
   "greensboro": {
    "name": "Greensboro Piedmont Triad Int",
@@ -1431,6 +1431,897 @@
     "n_failures": 0
    },
    "n_scenarios": 7
+  }
+ },
+ "electrification": {
+  "params": {
+   "homes": {
+    "n_homes": 10,
+    "annual_kwh": 10500.0,
+    "power_factor": 0.95,
+    "base_loading": 0.8
+   },
+   "ev": {
+    "charger_kw": 7.2,
+    "daily_kwh": 9.0,
+    "energy_sigma": 0.6,
+    "plug_in_prob": 0.85,
+    "arrival_mean_h": 18.5,
+    "arrival_sd_h": 1.75,
+    "cold_per_c": 0.02,
+    "cold_ref_c": 10.0,
+    "timer_start_h": 24,
+    "stagger_hours": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   "hp": {
+    "ua_kw_per_k": 0.3,
+    "ua_sigma": 0.3,
+    "balance_c": 15.5,
+    "balance_spread_c": 1.5,
+    "sink_c": 40.0,
+    "design_quantile": 0.01,
+    "sizing_ratio": 1.0,
+    "derate_per_c": 0.02,
+    "min_cop": 1.0
+   },
+   "draws": 30
+  },
+  "stations": {
+   "greensboro": {
+    "kva": 31.059139073248307,
+    "base_peak_kw": 23.604945695668714,
+    "design_day_mean_c": {
+     "winter": -10.654166666666667,
+     "summer": 30.09583333333333
+    },
+    "scenarios": {
+     "ev_hp": {
+      "share_nameplate": 0.0,
+      "share_full_year": 0.2,
+      "share_design_days": 0.4,
+      "share_design_days_stacked": 0.1,
+      "share_annual_aging": 0.2,
+      "share_gassing_140": 0.3,
+      "design_days_overstate_share": 0.8666666666666667,
+      "design_days_understate_share": 0.0,
+      "design_days_overstate_median_homes": 1.0,
+      "stacked_overstate_share": 0.0,
+      "stacked_understate_median_homes": 1.0,
+      "thermal_over_nameplate_share": 1.0,
+      "full_year_binds_share": 1.0,
+      "bind_peak_pu_median": 1.6975761588759648,
+      "bind_winter_share": 0.6,
+      "bind_on_design_day_share": 0.13333333333333333,
+      "bind_by_aging_share": 0.13333333333333333,
+      "bind_day_mean_c_median": -5.025,
+      "annual_faa_all_homes_median": 494.8689398588757,
+      "added_peak_kw_all_homes_median": 66.02389421628342
+     },
+     "ev_staggered": {
+      "share_nameplate": 0.2,
+      "share_full_year": 0.6,
+      "share_design_days": 0.9,
+      "share_design_days_stacked": 0.5,
+      "share_annual_aging": 0.6,
+      "share_gassing_140": 0.7,
+      "design_days_overstate_share": 0.9666666666666667,
+      "design_days_understate_share": 0.0,
+      "design_days_overstate_median_homes": 3.0,
+      "stacked_overstate_share": 0.03333333333333333,
+      "stacked_understate_median_homes": 1.0,
+      "thermal_over_nameplate_share": 1.0,
+      "full_year_binds_share": 1.0,
+      "bind_peak_pu_median": 1.6185414476231244,
+      "bind_winter_share": 0.2,
+      "bind_on_design_day_share": 0.03333333333333333,
+      "bind_by_aging_share": 0.0,
+      "bind_day_mean_c_median": 25.945833333333333,
+      "annual_faa_all_homes_median": 0.07809333233807955,
+      "added_peak_kw_all_homes_median": 36.793653404406804
+     },
+     "ev_timer": {
+      "share_nameplate": 0.2,
+      "share_full_year": 0.4,
+      "share_design_days": 0.5,
+      "share_design_days_stacked": 0.3,
+      "share_annual_aging": 0.4,
+      "share_gassing_140": 0.5,
+      "design_days_overstate_share": 0.6666666666666666,
+      "design_days_understate_share": 0.0,
+      "design_days_overstate_median_homes": 1.0,
+      "stacked_overstate_share": 0.0,
+      "stacked_understate_median_homes": 1.0,
+      "thermal_over_nameplate_share": 1.0,
+      "full_year_binds_share": 1.0,
+      "bind_peak_pu_median": 1.6211591590129901,
+      "bind_winter_share": 0.3,
+      "bind_on_design_day_share": 0.1,
+      "bind_by_aging_share": 0.03333333333333333,
+      "bind_day_mean_c_median": 27.941666666666663,
+      "annual_faa_all_homes_median": 23.177132200734462,
+      "added_peak_kw_all_homes_median": 58.94800960499485
+     },
+     "ev_unmanaged": {
+      "share_nameplate": 0.0,
+      "share_full_year": 0.3,
+      "share_design_days": 0.5,
+      "share_design_days_stacked": 0.1,
+      "share_annual_aging": 0.3,
+      "share_gassing_140": 0.4,
+      "design_days_overstate_share": 0.9,
+      "design_days_understate_share": 0.0,
+      "design_days_overstate_median_homes": 3.0,
+      "stacked_overstate_share": 0.0,
+      "stacked_understate_median_homes": 2.0,
+      "thermal_over_nameplate_share": 1.0,
+      "full_year_binds_share": 1.0,
+      "bind_peak_pu_median": 1.4736055110256978,
+      "bind_winter_share": 0.0,
+      "bind_on_design_day_share": 0.1,
+      "bind_by_aging_share": 0.03333333333333333,
+      "bind_day_mean_c_median": 27.204166666666666,
+      "annual_faa_all_homes_median": 0.5999322840811285,
+      "added_peak_kw_all_homes_median": 43.00130426913669
+     },
+     "hp": {
+      "share_nameplate": 0.2,
+      "share_full_year": 0.5,
+      "share_design_days": 0.5,
+      "share_design_days_stacked": 0.5,
+      "share_annual_aging": 0.5,
+      "share_gassing_140": 0.5,
+      "design_days_overstate_share": 0.0,
+      "design_days_understate_share": 0.0,
+      "design_days_overstate_median_homes": 0.0,
+      "stacked_overstate_share": 0.0,
+      "stacked_understate_median_homes": 0.0,
+      "thermal_over_nameplate_share": 1.0,
+      "full_year_binds_share": 1.0,
+      "bind_peak_pu_median": 1.6442068189707482,
+      "bind_winter_share": 1.0,
+      "bind_on_design_day_share": 1.0,
+      "bind_by_aging_share": 0.6,
+      "bind_day_mean_c_median": -10.654166666666667,
+      "annual_faa_all_homes_median": 65.96592136445169,
+      "added_peak_kw_all_homes_median": 51.075248634763064
+     }
+    },
+    "annual_faa_no_adoption": 0.0012289752847204443
+   },
+   "miami": {
+    "kva": 27.26645260655563,
+    "base_peak_kw": 20.72250398098228,
+    "design_day_mean_c": {
+     "winter": 10.949999999999998,
+     "summer": 29.662500000000005
+    },
+    "scenarios": {
+     "ev_hp": {
+      "share_nameplate": 0.0,
+      "share_full_year": 0.1,
+      "share_design_days": 0.5,
+      "share_design_days_stacked": 0.1,
+      "share_annual_aging": 0.1,
+      "share_gassing_140": 0.3,
+      "design_days_overstate_share": 0.9333333333333333,
+      "design_days_understate_share": 0.0,
+      "design_days_overstate_median_homes": 3.0,
+      "stacked_overstate_share": 0.0,
+      "stacked_understate_median_homes": 0.0,
+      "thermal_over_nameplate_share": 1.0,
+      "full_year_binds_share": 1.0,
+      "bind_peak_pu_median": 1.3342257501074148,
+      "bind_winter_share": 0.0,
+      "bind_on_design_day_share": 0.0,
+      "bind_by_aging_share": 0.0,
+      "bind_day_mean_c_median": 28.55,
+      "annual_faa_all_homes_median": 7.708762651237416,
+      "added_peak_kw_all_homes_median": 43.89737478906727
+     },
+     "ev_staggered": {
+      "share_nameplate": 0.2,
+      "share_full_year": 0.4,
+      "share_design_days": 0.7,
+      "share_design_days_stacked": 0.4,
+      "share_annual_aging": 0.4,
+      "share_gassing_140": 0.5,
+      "design_days_overstate_share": 0.9666666666666667,
+      "design_days_understate_share": 0.0,
+      "design_days_overstate_median_homes": 3.5,
+      "stacked_overstate_share": 0.16666666666666666,
+      "stacked_understate_median_homes": 0.0,
+      "thermal_over_nameplate_share": 1.0,
+      "full_year_binds_share": 1.0,
+      "bind_peak_pu_median": 1.4582833437858516,
+      "bind_winter_share": 0.16666666666666666,
+      "bind_on_design_day_share": 0.0,
+      "bind_by_aging_share": 0.0,
+      "bind_day_mean_c_median": 27.5875,
+      "annual_faa_all_homes_median": 1.110261692676781,
+      "added_peak_kw_all_homes_median": 38.54681607201068
+     },
+     "ev_timer": {
+      "share_nameplate": 0.2,
+      "share_full_year": 0.3,
+      "share_design_days": 0.4,
+      "share_design_days_stacked": 0.3,
+      "share_annual_aging": 0.3,
+      "share_gassing_140": 0.4,
+      "design_days_overstate_share": 0.6333333333333333,
+      "design_days_understate_share": 0.0,
+      "design_days_overstate_median_homes": 1.0,
+      "stacked_overstate_share": 0.0,
+      "stacked_understate_median_homes": 0.0,
+      "thermal_over_nameplate_share": 1.0,
+      "full_year_binds_share": 1.0,
+      "bind_peak_pu_median": 1.5466575164583034,
+      "bind_winter_share": 0.26666666666666666,
+      "bind_on_design_day_share": 0.03333333333333333,
+      "bind_by_aging_share": 0.16666666666666666,
+      "bind_day_mean_c_median": 28.175,
+      "annual_faa_all_homes_median": 302.2003111156507,
+      "added_peak_kw_all_homes_median": 61.11312672517894
+     },
+     "ev_unmanaged": {
+      "share_nameplate": 0.0,
+      "share_full_year": 0.1,
+      "share_design_days": 0.5,
+      "share_design_days_stacked": 0.1,
+      "share_annual_aging": 0.1,
+      "share_gassing_140": 0.3,
+      "design_days_overstate_share": 0.9333333333333333,
+      "design_days_understate_share": 0.0,
+      "design_days_overstate_median_homes": 3.0,
+      "stacked_overstate_share": 0.0,
+      "stacked_understate_median_homes": 0.0,
+      "thermal_over_nameplate_share": 1.0,
+      "full_year_binds_share": 1.0,
+      "bind_peak_pu_median": 1.3342257501074148,
+      "bind_winter_share": 0.0,
+      "bind_on_design_day_share": 0.0,
+      "bind_by_aging_share": 0.0,
+      "bind_day_mean_c_median": 28.55,
+      "annual_faa_all_homes_median": 7.689828680469008,
+      "added_peak_kw_all_homes_median": 43.89737478906727
+     },
+     "hp": {
+      "share_nameplate": 0.5,
+      "share_full_year": 0.9,
+      "share_design_days": 0.9,
+      "share_design_days_stacked": 0.9,
+      "share_annual_aging": 0.9,
+      "share_gassing_140": 1.0,
+      "design_days_overstate_share": 0.23333333333333334,
+      "design_days_understate_share": 0.0,
+      "design_days_overstate_median_homes": 0.0,
+      "stacked_overstate_share": 0.23333333333333334,
+      "stacked_understate_median_homes": 0.0,
+      "thermal_over_nameplate_share": 1.0,
+      "full_year_binds_share": 0.7,
+      "bind_peak_pu_median": 1.5188286205154298,
+      "bind_winter_share": 1.0,
+      "bind_on_design_day_share": 0.0,
+      "bind_by_aging_share": 0.0,
+      "bind_day_mean_c_median": 13.158333333333331,
+      "annual_faa_all_homes_median": 0.005603135857668471,
+      "added_peak_kw_all_homes_median": 18.467070591787728
+     }
+    },
+    "annual_faa_no_adoption": 0.004262372808321
+   },
+   "sandpoint": {
+    "kva": 26.904330586489657,
+    "base_peak_kw": 20.44729124573214,
+    "design_day_mean_c": {
+     "winter": -8.554166666666667,
+     "summer": 15.279166666666667
+    },
+    "scenarios": {
+     "ev_hp": {
+      "share_nameplate": 0.0,
+      "share_full_year": 0.2,
+      "share_design_days": 0.3,
+      "share_design_days_stacked": 0.2,
+      "share_annual_aging": 0.2,
+      "share_gassing_140": 0.2,
+      "design_days_overstate_share": 0.6666666666666666,
+      "design_days_understate_share": 0.0,
+      "design_days_overstate_median_homes": 1.0,
+      "stacked_overstate_share": 0.03333333333333333,
+      "stacked_understate_median_homes": 0.0,
+      "thermal_over_nameplate_share": 1.0,
+      "full_year_binds_share": 1.0,
+      "bind_peak_pu_median": 1.7775353543280255,
+      "bind_winter_share": 0.9333333333333333,
+      "bind_on_design_day_share": 0.13333333333333333,
+      "bind_by_aging_share": 0.4666666666666667,
+      "bind_day_mean_c_median": -6.914583333333334,
+      "annual_faa_all_homes_median": 7381.445391944379,
+      "added_peak_kw_all_homes_median": 68.44971099487414
+     },
+     "ev_staggered": {
+      "share_nameplate": 0.2,
+      "share_full_year": 0.5,
+      "share_design_days": 0.9,
+      "share_design_days_stacked": 0.45,
+      "share_annual_aging": 0.5,
+      "share_gassing_140": 0.6,
+      "design_days_overstate_share": 0.9666666666666667,
+      "design_days_understate_share": 0.0,
+      "design_days_overstate_median_homes": 4.0,
+      "stacked_overstate_share": 0.1,
+      "stacked_understate_median_homes": 0.0,
+      "thermal_over_nameplate_share": 1.0,
+      "full_year_binds_share": 1.0,
+      "bind_peak_pu_median": 1.7446227164166332,
+      "bind_winter_share": 0.6,
+      "bind_on_design_day_share": 0.0,
+      "bind_by_aging_share": 0.1,
+      "bind_day_mean_c_median": 3.6416666666666666,
+      "annual_faa_all_homes_median": 0.949905311885662,
+      "added_peak_kw_all_homes_median": 42.43747883194584
+     },
+     "ev_timer": {
+      "share_nameplate": 0.1,
+      "share_full_year": 0.4,
+      "share_design_days": 0.5,
+      "share_design_days_stacked": 0.4,
+      "share_annual_aging": 0.4,
+      "share_gassing_140": 0.4,
+      "design_days_overstate_share": 0.9666666666666667,
+      "design_days_understate_share": 0.0,
+      "design_days_overstate_median_homes": 2.0,
+      "stacked_overstate_share": 0.43333333333333335,
+      "stacked_understate_median_homes": 0.0,
+      "thermal_over_nameplate_share": 1.0,
+      "full_year_binds_share": 1.0,
+      "bind_peak_pu_median": 1.8354238157296034,
+      "bind_winter_share": 0.9,
+      "bind_on_design_day_share": 0.0,
+      "bind_by_aging_share": 0.43333333333333335,
+      "bind_day_mean_c_median": 5.095833333333333,
+      "annual_faa_all_homes_median": 530.2158340642209,
+      "added_peak_kw_all_homes_median": 62.11966137361512
+     },
+     "ev_unmanaged": {
+      "share_nameplate": 0.0,
+      "share_full_year": 0.3,
+      "share_design_days": 0.6,
+      "share_design_days_stacked": 0.2,
+      "share_annual_aging": 0.3,
+      "share_gassing_140": 0.4,
+      "design_days_overstate_share": 0.9,
+      "design_days_understate_share": 0.0,
+      "design_days_overstate_median_homes": 3.0,
+      "stacked_overstate_share": 0.0,
+      "stacked_understate_median_homes": 1.0,
+      "thermal_over_nameplate_share": 1.0,
+      "full_year_binds_share": 1.0,
+      "bind_peak_pu_median": 1.7788705143882004,
+      "bind_winter_share": 0.7333333333333333,
+      "bind_on_design_day_share": 0.1,
+      "bind_by_aging_share": 0.06666666666666667,
+      "bind_day_mean_c_median": 0.18750000000000003,
+      "annual_faa_all_homes_median": 5.272551817150559,
+      "added_peak_kw_all_homes_median": 47.17010572959315
+     },
+     "hp": {
+      "share_nameplate": 0.1,
+      "share_full_year": 0.5,
+      "share_design_days": 0.5,
+      "share_design_days_stacked": 0.5,
+      "share_annual_aging": 0.5,
+      "share_gassing_140": 0.6,
+      "design_days_overstate_share": 0.7666666666666667,
+      "design_days_understate_share": 0.0,
+      "design_days_overstate_median_homes": 1.0,
+      "stacked_overstate_share": 0.7666666666666667,
+      "stacked_understate_median_homes": -1.0,
+      "thermal_over_nameplate_share": 1.0,
+      "full_year_binds_share": 1.0,
+      "bind_peak_pu_median": 1.537370618571407,
+      "bind_winter_share": 1.0,
+      "bind_on_design_day_share": 0.0,
+      "bind_by_aging_share": 0.3333333333333333,
+      "bind_day_mean_c_median": -8.270833333333334,
+      "annual_faa_all_homes_median": 3.9534364087123715,
+      "added_peak_kw_all_homes_median": 32.578356134356646
+     }
+    },
+    "annual_faa_no_adoption": 0.00017282760136305052
+   }
+  }
+ },
+ "falsify_electrification": {
+  "scenarios": {
+   "baseline": {
+    "greensboro": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.3,
+     "ev_unmanaged_design_days": 0.5,
+     "hp_full_year": 0.5
+    },
+    "miami": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.1,
+     "ev_unmanaged_design_days": 0.5,
+     "hp_full_year": 0.9
+    },
+    "sandpoint": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.3,
+     "ev_unmanaged_design_days": 0.6,
+     "hp_full_year": 0.5
+    }
+   },
+   "transformer sized for 0.6 of base peak": {
+    "greensboro": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.7,
+     "ev_unmanaged_design_days": 1.0,
+     "hp_full_year": 0.65
+    },
+    "miami": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.4,
+     "ev_unmanaged_design_days": 1.0,
+     "hp_full_year": 1.0
+    },
+    "sandpoint": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.6,
+     "ev_unmanaged_design_days": 1.0,
+     "hp_full_year": 0.8
+    }
+   },
+   "transformer sized for 1.0 of base peak": {
+    "greensboro": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": false,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.0,
+     "ev_unmanaged_design_days": 0.05,
+     "hp_full_year": 0.3
+    },
+    "miami": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": false,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.0,
+     "ev_unmanaged_design_days": 0.0,
+     "hp_full_year": 0.6
+    },
+    "sandpoint": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.1,
+     "ev_unmanaged_design_days": 0.25,
+     "hp_full_year": 0.25
+    }
+   },
+   "6 homes per transformer": {
+    "greensboro": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.16666666666666666,
+     "ev_unmanaged_design_days": 0.3333333333333333,
+     "hp_full_year": 0.4166666666666667
+    },
+    "miami": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": false,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.16666666666666666,
+     "ev_unmanaged_design_days": 0.3333333333333333,
+     "hp_full_year": 0.9166666666666666
+    },
+    "sandpoint": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.16666666666666666,
+     "ev_unmanaged_design_days": 0.4166666666666667,
+     "hp_full_year": 0.5
+    }
+   },
+   "15 homes per transformer": {
+    "greensboro": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.36666666666666664,
+     "ev_unmanaged_design_days": 0.5333333333333333,
+     "hp_full_year": 0.4666666666666667
+    },
+    "miami": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.2,
+     "ev_unmanaged_design_days": 0.5,
+     "hp_full_year": 0.9666666666666667
+    },
+    "sandpoint": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.36666666666666664,
+     "ev_unmanaged_design_days": 0.7333333333333333,
+     "hp_full_year": 0.5333333333333333
+    }
+   },
+   "11.5 kW chargers": {
+    "greensboro": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.15,
+     "ev_unmanaged_design_days": 0.45,
+     "hp_full_year": 0.4
+    },
+    "miami": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.1,
+     "ev_unmanaged_design_days": 0.25,
+     "hp_full_year": 0.9
+    },
+    "sandpoint": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": false,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.2,
+     "ev_unmanaged_design_days": 0.4,
+     "hp_full_year": 0.5
+    }
+   },
+   "6 kWh a day of driving": {
+    "greensboro": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.4,
+     "ev_unmanaged_design_days": 0.75,
+     "hp_full_year": 0.4
+    },
+    "miami": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.2,
+     "ev_unmanaged_design_days": 0.65,
+     "hp_full_year": 0.9
+    },
+    "sandpoint": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.4,
+     "ev_unmanaged_design_days": 0.75,
+     "hp_full_year": 0.5
+    }
+   },
+   "13 kWh a day of driving": {
+    "greensboro": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.2,
+     "ev_unmanaged_design_days": 0.45,
+     "hp_full_year": 0.4
+    },
+    "miami": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.1,
+     "ev_unmanaged_design_days": 0.2,
+     "hp_full_year": 0.9
+    },
+    "sandpoint": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.2,
+     "ev_unmanaged_design_days": 0.4,
+     "hp_full_year": 0.5
+    }
+   },
+   "arrivals spread 3 h": {
+    "greensboro": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.4,
+     "ev_unmanaged_design_days": 0.75,
+     "hp_full_year": 0.4
+    },
+    "miami": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.2,
+     "ev_unmanaged_design_days": 0.65,
+     "hp_full_year": 0.9
+    },
+    "sandpoint": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.35,
+     "ev_unmanaged_design_days": 0.6,
+     "hp_full_year": 0.5
+    }
+   },
+   "no cold-weather EV penalty": {
+    "greensboro": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.3,
+     "ev_unmanaged_design_days": 0.6,
+     "hp_full_year": 0.4
+    },
+    "miami": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.1,
+     "ev_unmanaged_design_days": 0.4,
+     "hp_full_year": 0.9
+    },
+    "sandpoint": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.3,
+     "ev_unmanaged_design_days": 0.75,
+     "hp_full_year": 0.5
+    }
+   },
+   "heat pump sized to 0.8 of design load": {
+    "greensboro": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.3,
+     "ev_unmanaged_design_days": 0.6,
+     "hp_full_year": 0.4
+    },
+    "miami": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.1,
+     "ev_unmanaged_design_days": 0.4,
+     "hp_full_year": 0.8
+    },
+    "sandpoint": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.3,
+     "ev_unmanaged_design_days": 0.6,
+     "hp_full_year": 0.35
+    }
+   },
+   "heat pump at a 50 C supply (lower COP)": {
+    "greensboro": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.3,
+     "ev_unmanaged_design_days": 0.6,
+     "hp_full_year": 0.4
+    },
+    "miami": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.1,
+     "ev_unmanaged_design_days": 0.4,
+     "hp_full_year": 0.85
+    },
+    "sandpoint": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.3,
+     "ev_unmanaged_design_days": 0.6,
+     "hp_full_year": 0.4
+    }
+   },
+   "oil time constant 5 h": {
+    "greensboro": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.4,
+     "ev_unmanaged_design_days": 0.65,
+     "hp_full_year": 0.45
+    },
+    "miami": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.2,
+     "ev_unmanaged_design_days": 0.45,
+     "hp_full_year": 0.9
+    },
+    "sandpoint": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.35,
+     "ev_unmanaged_design_days": 0.7,
+     "hp_full_year": 0.5
+    }
+   },
+   "loss ratio 5 (saturationpoint's)": {
+    "greensboro": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.3,
+     "ev_unmanaged_design_days": 0.6,
+     "hp_full_year": 0.4
+    },
+    "miami": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.1,
+     "ev_unmanaged_design_days": 0.4,
+     "hp_full_year": 0.9
+    },
+    "sandpoint": {
+     "E1_nameplate_conservative": true,
+     "E2_design_days_overstate_ev": true,
+     "E3_design_days_fit_hp": true,
+     "E4_stacked_check_safe": true,
+     "E5_timer_ages_faster": true,
+     "ev_unmanaged_full_year": 0.3,
+     "ev_unmanaged_design_days": 0.6,
+     "hp_full_year": 0.45
+    }
+   }
+  },
+  "verdict": {
+   "E1_nameplate_conservative": {
+    "holds_everywhere": true,
+    "failures": [],
+    "n_failures": 0
+   },
+   "E2_design_days_overstate_ev": {
+    "holds_everywhere": false,
+    "failures": [
+     "transformer sized for 1.0 of base peak @ greensboro",
+     "transformer sized for 1.0 of base peak @ miami"
+    ],
+    "n_failures": 2
+   },
+   "E3_design_days_fit_hp": {
+    "holds_everywhere": true,
+    "failures": [],
+    "n_failures": 0
+   },
+   "E4_stacked_check_safe": {
+    "holds_everywhere": false,
+    "failures": [
+     "6 homes per transformer @ miami",
+     "11.5 kW chargers @ sandpoint"
+    ],
+    "n_failures": 2
+   },
+   "E5_timer_ages_faster": {
+    "holds_everywhere": true,
+    "failures": [],
+    "n_failures": 0
+   },
+   "n_scenarios": 13,
+   "n_cases": 42
   }
  }
 }

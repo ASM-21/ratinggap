@@ -58,3 +58,41 @@ def test_findings_keep_their_caveats(root):
 @pytest.mark.parametrize("name", ["FINDINGS.md", "README.md"])
 def test_no_overclaiming(root, name):
     assert findings.check_overclaims((root / name).read_text()) == []
+
+
+ELEC = "electrification.stations.{st}.scenarios.{sc}.{key}"
+STATIONS = ("greensboro", "miami", "sandpoint")
+
+
+def test_track9_verdict_shape(claims):
+    """Nameplate, heat pump design days and the timer aging claim hold under every change;
+    the EV design-day and stacked-check claims each fail twice."""
+    v = "falsify_electrification.verdict.{}.{}"
+    for name in ("E1_nameplate_conservative", "E3_design_days_fit_hp", "E5_timer_ages_faster"):
+        assert claims[v.format(name, "holds_everywhere")] is True
+    for name in ("E2_design_days_overstate_ev", "E4_stacked_check_safe"):
+        assert claims[v.format(name, "holds_everywhere")] is False
+        assert claims[v.format(name, "n_failures")] == 2
+
+
+@pytest.mark.parametrize("st", STATIONS)
+def test_track9_ev_design_days_overstate(claims, st):
+    k = lambda key: claims[ELEC.format(st=st, sc="ev_unmanaged", key=key)]
+    assert k("design_days_overstate_median_homes") == 3
+    assert k("design_days_understate_share") == 0
+    assert k("stacked_overstate_share") == 0
+    assert k("share_nameplate") == 0
+    assert k("share_full_year") < k("share_design_days")
+
+
+@pytest.mark.parametrize("st", STATIONS)
+def test_track9_heat_pump_design_days_match(claims, st):
+    k = lambda key: claims[ELEC.format(st=st, sc="hp", key=key)]
+    assert k("share_full_year") == k("share_design_days")
+
+
+def test_track9_timer_ages_faster_than_unmanaged(claims):
+    for st in STATIONS:
+        timer = claims[ELEC.format(st=st, sc="ev_timer", key="annual_faa_all_homes_median")]
+        unmanaged = claims[ELEC.format(st=st, sc="ev_unmanaged", key="annual_faa_all_homes_median")]
+        assert timer > 10 * unmanaged
