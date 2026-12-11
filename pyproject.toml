@@ -17,7 +17,12 @@ dependencies = [
     "scipy>=1.10",
     "pvlib>=0.11",
 ]
-keywords = ["ampacity", "IEEE 738", "IEEE C57.91", "thermal rating", "dynamic line rating", "transformer aging"]
+keywords = ["ampacity", "IEEE 738", "IEEE C57.91", "thermal rating", "dynamic line rating", "transformer aging", "electric vehicles", "heat pumps"]
+
+[project.urls]
+Repository = "https://github.com/ASM-21/ratinggap"
+Issues = "https://github.com/ASM-21/ratinggap/issues"
+Changelog = "https://github.com/ASM-21/ratinggap/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 figures = ["matplotlib>=3.7"]

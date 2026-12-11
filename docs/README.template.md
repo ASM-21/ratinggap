@@ -1,15 +1,15 @@
 # ratinggap
 
-*Rules of thumb, tested.* How wrong are static thermal ratings of grid hardware, in which direction, and which assumption carries the error?
-
 [![CI](https://github.com/ASM-21/ratinggap/actions/workflows/ci.yml/badge.svg)](https://github.com/ASM-21/ratinggap/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
-**Rule tested:** a static thermal rating is a safe, conservative number for an overhead line or a distribution transformer.
+**Rule tested:** A static thermal rating is a safe, conservative number for an overhead line or a distribution transformer. **Verdict: Narrower than claimed.**
 
-**Verdict: Narrower than claimed.** Static line ratings are low in almost every hour, but they stay safe mainly because the design ambient is the hottest hour of the year, which covers for a wind assumption that fails on calm nights. Ambient-adjusted ratings remove that cover and keep the wind assumption: they rate a conductor above what it can carry in {{lines.stations.miami.methods.aar.frac_nonconservative|pct0}} to {{lines.stations.greensboro.methods.aar.frac_nonconservative|pct0}} of hours. Transformer nameplates err the other way, and the hottest day, not insulation aging, sets their real limit. For new EV and heat pump load, a two-design-day transformer check holds for heat pumps but overstates how many EV homes fit by a median of {{electrification.stations.greensboro.scenarios.ev_unmanaged.design_days_overstate_median_homes|int}} in ten.
+**How wrong are static thermal ratings of grid hardware, in which direction, and which assumption carries the error?**
 
-> This is independent personal work, done on my own time. It is separate from my employer, and nothing from that job is connected to it or used in it. It uses only public data: the typical-meteorological-year weather files distributed with pvlib, and parameters published in IEEE Std 738 and IEEE Std C57.91.
+> **Independent personal project.** This is independent personal work, done on my own time. It is separate from my employer, and nothing from that job is connected to it or used in it. It uses only public data: the typical-meteorological-year weather files distributed with pvlib, and parameters published in IEEE Std 738 and IEEE Std C57.91. It describes no utility's actual ratings practice.
+
+The short version: Static line ratings are low in almost every hour, but they stay safe mainly because the design ambient is the hottest hour of the year, which covers for a wind assumption that fails on calm nights. Ambient-adjusted ratings remove that cover and keep the wind assumption: they rate a conductor above what it can carry in {{lines.stations.miami.methods.aar.frac_nonconservative|pct0}} to {{lines.stations.greensboro.methods.aar.frac_nonconservative|pct0}} of hours. Transformer nameplates err the other way, and the hottest day, not insulation aging, sets their real limit. For new EV and heat pump load, a two-design-day transformer check holds for heat pumps but overstates how many EV homes fit by a median of {{electrification.stations.greensboro.scenarios.ev_unmanaged.design_days_overstate_median_homes|int}} in ten.
 
 ## Results
 
@@ -90,6 +90,10 @@ The weather comes from files that ship inside pvlib, so nothing is downloaded. `
 | `src/ratinggap/electrification.py` | EV and heat pump load on a service transformer, full year vs design days, and its falsification (Track 9) |
 | `src/ratinggap/pipeline.py` | Runs everything and writes `results/` |
 
-## Citing
+## Citing and versions
 
-See [CITATION.cff](CITATION.cff). Apache-2.0 licensed; third-party notices are in [NOTICE](NOTICE).
+See [CITATION.cff](CITATION.cff). Changes by version are in [CHANGELOG.md](CHANGELOG.md), and what could make the result stronger is in [ROADMAP.md](ROADMAP.md). Apache-2.0 licensed; third-party notices are in [NOTICE](NOTICE).
+
+---
+
+Part of **Rules of thumb, tested**: each repo takes a rule people repeat, checks it on public data, and gives one verdict: Holds, Fails, or Narrower than claimed. The others are on [github.com/ASM-21](https://github.com/ASM-21).

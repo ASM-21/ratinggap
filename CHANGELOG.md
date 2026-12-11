@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+Documentation only; no code, results or claims changed.
+
+- README opens with the rule and verdict on one line, matching the other Rules of thumb, tested
+  repos, and the independence note now also says the repo describes no utility's ratings practice.
+- Added release notes for 0.2.0 (`docs/RELEASE_NOTES_v0.2.0.md`), project URLs in `pyproject.toml`,
+  and EV and heat pump keywords in `pyproject.toml` and `CITATION.cff`.
+
 ## 0.2.0 (2026-12-11)
 
 Track 9: new EV and heat pump load on a service transformer. Runs the IEEE C57.91 normal-life limit
