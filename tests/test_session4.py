@@ -158,3 +158,56 @@ def test_transient_pinned():
         lo, hi = h[k]["degree_hours_ratio"]
         assert hi <= 1.0  # inertia only trims overheating when weather and current are held per hour
         assert h[k]["peak_c_transient_max"] <= h[k]["peak_c_steady_max"] + 0.5
+
+
+# ---------- session 5: transformer aging under simulated homes ----------
+
+def test_feeder_months_and_flat_load_identity():
+    from ratinggap import feeder_aging as fa
+    m = fa.months()
+    assert len(m) == 365 * 96 and m[0] == 1 and m[31 * 96 - 1] == 1 and m[31 * 96] == 2 and m[-1] == 12
+    flat = np.full(365 * 96, 10.0)
+    hot = np.full(365 * 96, 30.0)
+    assert fa.aging(flat, hot, 1.0)["annual_equivalent_aging"] == pytest.approx(1.0, abs=1e-6)
+    assert fa.equal_life_peak(flat, hot) == pytest.approx(1.0, abs=1e-6)  # rated load at 30 C is normal life
+    cold = np.full(365 * 96, 0.0)
+    assert fa.equal_life_peak(flat, cold) > 1.2
+
+
+def test_feeder_aging_monotone_in_peak():
+    from ratinggap import feeder_aging as fa
+    rng = np.random.default_rng(0)
+    load = 5 + 3 * np.sin(np.arange(365 * 96) / 96 * 2 * np.pi) + rng.uniform(0, 1, 365 * 96)
+    amb = 20 + 10 * np.sin(np.arange(365 * 96) / (365 * 96) * 2 * np.pi)
+    a = [fa.aging(load, amb, p)["annual_equivalent_aging"] for p in (0.8, 1.0, 1.2, 1.4)]
+    assert all(np.diff(a) > 0)
+    assert fa.peak_duration_hours(np.r_[np.zeros(10), np.ones(8), np.zeros(10)]) == 2.0
+
+
+def test_feeder_pinned():
+    p = RES / "feeder_aging.json"
+    if not p.exists():
+        pytest.skip("run scripts/run_feeder_aging.py")
+    h = json.loads(p.read_text())
+    d = pd.DataFrame(h["groups"])
+    assert len(d) == 18
+    assert h["unmet_c_hours_max"] < 50  # the simulated homes hold their setpoints
+    lo, hi = h["iec_aging_at_p_star_range"]
+    assert 0.5 < lo and hi < 2.0
+    assert h["p_star_range"][0] > 1.2  # these loads tolerate peaks well above nameplate
+    duluth = h["gas_to_heat_pump"]["duluth"]
+    assert duluth["needed_ratio"] > duluth["peak_ratio"]  # long cold-weather peaks: the screen understates
+    for k, v in h["heat_pump_to_heat_pump_ev"].items():
+        if v["peak_ratio"] > 1.2:
+            assert v["needed_ratio"] < v["peak_ratio"], k  # short charging peaks: the screen overstates
+    d["chk"] = d.peak_kva_per_home / d.p_star
+    assert np.allclose(d.chk, d.kva_per_home_normal_life, atol=2e-3)
+
+
+def test_paper_matches_results_and_figures_have_data():
+    import sys
+    sys.path.insert(0, str(ROOT / "tools"))
+    import build_paper
+    assert (ROOT / "paper" / "manuscript.md").read_text() == build_paper.build()
+    for f in (ROOT / "figures").glob("fig*.png"):
+        assert (ROOT / "figures" / f"{f.stem}_data.csv").exists(), f.name

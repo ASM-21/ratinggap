@@ -70,7 +70,7 @@ def render() -> str:
     return "\n".join([BEGIN, "", "### Session 1: typical-year weather, seven climates", "",
                       f"Case: {case}. Bracket = reported calms set to 1.03 m/s (low) and 0 m/s (high); "
                       "headroom and variance shares are for the 0 m/s treatment.", "", table, "", *findings, "",
-                      render_actual(), "", render_session3(), "", render_session4(), "", END])
+                      render_actual(), "", render_session3(), "", render_session4(), "", render_session5(), "", END])
 
 
 def render_actual() -> str:
@@ -288,6 +288,69 @@ def render_session4() -> str:
         f"to {ex['transient_exposed'][0]:.2f} to {ex['transient_exposed'][1]:.2f} times. Weather is still held constant within "
         f"each hour, since no open sub-hourly record reached this workspace.")
     return "\n".join(lines)
+
+
+def render_session5() -> str:
+    path = ROOT / "results" / "feeder_aging.json"
+    if not path.exists():
+        return "### Session 5: transformers under simulated homes\n\nPending: run scripts/run_feeder_aging.py."
+    fh = json.loads(path.read_text())
+    d = pd.DataFrame(fh["groups"])
+    label = {"gas_ac": "gas heat and central AC", "heat_pump": "heat pump", "heat_pump_ev": "heat pump and EV"}
+    tn = {**NAMES, **NICE}
+    lo, hi = d.loc[d.p_star.idxmin()], d.loc[d.p_star.idxmax()]
+    win, summ = d[d.peak_month.isin([12, 1, 2])], d[d.peak_month.isin([6, 7, 8, 9])]
+    shift = fh["p_star_change_gas_to_heat_pump"]
+    down = {k: v for k, v in shift.items() if v < 0}
+    up = {k: v for k, v in shift.items() if v > 0}
+    lines = ["### Session 5: transformers under simulated homes", "",
+             "Six homes per group simulated for a year at 15-minute resolution with NREL OCHRE: one ResStock house with gas heat and "
+             "central AC, with an air-source heat pump, and with a heat pump plus a Level 2 electric car, in six TMY3 climates. "
+             "The transformer is sized so its annual 15-minute kVA peak is p times nameplate.", ""]
+    s = (f"19. **The same percent-of-nameplate peak means very different aging.** The annual peak at which insulation ages at "
+         f"the normal rate runs from {lo.p_star:.2f} times nameplate ({label[lo.scenario]}, {tn[lo.climate]}) to "
+         f"{hi.p_star:.2f} ({label[hi.scenario]}, {tn[hi.climate]}), because these loads sit far below their peak most of the "
+         f"time (load factor {fh['load_factor_range'][0]:.2f} to {fh['load_factor_range'][1]:.2f}). Sized for a 120% annual "
+         f"peak, a transformer uses at most {pct(fh['aging_at_120_range'][1], 1)} of normal insulation life in a year in any "
+         f"group, and the worst group still ages it {fh['aging_at_120_ratio_max_over_min']:,.0f} times faster than the best.")
+    if len(win) and len(summ):
+        s += (f" The {len(win)} winter-peaking groups tolerate {win.p_star.min():.2f} to {win.p_star.max():.2f} times "
+              f"nameplate, the {len(summ)} summer-peaking groups {summ.p_star.min():.2f} to {summ.p_star.max():.2f}.")
+    s += (f" The longest stretch at or above 80% of the annual peak runs {fh['longest_run_above_80pct_h_range'][0]:.2f} to "
+          f"{fh['longest_run_above_80pct_h_range'][1]:.2f} hours across groups.")
+    s += (f" Transformer-parameter variants move the tolerable peak within {fh['p_star_variant_span'][0]:.2f} to "
+          f"{fh['p_star_variant_span'][1]:.2f}; sized at that peak, Alliander's IEC 60076-7 model gives annual aging of "
+          f"{fh['iec_aging_at_p_star_range'][0]:.2f} to {fh['iec_aging_at_p_star_range'][1]:.2f} times normal.")
+    lines.append(s)
+    g2h, h2e = fh["gas_to_heat_pump"], fh["heat_pump_to_heat_pump_ev"]
+    cold = max(g2h, key=lambda k: g2h[k]["needed_ratio"] / g2h[k]["peak_ratio"])
+    ev = {k: v for k, v in h2e.items() if v["peak_ratio"] > 1.2}
+    run = d[(d.scenario == "heat_pump") & (d.climate == cold)].longest_run_above_80pct_h.iloc[0]
+    none = [k for k, v in h2e.items() if v["peak_ratio"] < 1.02]
+    some = {k: v for k, v in h2e.items() if 1.02 <= v["peak_ratio"] <= 1.2}
+    mid = ""
+    if none:
+        mid += f"Where heating sets the peak ({_and(tn[k] for k in none)}), the car changes neither. "
+    for k, v in some.items():
+        mid += (f"In {tn[k]} it adds {pct(v['peak_ratio'] - 1, 0)} to the peak and {pct(v['needed_ratio'] - 1, 0)} to the "
+                f"needed nameplate. ")
+    lines.append(
+        f"20. **A percent-of-peak screen misjudges electrification in both directions.** Swapping gas heat for a heat pump in "
+        f"{tn[cold]} raises the per-home peak {g2h[cold]['peak_ratio']:.1f} times but the nameplate needed for normal life "
+        f"{g2h[cold]['needed_ratio']:.1f} times, because cold spells hold the heat pump and its backup near peak for up to "
+        f"{run:.2f} hours. Adding a Level 2 car raises the per-home peak "
+        f"{pct(min(v['peak_ratio'] for v in ev.values()) - 1, 0)} to {pct(max(v['peak_ratio'] for v in ev.values()) - 1, 0)} in "
+        f"{_and(tn[k] for k in ev)}, but the nameplate needed for normal life only "
+        f"{pct(min(v['needed_ratio'] for v in ev.values()) - 1, 0)} to {pct(max(v['needed_ratio'] for v in ev.values()) - 1, 0)}, "
+        f"because evening charging peaks are short. " + mid + "These groups are six "
+        f"copies of one house under shared weather (diversity factor {fh['diversity_factor_range'][0]:.2f} to "
+        f"{fh['diversity_factor_range'][1]:.2f}), so they peak together more than a real street would.")
+    return "\n".join(lines)
+
+
+def _and(xs):
+    xs = list(xs)
+    return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
 
 
 def render_sobol(d: dict) -> str:

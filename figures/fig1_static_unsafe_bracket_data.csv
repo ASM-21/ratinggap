@@ -1,0 +1,26 @@
+label,source,lo,hi
+Berkeley 2016,Airport station,0,0.000427
+Sioux Falls SD 2017,Reanalysis (NSRDB),0.000671,0.000671
+Duluth TMY3,Typical year (TMY3),2.9e-05,0.000713
+Oklahoma City TMY3,Typical year (TMY3),2.9e-05,0.001027
+Berkeley 2017,Airport station,0,0.001056
+Golden CO 2017,Reanalysis (NSRDB),0.001184,0.001184
+San Francisco TMY3,Typical year (TMY3),0,0.001227
+Table Mountain CO 2017,Reanalysis (NSRDB),0.001284,0.001284
+Fort Peck MT 2017,Reanalysis (NSRDB),0.001498,0.001498
+Lamont OK 2017,Reanalysis (NSRDB),0.001869,0.001869
+Bondville IL 2017,Reanalysis (NSRDB),0.002383,0.002383
+Helena TMY3,Typical year (TMY3),0.000171,0.003425
+Desert Rock NV 2017,Reanalysis (NSRDB),0.003482,0.003482
+Minneapolis 2017,Airport station,0,0.004053
+Denver TMY3,Typical year (TMY3),0.0004,0.00508
+Minneapolis 2016,Airport station,0,0.00592
+Goodwin Creek MS 2017,Reanalysis (NSRDB),0.007463,0.007463
+Houston TMY3,Typical year (TMY3),0.000371,0.008333
+Phoenix TMY3,Typical year (TMY3),0.003425,0.022489
+Orlando 2017,Airport station,0.000285,0.02597
+Orlando 2016,Airport station,0.000171,0.030254
+Austin 2016,Airport station,0.000256,0.057776
+Austin 2017,Airport station,0.000458,0.058452
+Tempe 2016,Airport station,0.001025,0.06842
+Tempe 2017,Airport station,0.001313,0.071718

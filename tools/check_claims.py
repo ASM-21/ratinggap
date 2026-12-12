@@ -87,8 +87,28 @@ def check(readme: str, root: Path = ROOT) -> list[str]:
     return errors
 
 
+def check_paper(root: Path = ROOT) -> list[str]:
+    """The manuscript must match what tools/build_paper.py renders now, and carry no overclaim."""
+    path = root / "paper" / "manuscript.md"
+    if not path.exists():
+        return []
+    import build_paper
+    errors = []
+    text = path.read_text()
+    if text != build_paper.build():
+        errors.append("paper/manuscript.md differs from results/ (run: python tools/build_paper.py)")
+    prose = normalize(strip_code(text)).lower()
+    for phrase in FORBIDDEN_CLAIMS:
+        if phrase in prose:
+            errors.append(f"overclaim in manuscript prose: {phrase!r}")
+    for phrase in ("not peer reviewed", "independently", "does not represent the views of any employer"):
+        if phrase not in prose:
+            errors.append(f"manuscript statement missing: {phrase!r}")
+    return errors
+
+
 if __name__ == "__main__":
-    errs = check((ROOT / "README.md").read_text())
+    errs = check((ROOT / "README.md").read_text()) + check_paper()
     for e in errs:
         print("FAIL:", e)
     print("claims check:", "FAILED" if errs else "OK")

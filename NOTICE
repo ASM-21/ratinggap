@@ -55,6 +55,13 @@ This product includes third-party material under its own licence:
    are not redistributed. Extraction: scripts/extract_station_climate.py; per-file hashes in
    data/climate/SOURCE.txt. Wet bulb is computed with psychrolib (MIT), installed by the extract extra.
 
+9. data/ochre/: 15-minute load sums for groups of simulated homes, produced by NREL OCHRE
+   (https://github.com/NREL/OCHRE) at commit 0bf050355048a92301ece3122f8e5043889ad81c, version 0.9.2,
+   from the ResStock sample inputs it ships (bldg0112631) and this repo's TMY3 files. BSD-3-Clause,
+   see LICENSES/NREL-OCHRE-BSD-3-Clause.txt. Generator: scripts/simulate_ochre_homes.py; input and
+   output hashes in data/ochre/SOURCE.txt. stubs/tkinter is an empty placeholder package so OCHRE
+   imports without a display; it contains no third-party code.
+
 Runtime dependency linerate (Statnett SF, MIT licence) is installed from PyPI, not vendored.
 Optional extras install transformer-thermal-model (Alliander N.V. and contributors, MPL-2.0),
 used only as a cross-check in scripts/run_transformer.py, and SALib (MIT), used only in

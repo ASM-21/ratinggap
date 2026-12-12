@@ -1,0 +1,15 @@
+Simulated with NREL OCHRE (https://github.com/NREL/OCHRE, BSD-3-Clause) at commit 0bf050355048a92301ece3122f8e5043889ad81c, version 0.9.2, by scripts/simulate_ochre_homes.py.
+OCHRE input files used (from ochre/defaults/Input Files):
+  bldg0112631-up00.xml sha256 f612ff6efb9a7cf87fa4e0383a7f07fc7392920073474071d7ad6d77c34037c8
+  bldg0112631-up11.xml sha256 1b56f3aada03252e29b0ad229a1a7271dbcbd0d7d7d5b028c2590494a1656945
+  bldg0112631_schedule.csv sha256 880c5bcff13a1528f361bb1b99ade5bb246970bcd5b0caeee948f7cec3a3da54
+Weather (data/weather, gzipped):
+  duluth sha256 d74e9662d88cded075186453600110292f38195e7cef00ac048502221a885c09
+  denver sha256 08927943ee2639424595be58a58323b376616ed8e9edf70eac33674b5ca98ffc
+  oklahoma_city sha256 c93c047abc5bb20bf216b6288a7611f193d6eaea1c3987d3b099f30e1d97e26b
+  houston sha256 404501241545a37dc358f8bc7b61e4a6775f4815aff92c16cced61d14bd0a59d
+  phoenix sha256 b6c0f1964da21e233726ecafd042f07e310e82199ecb6f95f8889791b5283071
+  san_francisco sha256 f8050f943aed5f891ef0e770a0ee3f89d1a42a7d4299f428a192d76027e01aa2
+feeder_loads.npz sha256 10546f1eaa9855e03d4044f65ed40935b13d505395cd27296d9073e8a78e92ae
+Arrays: '<scenario>|<climate>|<series>' at 15-minute resolution from 2018-01-01 00:00 local standard time, summed over six homes, kW or kVAR.
+Design: {"scenarios": ["gas_ac", "heat_pump", "heat_pump_ev"], "climates": {"duluth": "USA_MN_Duluth.Intl.AP.727450", "denver": "USA_CO_Denver.Intl.AP.725650", "oklahoma_city": "USA_OK_Oklahoma.City-Will.Rogers.World.AP.723530", "houston": "USA_TX_Houston-Bush.Intercontinental.AP.722430", "phoenix": "USA_AZ_Phoenix-Sky.Harbor.Intl.AP.722780", "san_francisco": "USA_CA_San.Francisco.Intl.AP.724940"}, "n_homes": 6, "heating_setpoints_c": [20.0, 21.0, 19.5, 22.0, 20.5, 21.5], "cooling_setpoints_c": [24.0, 25.0, 23.0, 26.0, 24.5, 23.5], "sizing_reference": "denver", "unmet_tolerance_c_hours": 20.0, "step_up": 1.25, "max_rounds": 5}
