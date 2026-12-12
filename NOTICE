@@ -62,6 +62,12 @@ This product includes third-party material under its own licence:
    output hashes in data/ochre/SOURCE.txt. stubs/tkinter is an empty placeholder package so OCHRE
    imports without a display; it contains no third-party code.
 
+10. data/bdg2_meters/sample.npz: 24 building-years of normalized hourly electricity and site air
+    temperature from Building Data Genome 2 (commit 9b97ccbe90096aff42ed4fd6493bf7ae692d7118),
+    CC BY-SA 4.0, kept so tests can recompute results; derivatives of it stay CC BY-SA 4.0. The full
+    meter file (data/meters/cleaned/electricity_cleaned.csv) is not redistributed; its hash is in
+    data/bdg2_meters/SOURCE.txt and scripts/run_building_aging.py.
+
 Runtime dependency linerate (Statnett SF, MIT licence) is installed from PyPI, not vendored.
 Optional extras install transformer-thermal-model (Alliander N.V. and contributors, MPL-2.0),
 used only as a cross-check in scripts/run_transformer.py, and SALib (MIT), used only in

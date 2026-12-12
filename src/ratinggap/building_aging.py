@@ -1,0 +1,76 @@
+"""Track 2c: transformer aging under measured building loads (Building Data Genome 2).
+
+Each building-year is treated as if one transformer served it alone, sized so the year's hourly
+peak is p times nameplate. The Clause 7 model (src/ratinggap/transformer.py) is marched over
+the year for every building at once, and p_star, the peak at which yearly insulation aging
+equals normal life, is found by bisection for all buildings together.
+
+The vectorized march keeps no full time-series state: it carries the top-oil and hot-spot
+rises as vectors over buildings and accumulates the aging factor, so a thousand building-years
+fit in memory.
+"""
+
+from __future__ import annotations
+
+import numpy as np
+
+from . import transformer as tx
+
+
+def mean_aging(shape: np.ndarray, ambient_c: np.ndarray, peak_pu: np.ndarray, step_min: float,
+               spec: tx.TransformerSpec = tx.DISTRIBUTION_65C) -> tuple[np.ndarray, np.ndarray]:
+    """Mean aging factor and maximum hot spot per column.
+
+    shape: (T, N) load divided by its own annual peak (so its maximum is 1).
+    ambient_c: (T, N) air temperature. peak_pu: (N,) peak loading as a multiple of nameplate.
+    """
+    r, n, m = spec.loss_ratio_r, spec.n, spec.m
+    a_o = np.exp(-step_min / spec.tau_oil_min)
+    a_w = np.exp(-step_min / spec.tau_winding_min)
+    p = np.asarray(peak_pu, float)
+    k0 = shape[0] * p
+    to = spec.top_oil_rise_rated_k * ((k0 ** 2 * r + 1) / (r + 1)) ** n
+    h = spec.hot_spot_gradient_rated_k * k0 ** (2 * m)
+    acc = np.zeros_like(p)
+    hs_max = np.full_like(p, -np.inf)
+    for i in range(shape.shape[0]):
+        k = shape[i] * p
+        to_u = spec.top_oil_rise_rated_k * ((k ** 2 * r + 1) / (r + 1)) ** n
+        h_u = spec.hot_spot_gradient_rated_k * k ** (2 * m)
+        to = to_u + (to - to_u) * a_o
+        h = h_u + (h - h_u) * a_w
+        hs = ambient_c[i] + to + h
+        acc += tx.aging_factor(hs)
+        np.maximum(hs_max, hs, out=hs_max)
+    return acc / shape.shape[0], hs_max
+
+
+def equal_life_peak(shape: np.ndarray, ambient_c: np.ndarray, step_min: float, iters: int = 40,
+                    spec: tx.TransformerSpec = tx.DISTRIBUTION_65C, target: float = 1.0) -> np.ndarray:
+    """p_star for every column: the annual peak (x nameplate) at which mean aging equals target."""
+    lo = np.full(shape.shape[1], 0.3)
+    hi = np.full(shape.shape[1], 5.0)
+    for _ in range(iters):
+        mid = 0.5 * (lo + hi)
+        a, _ = mean_aging(shape, ambient_c, mid, step_min, spec)
+        below = a < target
+        lo = np.where(below, mid, lo)
+        hi = np.where(below, hi, mid)
+    return 0.5 * (lo + hi)
+
+
+def longest_run_hours(shape: np.ndarray, frac: float, step_min: float) -> np.ndarray:
+    """Longest run of consecutive steps at or above frac of the annual peak, per column, in hours."""
+    above = shape >= frac
+    best = np.zeros(shape.shape[1])
+    run = np.zeros(shape.shape[1])
+    for i in range(shape.shape[0]):
+        run = np.where(above[i], run + 1, 0)
+        best = np.maximum(best, run)
+    return best * step_min / 60.0
+
+
+def to_hourly(x: np.ndarray, steps_per_hour: int) -> np.ndarray:
+    """Average a (T, ...) array of sub-hourly steps into hours."""
+    t = x.shape[0] // steps_per_hour * steps_per_hour
+    return x[:t].reshape(t // steps_per_hour, steps_per_hour, *x.shape[1:]).mean(axis=1)

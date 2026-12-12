@@ -70,6 +70,16 @@ def main():
         },
     }
     out["verdict"] = "survives" if all(out["verdict_by_asset"].values()) else "fails"
+    # Re-test added after the verdict, on measured loads (session 6). It does not change the pre-stated verdict above.
+    ba_path = RES / "building_aging.json"
+    if ba_path.exists():
+        b = json.loads(ba_path.read_text())
+        out["transformers_measured_retest"] = {
+            "what": "share of explained variance in log p_star across measured building-years carried by air temperature "
+                    "in the top 10% of load hours, against load shape (Shapley split)",
+            "ambient_share": b["ambient_share_of_explained_variance"], "n_building_years": b["n_building_years"],
+            "below_half": b["ambient_share_of_explained_variance"] < 0.5,
+        }
     (RES / "cross_track.json").write_text(json.dumps(out, indent=2) + "\n")
     print(json.dumps(out, indent=2))
 

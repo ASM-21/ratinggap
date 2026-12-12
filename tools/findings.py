@@ -70,7 +70,7 @@ def render() -> str:
     return "\n".join([BEGIN, "", "### Session 1: typical-year weather, seven climates", "",
                       f"Case: {case}. Bracket = reported calms set to 1.03 m/s (low) and 0 m/s (high); "
                       "headroom and variance shares are for the 0 m/s treatment.", "", table, "", *findings, "",
-                      render_actual(), "", render_session3(), "", render_session4(), "", render_session5(), "", END])
+                      render_actual(), "", render_session3(), "", render_session4(), "", render_session5(), "", render_session6(), "", END])
 
 
 def render_actual() -> str:
@@ -351,6 +351,46 @@ def render_session5() -> str:
 def _and(xs):
     xs = list(xs)
     return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
+
+
+def render_session6() -> str:
+    path = ROOT / "results" / "building_aging.json"
+    if not path.exists():
+        return ""
+    b = json.loads(path.read_text())
+    q = b["p_star_quantiles"]
+    ot = b["ochre_transfer"]
+    lines = ["### Session 6: transformers under measured building loads", "",
+             f"Hourly electricity for {b['n_buildings']:,} buildings at {b['n_sites']} Building Data Genome 2 sites (North "
+             f"America and Europe; sites in excluded grid regions and sites without coordinates left out), 2016 and 2017, "
+             f"{b['n_building_years']:,} building-years after quality rules. Each is treated as if one transformer served it.", ""]
+    lines.append(
+        f"21. **Load shape, not climate, sets how hard a transformer can be peaked.** The annual peak at which a dedicated "
+        f"transformer ages at the normal rate has a median of {q['p50']:.2f} times nameplate ({q['p5']:.2f} at the 5th "
+        f"percentile, {q['p95']:.2f} at the 95th); {pct(b['share_below_1_2'], 1)} of building-years fall below 1.2. Load factor "
+        f"alone ranks it at Spearman {b['spearman_p_star_vs_load_factor']:.2f}. Air temperature in the top 10% of load hours "
+        f"carries {pct(b['ambient_share_of_explained_variance'], 0)} of the explained variance and load shape "
+        f"{pct(b['shape_share_of_explained_variance'], 0)}. Sites do differ ({pct(b['between_site_share_of_log_variance'], 0)} of the "
+        f"variance lies between them), but through their buildings' load shapes rather than their weather; building use type "
+        f"explains {pct(b['use_type_share_of_log_variance'], 1)}. "
+        f"A three-feature screen (load factor, air temperature in peak hours, longest run near peak) fitted with each site "
+        f"left out reaches R-squared {b['loso_r2_log']:.2f} on the left-out site, within 10% of the true value for "
+        f"{pct(b['loso_within_10pct'], 0)} of building-years against {pct(b['constant_within_10pct'], 0)} for a single "
+        f"constant. Fitted on these mostly non-residential buildings and applied to the 18 simulated home groups, it ranks them at "
+        f"Spearman {ot['spearman']:.2f} and lands a median {ot['median_ratio_screen_over_actual']:.2f} times their true value. "
+        f"Hourly data understates the tolerable peak relative to the hourly peak ({b['hourly_over_15min_p_star'][0]:.2f} to "
+        f"{b['hourly_over_15min_p_star'][1]:.2f} of the 15-minute value) but calls for a nameplate between "
+        f"{pct(1 - b['hourly_over_15min_needed_nameplate'][0], 1)} smaller and "
+        f"{pct(b['hourly_over_15min_needed_nameplate'][1] - 1, 1)} larger, because the oil's time constant spans hours. {b['spiky_building_years']} building-years whose peak exceeds 2.5 times "
+        f"their 99.5th percentile were set aside; they tolerate more (median {b['p_star_quantiles_spiky_only']['p50']:.2f}).")
+    c = json.loads((ROOT / "results" / "cross_track.json").read_text()).get("transformers_measured_retest")
+    if c:
+        lines.append(
+            f"22. **Re-tested on measured loads, the transformer half of the cross-track hypothesis holds.** Finding 17's "
+            f"failure came from a 2 x 2 design whose ranges set the answer. Across {c['n_building_years']:,} measured "
+            f"building-years, air temperature carries {pct(c['ambient_share'], 0)} of the explained variance in the tolerable "
+            f"peak. The pre-stated verdict stays as scored; this is a second test added afterwards, and is labelled as such.")
+    return "\n".join(lines)
 
 
 def render_sobol(d: dict) -> str:

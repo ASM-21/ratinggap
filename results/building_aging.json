@@ -1,0 +1,114 @@
+{
+  "sites": [
+    "Bear",
+    "Bull",
+    "Cockatoo",
+    "Crow",
+    "Fox",
+    "Hog",
+    "Lamb",
+    "Moose",
+    "Mouse",
+    "Panther",
+    "Robin",
+    "Shrew",
+    "Wolf"
+  ],
+  "excluded_sites": [
+    "Rat",
+    "Peacock"
+  ],
+  "counts": {
+    "2016": {
+      "meters_in": 994,
+      "coverage_or_zero_fail": 292,
+      "spike_fail": 72,
+      "weather_fail": 0,
+      "kept": 630
+    },
+    "2017": {
+      "meters_in": 994,
+      "coverage_or_zero_fail": 127,
+      "spike_fail": 68,
+      "weather_fail": 11,
+      "kept": 788
+    }
+  },
+  "n_building_years": 1418,
+  "n_buildings": 888,
+  "n_sites": 13,
+  "p_star_quantiles": {
+    "p5": 1.322,
+    "p25": 1.5,
+    "p50": 1.657,
+    "p75": 1.87,
+    "p95": 2.348
+  },
+  "share_below_1_2": 0.013,
+  "share_below_1_0": 0.0,
+  "load_factor_quantiles": [
+    0.144,
+    0.446,
+    0.738
+  ],
+  "between_site_share_of_log_variance": 0.479,
+  "use_type_share_of_log_variance": 0.025,
+  "p_star_median_by_use": {
+    "Education": 1.662,
+    "Office": 1.643,
+    "Lodging/residential": 1.67,
+    "Entertainment/public assembly": 1.719,
+    "Public services": 1.543,
+    "Parking": 1.505
+  },
+  "p_star_median_by_site": {
+    "Bear": 1.555,
+    "Bull": 2.386,
+    "Cockatoo": 1.631,
+    "Crow": 1.606,
+    "Fox": 1.441,
+    "Hog": 1.632,
+    "Lamb": 1.907,
+    "Moose": 1.561,
+    "Mouse": 1.611,
+    "Panther": 1.564,
+    "Robin": 1.672,
+    "Shrew": 1.627,
+    "Wolf": 1.708
+  },
+  "spearman_p_star_vs_load_factor": -0.79,
+  "screen_coefficients": {
+    "intercept": 0.676,
+    "log_load_factor": -0.1029,
+    "ambient_top10_c": -0.0035,
+    "log_run80_h": -0.0883
+  },
+  "loso_r2_log": 0.566,
+  "loso_mae": 0.146,
+  "constant_mae": 0.242,
+  "loso_within_10pct": 0.704,
+  "constant_within_10pct": 0.423,
+  "ochre_transfer": {
+    "spearman": 0.92,
+    "median_ratio_screen_over_actual": 0.969,
+    "mae": 0.086
+  },
+  "hourly_over_15min_p_star": [
+    0.872,
+    0.996
+  ],
+  "hourly_over_15min_median": 0.949,
+  "hourly_over_15min_needed_nameplate": [
+    0.992,
+    1.015
+  ],
+  "r2_in_sample_log": 0.767,
+  "ambient_share_of_explained_variance": 0.09,
+  "shape_share_of_explained_variance": 0.91,
+  "spiky_building_years": 140,
+  "p_star_quantiles_spiky_only": {
+    "p5": 1.989,
+    "p50": 2.436,
+    "p95": 2.723
+  }
+}

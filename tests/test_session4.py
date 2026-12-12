@@ -211,3 +211,47 @@ def test_paper_matches_results_and_figures_have_data():
     assert (ROOT / "paper" / "manuscript.md").read_text() == build_paper.build()
     for f in (ROOT / "figures").glob("fig*.png"):
         assert (ROOT / "figures" / f"{f.stem}_data.csv").exists(), f.name
+
+
+# ---------- session 6: measured building loads ----------
+
+def test_vectorized_solver_identities_and_scalar_agreement():
+    from ratinggap import building_aging as ba
+    from ratinggap import feeder_aging as fa
+    T = 8760
+    shape = np.ones((T, 2))
+    amb = np.column_stack([np.full(T, 30.0), np.full(T, 0.0)])
+    p = ba.equal_life_peak(shape, amb, 60.0)
+    assert p[0] == pytest.approx(1.0, abs=1e-6) and p[1] > 1.2
+    rng = np.random.default_rng(1)
+    load = 5 + 3 * np.sin(np.arange(365 * 96) / 96 * 2 * np.pi) + rng.uniform(0, 1, 365 * 96)
+    a = 15 + 10 * np.sin(np.arange(365 * 96) / (365 * 96) * 2 * np.pi)
+    vec = ba.equal_life_peak((load / load.max())[:, None], a[:, None], 15.0)[0]
+    assert vec == pytest.approx(fa.equal_life_peak(load, a), rel=1e-6)
+    assert ba.longest_run_hours(np.array([[0.0], [0.9], [0.95], [0.5]]), 0.8, 60.0)[0] == 2.0
+    assert ba.to_hourly(np.arange(8.0), 4).tolist() == [1.5, 5.5]
+
+
+def test_building_sample_recomputes():
+    from ratinggap import building_aging as ba
+    z = np.load(ROOT / "data" / "bdg2_meters" / "sample.npz")
+    for year in (2016, 2017):
+        shape, amb = z[f"{year}_shape"].astype(float), z[f"{year}_ambient"].astype(float)
+        assert np.allclose(shape.max(axis=0), 1.0, atol=1e-6)
+        p = ba.equal_life_peak(shape, amb, 60.0)
+        assert np.allclose(p, z[f"{year}_p_star"], rtol=2e-4)  # float32 storage of the inputs
+
+
+def test_building_results_pinned():
+    h = json.loads((RES / "building_aging.json").read_text())
+    assert h["n_building_years"] > 1000 and h["n_sites"] == 13
+    assert not set(h["sites"]) & {"Rat", "Peacock"}
+    assert h["ambient_share_of_explained_variance"] < 0.5 < h["shape_share_of_explained_variance"]
+    assert h["loso_mae"] < h["constant_mae"] and h["loso_within_10pct"] > h["constant_within_10pct"]
+    assert h["ochre_transfer"]["spearman"] > 0.7
+    lo, hi = h["hourly_over_15min_needed_nameplate"]
+    assert 0.97 < lo and hi < 1.03
+    d = pd.read_csv(RES / "building_aging.csv")
+    assert d.groupby(["building_id", "year"]).size().max() == 1
+    c = json.loads((RES / "cross_track.json").read_text())
+    assert c["verdict"] == "fails" and c["transformers_measured_retest"]["below_half"]

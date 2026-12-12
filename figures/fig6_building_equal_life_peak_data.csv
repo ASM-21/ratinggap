@@ -1,0 +1,1419 @@
+building_id,year,site,use,load_factor,ambient_top10_c,longest_run_80_h,p_star
+Robin_public_Carolina,2016,Robin,Public services,0.54401,9.1978,12,1.6734
+Robin_lodging_Dorthy,2016,Robin,Lodging/residential,0.45813,8.7123,4,1.9001
+Robin_education_Zenia,2016,Robin,Education,0.55813,12.841,12,1.5525
+Robin_office_Dina,2016,Robin,Office,0.47007,11.829,9,1.7123
+Robin_education_Derick,2016,Robin,Education,0.58838,19.344,11,1.557
+Robin_education_Della,2016,Robin,Education,0.089398,7.2508,7,1.9483
+Robin_education_Leslie,2016,Robin,Education,0.58765,16.833,10,1.5981
+Robin_office_Sammie,2016,Robin,Office,0.51571,10.643,10,1.6761
+Robin_education_Mercedes,2016,Robin,Education,0.46232,20.267,9,1.72
+Robin_education_Julius,2016,Robin,Education,0.54522,10.307,9,1.5508
+Robin_education_Lashandra,2016,Robin,Education,0.39722,11.108,10,1.5634
+Robin_education_Lizbeth,2016,Robin,Education,0.53699,21.452,12,1.6168
+Robin_office_Gayle,2016,Robin,Office,0.46009,13.135,9,1.6172
+Robin_office_Shirlene,2016,Robin,Office,0.51963,14.095,9,1.5939
+Robin_education_Madeline,2016,Robin,Education,0.53585,14.306,1,1.9534
+Robin_lodging_Phillip,2016,Robin,Lodging/residential,0.45343,8.1003,4,1.8391
+Robin_education_Jasper,2016,Robin,Education,0.67044,15.908,10,1.4784
+Robin_office_Wai,2016,Robin,Office,0.40373,17.43,10,1.6341
+Robin_education_Terrance,2016,Robin,Education,0.56166,16.816,11,1.584
+Robin_lodging_Elmer,2016,Robin,Lodging/residential,0.47452,8.2448,4,1.847
+Robin_office_Addie,2016,Robin,Office,0.46677,17.529,9,1.6333
+Robin_education_Cecilia,2016,Robin,Education,0.41495,19.95,10,1.6964
+Robin_education_Kiera,2016,Robin,Education,0.44913,13.499,8,1.6697
+Robin_lodging_Pricilla,2016,Robin,Lodging/residential,0.40452,5.6888,10,1.8133
+Robin_education_So,2016,Robin,Education,0.68934,11.814,10,1.5052
+Robin_office_Maryann,2016,Robin,Office,0.65412,13.744,11,1.469
+Robin_office_Serena,2016,Robin,Office,0.37134,16.145,8,1.7888
+Robin_education_Derrick,2016,Robin,Education,0.60559,16.229,11,1.5478
+Robin_education_Megan,2016,Robin,Education,0.52969,17.369,9,1.6084
+Robin_office_Adolph,2016,Robin,Office,0.52515,14.633,10,1.6523
+Robin_office_Lindsay,2016,Robin,Office,0.22765,9.0281,7,1.8328
+Robin_education_Takako,2016,Robin,Education,0.60978,14.97,9,1.579
+Robin_lodging_Oliva,2016,Robin,Lodging/residential,0.44726,6.4858,10,1.804
+Robin_office_Victor,2016,Robin,Office,0.45307,14.119,8,1.6582
+Robin_education_Margarito,2016,Robin,Education,0.56397,21.294,9,1.6387
+Robin_public_Cami,2016,Robin,Public services,0.63844,17.936,13,1.4462
+Robin_education_Kristopher,2016,Robin,Education,0.55929,12.908,12,1.6854
+Robin_education_Billi,2016,Robin,Education,0.408,12.101,9,1.621
+Robin_lodging_Celia,2016,Robin,Lodging/residential,0.41636,9.0841,4,1.9287
+Robin_office_Donald,2016,Robin,Office,0.44648,11.452,10,1.7167
+Robin_assembly_Colleen,2016,Robin,Entertainment/public assembly,0.34369,9.9919,4,1.8746
+Robin_office_Soledad,2016,Robin,Office,0.34165,10.405,8,1.9776
+Robin_education_Audrea,2016,Robin,Education,0.52519,19.271,1,1.9281
+Robin_office_Saul,2016,Robin,Office,0.38888,7.0572,12,1.8099
+Robin_lodging_Donna,2016,Robin,Lodging/residential,0.48952,9.3588,3,1.87
+Robin_office_Antonina,2016,Robin,Office,0.642,18.3,13,1.4602
+Robin_office_Zelma,2016,Robin,Office,0.60364,14.004,11,1.5502
+Robin_lodging_Renea,2016,Robin,Lodging/residential,0.47474,10.265,4,1.8912
+Robin_lodging_Armand,2016,Robin,Lodging/residential,0.54766,9.3779,5,1.7596
+Robin_education_Karyl,2016,Robin,Education,0.14986,7.7786,8,1.862
+Robin_lodging_Janie,2016,Robin,Lodging/residential,0.41355,4.7323,12,1.7989
+Fox_lodging_Stephen,2016,Fox,Lodging/residential,0.58892,24.315,9,1.4987
+Fox_education_Virginia,2016,Fox,Education,0.16517,14.31,6,1.9725
+Fox_lodging_Stephan,2016,Fox,Lodging/residential,0.61407,30.551,15,1.4278
+Fox_office_Israel,2016,Fox,Office,0.60105,25.127,12,1.3916
+Fox_education_Lilly,2016,Fox,Education,0.61154,26.334,11,1.4014
+Fox_education_Kris,2016,Fox,Education,0.36072,35.803,13,1.468
+Fox_education_Gayla,2016,Fox,Education,0.48754,25.114,10,1.4322
+Fox_lodging_Warren,2016,Fox,Lodging/residential,0.5455,32.823,12,1.4576
+Fox_education_Andre,2016,Fox,Education,0.68697,23.3,16,1.3879
+Fox_retail_Manie,2016,Fox,Retail,0.55144,22.346,37,1.3376
+Fox_assembly_Emma,2016,Fox,Entertainment/public assembly,0.54342,24.785,11,1.5167
+Fox_education_Willis,2016,Fox,Education,0.7817,36.146,839,1.1584
+Fox_education_Charles,2016,Fox,Education,0.27776,37.22,4,1.7875
+Fox_office_Gaylord,2016,Fox,Office,0.37784,35.782,9,1.4207
+Fox_office_Margarita,2016,Fox,Office,0.4697,33.801,6,1.6297
+Fox_lodging_Frances,2016,Fox,Lodging/residential,0.58484,37.02,15,1.429
+Fox_office_Clayton,2016,Fox,Office,0.40865,35.964,9,1.5767
+Fox_office_Demetrius,2016,Fox,Office,0.35128,12.264,6,1.8973
+Fox_office_Berniece,2016,Fox,Office,0.28183,12.083,14,1.7786
+Fox_office_Susanne,2016,Fox,Office,0.32995,35.736,6,1.498
+Fox_office_Alice,2016,Fox,Office,0.76116,28.978,16,1.2405
+Fox_education_Leota,2016,Fox,Education,0.5838,26.083,11,1.4032
+Fox_assembly_Adrianne,2016,Fox,Entertainment/public assembly,0.3399,26.52,16,1.5903
+Fox_lodging_Morris,2016,Fox,Lodging/residential,0.66541,22.606,12,1.4169
+Fox_education_Theodore,2016,Fox,Education,0.88188,25.626,1786,1.1334
+Fox_assembly_Jerrod,2016,Fox,Entertainment/public assembly,0.04481,33.459,2,2.2807
+Fox_assembly_Gary,2016,Fox,Entertainment/public assembly,0.60961,27.345,14,1.4469
+Fox_office_Molly,2016,Fox,Office,0.21941,33.929,6,1.6439
+Fox_education_Dewayne,2016,Fox,Education,0.49953,29.255,9,1.396
+Fox_assembly_Johnnie,2016,Fox,Entertainment/public assembly,0.59527,34.249,14,1.3155
+Fox_education_Yolande,2016,Fox,Education,0.75592,28.55,13,1.2626
+Fox_education_Lesley,2016,Fox,Education,0.17271,22.252,2,2.4099
+Fox_assembly_Renna,2016,Fox,Entertainment/public assembly,0.80871,25.643,106,1.2065
+Fox_lodging_Wallace,2016,Fox,Lodging/residential,0.68407,30.973,16,1.2841
+Fox_warehouse_Pearl,2016,Fox,Warehouse/storage,0.23875,35.212,11,1.8404
+Fox_education_John,2016,Fox,Education,0.41959,37.086,9,1.4391
+Fox_food_Scott,2016,Fox,Food sales and service,0.47249,20.115,11,1.6196
+Fox_education_Marcelina,2016,Fox,Education,0.11482,11.594,3,2.1919
+Fox_utility_Marian,2016,Fox,Utility,0.21536,31.267,4,1.8633
+Fox_education_Sterling,2016,Fox,Education,0.34104,29.635,7,1.437
+Fox_education_Elvira,2016,Fox,Education,0.47919,21.951,6,1.7764
+Fox_lodging_Isabell,2016,Fox,Lodging/residential,0.64008,24.014,10,1.4611
+Fox_education_Ollie,2016,Fox,Education,0.58929,25.926,13,1.462
+Fox_education_Elois,2016,Fox,Education,0.41886,24.427,5,1.724
+Fox_education_Melinda,2016,Fox,Education,0.71422,30.441,120,1.26
+Fox_education_Geoffrey,2016,Fox,Education,0.70917,24.059,55,1.3412
+Fox_office_Brandy,2016,Fox,Office,0.27238,36.144,10,1.4879
+Fox_public_Bart,2016,Fox,Public services,0.62419,27.905,22,1.3291
+Fox_lodging_Angla,2016,Fox,Lodging/residential,0.54076,27.752,12,1.3884
+Fox_education_Tamika,2016,Fox,Education,0.54887,34.662,13,1.3465
+Fox_office_Vicki,2016,Fox,Office,0.55991,36.289,12,1.3321
+Fox_education_Janina,2016,Fox,Education,0.54891,14.226,105,1.513
+Fox_education_Burton,2016,Fox,Education,0.50975,25.757,10,1.5551
+Fox_office_Karima,2016,Fox,Office,0.51767,32.287,17,1.2833
+Fox_assembly_Lakeisha,2016,Fox,Entertainment/public assembly,0.24965,35.424,4,1.8283
+Fox_assembly_Cathy,2016,Fox,Entertainment/public assembly,0.59526,25.571,14,1.4344
+Fox_office_Zachary,2016,Fox,Office,0.37656,11.777,12,1.8194
+Fox_education_Gloria,2016,Fox,Education,0.86505,31.887,1480,1.1362
+Fox_education_Nilda,2016,Fox,Education,0.51186,28.613,11,1.5026
+Fox_parking_Tommie,2016,Fox,Parking,0.81086,28.98,1984,1.1744
+Fox_education_Ashli,2016,Fox,Education,0.64944,30.256,67,1.2928
+Fox_office_Joy,2016,Fox,Office,0.56182,36.341,10,1.3661
+Fox_public_Denny,2016,Fox,Public services,0.60252,38.283,11,1.3508
+Fox_health_Lorena,2016,Fox,Healthcare,0.4184,17.073,13,1.6937
+Fox_lodging_Helen,2016,Fox,Lodging/residential,0.59907,27.104,10,1.4428
+Fox_education_Miguelina,2016,Fox,Education,0.2997,28.532,3,2.0638
+Fox_education_Long,2016,Fox,Education,0.58485,25.327,13,1.3251
+Fox_education_Louie,2016,Fox,Education,0.62516,26.463,13,1.379
+Fox_lodging_Jina,2016,Fox,Lodging/residential,0.70672,30.011,17,1.3005
+Fox_education_Kim,2016,Fox,Education,0.54378,26.094,14,1.3964
+Fox_parking_Lynelle,2016,Fox,Parking,0.53687,31.127,13,1.3858
+Fox_education_Otilia,2016,Fox,Education,0.85021,28.963,956,1.1555
+Fox_lodging_Alana,2016,Fox,Lodging/residential,0.63415,27.89,14,1.3657
+Fox_assembly_Kathie,2016,Fox,Entertainment/public assembly,0.23866,16.363,9,1.7698
+Fox_office_Easter,2016,Fox,Office,0.2613,22.575,4,2.1586
+Fox_education_Tonya,2016,Fox,Education,0.7007,26.506,15,1.3608
+Fox_assembly_Christie,2016,Fox,Entertainment/public assembly,0.3273,30.165,7,1.626
+Fox_education_Elizabeth,2016,Fox,Education,0.57441,23.116,13,1.3793
+Fox_office_Juana,2016,Fox,Office,0.25519,23.582,6,1.9831
+Fox_education_Eddy,2016,Fox,Education,0.60425,11.993,20,1.5121
+Fox_education_Melvin,2016,Fox,Education,0.4649,22.539,15,1.4561
+Fox_assembly_Audrey,2016,Fox,Entertainment/public assembly,0.35087,24.761,5,1.7244
+Fox_education_Eldon,2016,Fox,Education,0.80436,29.204,426,1.2142
+Fox_education_Suzan,2016,Fox,Education,0.3852,27.335,2,1.9412
+Fox_assembly_Cindy,2016,Fox,Entertainment/public assembly,0.63753,24.379,14,1.387
+Fox_education_Shirley,2016,Fox,Education,0.32679,16.089,4,1.9464
+Fox_lodging_Winifred,2016,Fox,Lodging/residential,0.66595,32.783,17,1.331
+Fox_food_Francesco,2016,Fox,Food sales and service,0.45354,28.562,8,1.5608
+Fox_education_Claude,2016,Fox,Education,0.73497,28.02,5,1.362
+Fox_assembly_Sheldon,2016,Fox,Entertainment/public assembly,0.57095,23.802,14,1.3748
+Fox_education_Dominique,2016,Fox,Education,0.66938,34.726,18,1.3364
+Fox_office_Carson,2016,Fox,Office,0.53236,23.846,10,1.5359
+Fox_assembly_Cecelia,2016,Fox,Entertainment/public assembly,0.33296,38.365,10,1.4739
+Fox_office_Sheila,2016,Fox,Office,0.34323,37.366,7,1.5037
+Fox_education_Stacia,2016,Fox,Education,0.77074,23.807,106,1.2444
+Fox_education_Ray,2016,Fox,Education,0.40702,10.972,18,1.6736
+Fox_education_Marlana,2016,Fox,Education,0.69058,25.511,13,1.3715
+Fox_education_Rudolph,2016,Fox,Education,0.42935,29.002,11,1.549
+Fox_office_Thelma,2016,Fox,Office,0.56756,29.812,10,1.3018
+Fox_education_Leona,2016,Fox,Education,0.60707,27.848,11,1.3399
+Fox_education_Kendrick,2016,Fox,Education,0.209,19.079,4,2.0504
+Fox_public_Lauren,2016,Fox,Public services,0.74231,27.396,134,1.2429
+Fox_education_Heriberto,2016,Fox,Education,0.51001,33.8,6,1.4757
+Fox_public_Martin,2016,Fox,Public services,0.76285,31.965,22,1.2231
+Fox_assembly_Leeanne,2016,Fox,Entertainment/public assembly,0.48478,37.566,12,1.485
+Fox_assembly_Tony,2016,Fox,Entertainment/public assembly,0.61426,28.438,15,1.352
+Fox_education_Carleen,2016,Fox,Education,0.39701,31.959,2,1.8377
+Fox_office_Essie,2016,Fox,Office,0.31392,27.072,9,1.5219
+Fox_parking_Felipa,2016,Fox,Parking,0.67113,34.306,13,1.3479
+Fox_public_Belle,2016,Fox,Public services,0.66473,18.501,967,1.2021
+Fox_office_Rowena,2016,Fox,Office,0.43106,29.909,13,1.5272
+Fox_education_Cynthia,2016,Fox,Education,0.50678,14.127,11,1.7026
+Fox_office_Bernard,2016,Fox,Office,0.62681,17.607,16,1.544
+Fox_education_Rosie,2016,Fox,Education,0.54552,11.154,70,1.6116
+Fox_education_Shawanda,2016,Fox,Education,0.22308,33.635,10,1.5585
+Fox_education_Henrietta,2016,Fox,Education,0.23386,34.275,2,2.0334
+Fox_education_Virgil,2016,Fox,Education,0.74198,28.158,13,1.2631
+Fox_assembly_Dixie,2016,Fox,Entertainment/public assembly,0.2994,35.828,10,1.3666
+Fox_education_Claire,2016,Fox,Education,0.55229,25.273,10,1.3583
+Fox_education_Wendell,2016,Fox,Education,0.83723,28.861,552,1.1629
+Fox_public_Rhonda,2016,Fox,Public services,0.52476,15.433,15,1.4966
+Fox_education_Etta,2016,Fox,Education,0.55573,37.975,16,1.3453
+Fox_warehouse_Lorretta,2016,Fox,Warehouse/storage,0.0778,26.231,5,1.8551
+Fox_assembly_Terrell,2016,Fox,Entertainment/public assembly,0.25075,34.301,17,1.7146
+Fox_education_Delma,2016,Fox,Education,0.38141,28.372,5,1.6232
+Fox_office_Edythe,2016,Fox,Office,0.65337,26.331,13,1.3208
+Fox_assembly_Carlos,2016,Fox,Entertainment/public assembly,0.35746,27.789,5,1.6126
+Fox_education_Jaclyn,2016,Fox,Education,0.67489,33.784,35,1.3329
+Fox_office_Yong,2016,Fox,Office,0.48124,22.427,11,1.6432
+Bear_public_Orville,2016,Bear,Public services,0.37085,21.884,9,1.662
+Bear_education_Lidia,2016,Bear,Education,0.37331,18.036,7,1.7382
+Bear_education_Lewis,2016,Bear,Education,0.42409,17.612,9,1.5988
+Bear_science_Alison,2016,Bear,Technology/science,0.76417,19.137,62,1.3789
+Bear_education_Darrell,2016,Bear,Education,0.43559,16.61,11,1.4463
+Bear_education_Thuy,2016,Bear,Education,0.51094,18.062,12,1.5426
+Bear_lodging_Erick,2016,Bear,Lodging/residential,0.42228,10.253,17,1.7697
+Bear_education_Mara,2016,Bear,Education,0.81832,20.664,112,1.287
+Bear_education_Bulah,2016,Bear,Education,0.67067,21.647,11,1.5049
+Bear_lodging_Evan,2016,Bear,Lodging/residential,0.62846,17.838,14,1.4532
+Bear_education_Iris,2016,Bear,Education,0.39734,16.602,8,1.6718
+Bear_education_Rebecca,2016,Bear,Education,0.7676,20.019,35,1.3605
+Bear_education_Herb,2016,Bear,Education,0.44851,16.952,6,1.7631
+Bear_education_Tara,2016,Bear,Education,0.4595,17.442,8,1.7076
+Bear_education_Augusta,2016,Bear,Education,0.44823,16.482,9,1.5059
+Bear_education_Maryjane,2016,Bear,Education,0.63812,21.059,15,1.4407
+Bear_education_Curtis,2016,Bear,Education,0.62113,18.89,10,1.5424
+Bear_education_Arnold,2016,Bear,Education,0.22546,17.25,7,1.7828
+Bear_education_Chana,2016,Bear,Education,0.57032,17.907,12,1.5036
+Bear_education_Sandy,2016,Bear,Education,0.54701,17.256,9,1.6305
+Bear_education_Holly,2016,Bear,Education,0.32571,12.446,25,1.7158
+Bear_education_Gavin,2016,Bear,Education,0.7347,18.381,16,1.401
+Bear_education_Paola,2016,Bear,Education,0.4214,19.469,8,1.6417
+Bear_education_Santos,2016,Bear,Education,0.19434,17.376,10,1.7222
+Bear_parking_Bruce,2016,Bear,Parking,0.77339,12.897,41,1.4218
+Bear_education_Deena,2016,Bear,Education,0.45382,18.021,7,1.6495
+Bear_education_Lorie,2016,Bear,Education,0.62077,20.256,10,1.5932
+Bear_education_Oscar,2016,Bear,Education,0.51291,19.323,9,1.5553
+Bear_assembly_Jose,2016,Bear,Entertainment/public assembly,0.51651,20.586,10,1.6068
+Bear_education_Marta,2016,Bear,Education,0.40824,17.665,8,1.6223
+Bear_lodging_Dannie,2016,Bear,Lodging/residential,0.33086,14.837,2,2.0067
+Bear_education_Danna,2016,Bear,Education,0.45653,19.346,11,1.5453
+Bear_education_Patricia,2016,Bear,Education,0.74566,20.256,68,1.3597
+Bear_education_Lila,2016,Bear,Education,0.71195,18.951,15,1.3675
+Bear_education_Zandra,2016,Bear,Education,0.78017,20.301,85,1.3514
+Bear_education_Elise,2016,Bear,Education,0.41953,17.381,13,1.7809
+Bear_education_Bob,2016,Bear,Education,0.49753,18.038,9,1.5113
+Bear_education_Sharon,2016,Bear,Education,0.6944,19.215,11,1.4638
+Bear_education_Yuri,2016,Bear,Education,0.38402,17.032,9,1.557
+Bear_education_Wilton,2016,Bear,Education,0.67081,21.285,14,1.5034
+Bear_education_Fannie,2016,Bear,Education,0.69003,19.506,27,1.3898
+Bear_education_Chad,2016,Bear,Education,0.6236,21.167,11,1.5292
+Bear_assembly_Genia,2016,Bear,Entertainment/public assembly,0.4273,15.946,6,1.7506
+Bear_education_Derek,2016,Bear,Education,0.68519,18.628,13,1.495
+Bear_education_Pattie,2016,Bear,Education,0.53975,19.3,9,1.6206
+Bear_science_Eleanor,2016,Bear,Technology/science,0.37885,21.236,11,1.6959
+Bear_public_Jocelyn,2016,Bear,Public services,0.56525,17.841,9,1.546
+Bear_assembly_Ruby,2016,Bear,Entertainment/public assembly,0.57963,15.424,14,1.5979
+Bear_education_Marsha,2016,Bear,Education,0.57915,17.713,9,1.469
+Bear_education_Chun,2016,Bear,Education,0.69781,19.029,11,1.3746
+Bear_education_Clint,2016,Bear,Education,0.65472,17.028,10,1.4928
+Bear_education_Owen,2016,Bear,Education,0.56762,17.773,12,1.4281
+Bear_education_Herman,2016,Bear,Education,0.31636,16.626,2,2.0331
+Bear_education_Katy,2016,Bear,Education,0.40338,20.984,8,1.6537
+Bear_education_Laurette,2016,Bear,Education,0.77925,16.016,39,1.3707
+Bear_education_Leonel,2016,Bear,Education,0.32442,20.683,7,1.6624
+Bear_education_Val,2016,Bear,Education,0.76364,16.682,16,1.3623
+Bear_public_Lowell,2016,Bear,Public services,0.61329,20.182,8,1.497
+Bear_education_Marie,2016,Bear,Education,0.38523,16.623,8,1.6487
+Bear_education_Austin,2016,Bear,Education,0.33462,16.854,8,1.699
+Bear_education_Bonita,2016,Bear,Education,0.25002,14.407,10,1.782
+Bear_education_Wm,2016,Bear,Education,0.5514,16.911,8,1.5854
+Bear_education_Shelley,2016,Bear,Education,0.54756,18.977,10,1.4803
+Bear_assembly_Roxy,2016,Bear,Entertainment/public assembly,0.22239,17.463,10,1.6183
+Bear_education_Alvaro,2016,Bear,Education,0.72401,20.127,16,1.3949
+Bear_utility_Sidney,2016,Bear,Utility,0.81025,14.784,346,1.3323
+Bear_parking_Gordon,2016,Bear,Parking,0.92215,14.576,8784,1.2089
+Bear_public_Valorie,2016,Bear,Public services,0.43094,20.065,6,1.7842
+Bear_education_Benita,2016,Bear,Education,0.67688,21.496,13,1.5087
+Bear_assembly_Beatrice,2016,Bear,Entertainment/public assembly,0.53062,15.943,23,1.5389
+Bear_education_Millie,2016,Bear,Education,0.61067,13.724,43,1.5155
+Bear_education_Irene,2016,Bear,Education,0.47215,16.451,31,1.4679
+Bear_education_Wade,2016,Bear,Education,0.42336,14.784,7,1.7744
+Bear_education_Babara,2016,Bear,Education,0.72706,21.154,33,1.3913
+Bear_education_Alfredo,2016,Bear,Education,0.29669,15.945,5,1.9062
+Bear_education_Yvette,2016,Bear,Education,0.33367,16.527,5,2.0136
+Bear_education_Lashanda,2016,Bear,Education,0.37621,16.788,3,1.8601
+Bear_public_Rayna,2016,Bear,Public services,0.48459,16.687,12,1.398
+Lamb_education_Daniel,2016,Lamb,Education,0.24374,10.443,6,1.8732
+Lamb_education_Gabriel,2016,Lamb,Education,0.29636,10.803,7,1.7414
+Lamb_education_Domitila,2016,Lamb,Education,0.29589,10.339,6,1.7778
+Lamb_education_Debby,2016,Lamb,Education,0.20027,10.087,6,1.897
+Lamb_education_Luz,2016,Lamb,Education,0.36879,10.509,8,1.6561
+Lamb_education_Bert,2016,Lamb,Education,0.22289,10.425,6,1.8419
+Lamb_health_Ken,2016,Lamb,Healthcare,0.40568,9.9594,9,1.7989
+Lamb_education_Camille,2016,Lamb,Education,0.29639,10.958,7,1.7391
+Lamb_office_Caitlin,2016,Lamb,Office,0.18804,7.6833,11,1.8266
+Lamb_office_William,2016,Lamb,Office,0.21404,6.9347,10,1.848
+Lamb_office_Peggy,2016,Lamb,Office,0.24125,12.793,5,1.9099
+Lamb_education_Darrel,2016,Lamb,Education,0.27229,10.27,6,1.7945
+Lamb_office_Raymond,2016,Lamb,Office,0.22903,9.4882,6,1.9592
+Lamb_assembly_Queen,2016,Lamb,Entertainment/public assembly,0.13427,9.4422,3,2.37
+Lamb_public_Gracie,2016,Lamb,Public services,0.35133,9.6405,6,1.9217
+Lamb_assembly_Elinor,2016,Lamb,Entertainment/public assembly,0.19643,11.669,5,1.8406
+Lamb_education_Rodrigo,2016,Lamb,Education,0.37005,10.971,9,1.6668
+Lamb_education_Chet,2016,Lamb,Education,0.23921,10.113,6,1.9084
+Lamb_education_Emery,2016,Lamb,Education,0.25428,9.6425,5,1.9621
+Lamb_education_Isabelle,2016,Lamb,Education,0.30468,9.212,8,1.8054
+Lamb_other_Katharina,2016,Lamb,Other,0.23366,6.1725,7,1.9037
+Lamb_education_Lawrence,2016,Lamb,Education,0.20641,11.302,3,2.061
+Lamb_assembly_Corliss,2016,Lamb,Entertainment/public assembly,0.35556,10.342,7,1.7427
+Lamb_education_Randal,2016,Lamb,Education,0.28091,10.273,9,1.6964
+Lamb_industrial_Willard,2016,Lamb,Manufacturing/industrial,0.72324,10.344,174,1.4375
+Lamb_education_Faith,2016,Lamb,Education,0.17071,9.5926,3,2.0925
+Lamb_education_Robin,2016,Lamb,Education,0.26304,9.3185,6,1.8385
+Lamb_education_Maritza,2016,Lamb,Education,0.30133,9.6347,6,1.872
+Lamb_education_Hui,2016,Lamb,Education,0.15848,8.7506,5,2.0336
+Lamb_public_Grace,2016,Lamb,Public services,0.36375,8.1635,10,1.5677
+Lamb_education_Sara,2016,Lamb,Education,0.20376,8.8273,5,1.9463
+Lamb_assembly_Tawana,2016,Lamb,Entertainment/public assembly,0.31489,11.443,1,2.3987
+Lamb_assembly_Katelyn,2016,Lamb,Entertainment/public assembly,0.25529,9.8026,5,1.9218
+Lamb_lodging_Harley,2016,Lamb,Lodging/residential,0.18013,11.113,5,2.0979
+Lamb_education_Maxwell,2016,Lamb,Education,0.15516,10.113,3,2.1678
+Lamb_assembly_Dillon,2016,Lamb,Entertainment/public assembly,0.22818,11.217,11,1.7269
+Lamb_education_Sabrina,2016,Lamb,Education,0.18646,10.453,5,1.9544
+Lamb_office_Donita,2016,Lamb,Office,0.087438,11.353,5,2.1155
+Lamb_education_Gabrielle,2016,Lamb,Education,0.21413,9.6957,7,1.9235
+Lamb_education_Alina,2016,Lamb,Education,0.20847,9.5301,7,1.9271
+Lamb_assembly_Theresa,2016,Lamb,Entertainment/public assembly,0.31249,8.5058,7,1.8947
+Lamb_education_Mckenzie,2016,Lamb,Education,0.28429,9.2293,7,1.7507
+Lamb_office_Maggie,2016,Lamb,Office,0.12905,8.7765,4,2.1537
+Lamb_education_Stefan,2016,Lamb,Education,0.20323,9.4075,6,1.8756
+Lamb_assembly_Dorathy,2016,Lamb,Entertainment/public assembly,0.13876,7.8313,1,2.4961
+Lamb_education_Lemuel,2016,Lamb,Education,0.23386,8.7111,5,1.9391
+Lamb_education_Sylvester,2016,Lamb,Education,0.23214,9.3858,8,1.7889
+Lamb_education_Philomena,2016,Lamb,Education,0.25086,9.6166,6,1.9177
+Lamb_education_Willetta,2016,Lamb,Education,0.99994,10.852,8783,1.1508
+Lamb_food_Sylvia,2016,Lamb,Food sales and service,0.27279,7.1456,18,1.5403
+Lamb_office_Stefani,2016,Lamb,Office,0.42459,13.515,7,1.7333
+Lamb_assembly_Alden,2016,Lamb,Entertainment/public assembly,0.15029,10.726,5,2.041
+Lamb_education_Lucas,2016,Lamb,Education,0.19558,10.912,4,2.1058
+Lamb_public_Vania,2016,Lamb,Public services,0.23146,14.025,1,2.3471
+Lamb_education_Lazaro,2016,Lamb,Education,0.20984,11.191,7,1.7985
+Lamb_assembly_Isa,2016,Lamb,Entertainment/public assembly,0.23242,10.811,2,2.1976
+Lamb_industrial_Enrique,2016,Lamb,Manufacturing/industrial,0.29887,11.96,4,1.8386
+Lamb_education_Rick,2016,Lamb,Education,0.16346,9.2082,6,1.9967
+Lamb_warehouse_Allan,2016,Lamb,Warehouse/storage,0.40071,7.9049,9,1.7677
+Lamb_industrial_Carla,2016,Lamb,Manufacturing/industrial,0.43625,5.9697,3,1.7589
+Lamb_assembly_Dorothy,2016,Lamb,Entertainment/public assembly,0.40343,7.6432,8,1.7826
+Lamb_education_Jane,2016,Lamb,Education,0.24326,9.6385,6,1.8562
+Lamb_education_Norris,2016,Lamb,Education,0.2137,9.1496,6,1.8525
+Lamb_office_Bertha,2016,Lamb,Office,0.17055,10.445,10,1.8083
+Lamb_education_Leopoldo,2016,Lamb,Education,0.21536,9.5231,5,1.97
+Lamb_education_Kayla,2016,Lamb,Education,0.13746,10.83,4,2.1155
+Lamb_education_Eula,2016,Lamb,Education,0.18961,11.273,6,1.9914
+Lamb_education_Williams,2016,Lamb,Education,0.20838,10.434,5,1.8861
+Lamb_education_Patsy,2016,Lamb,Education,0.22681,10.8,4,1.9465
+Lamb_assembly_Cesar,2016,Lamb,Entertainment/public assembly,0.30066,10.785,6,1.8912
+Lamb_education_Princess,2016,Lamb,Education,0.25133,9.6929,8,1.8069
+Lamb_education_Kasha,2016,Lamb,Education,0.18243,9.6466,6,1.8409
+Lamb_education_Bettye,2016,Lamb,Education,0.23323,10.189,4,1.9039
+Lamb_assembly_Cherie,2016,Lamb,Entertainment/public assembly,0.52454,13.78,13,1.5304
+Lamb_public_Nyla,2016,Lamb,Public services,0.33611,10.342,5,1.7117
+Lamb_education_Manuel,2016,Lamb,Education,0.28544,11.057,6,1.849
+Lamb_education_Heidi,2016,Lamb,Education,0.24558,10.77,6,1.86
+Lamb_education_Nathan,2016,Lamb,Education,0.15534,10.32,4,2.0952
+Lamb_office_Gerardo,2016,Lamb,Office,0.21728,9.5419,5,1.9951
+Lamb_education_Dwayne,2016,Lamb,Education,0.23776,10.94,5,1.9632
+Lamb_education_Augustine,2016,Lamb,Education,0.20828,9.4529,7,1.9148
+Lamb_education_Dolly,2016,Lamb,Education,0.17817,10.624,6,1.9258
+Lamb_education_Phil,2016,Lamb,Education,0.23983,10.852,6,1.8261
+Lamb_assembly_Bertie,2016,Lamb,Entertainment/public assembly,0.25254,13.397,10,1.7458
+Lamb_education_Felicia,2016,Lamb,Education,0.21562,8.4633,4,2.0678
+Lamb_education_Mae,2016,Lamb,Education,0.32783,9.1854,7,1.7707
+Lamb_education_Junior,2016,Lamb,Education,0.28595,9.1115,7,1.8003
+Lamb_education_Ruben,2016,Lamb,Education,0.23034,9.8161,8,1.9133
+Lamb_education_Armando,2016,Lamb,Education,0.25822,9.2018,7,1.8054
+Lamb_education_Hilary,2016,Lamb,Education,0.17903,7.9245,9,1.8939
+Lamb_assembly_Eugenia,2016,Lamb,Entertainment/public assembly,0.27676,10.312,4,1.9676
+Lamb_education_Marc,2016,Lamb,Education,0.13079,6.0731,5,2.1018
+Lamb_education_Marty,2016,Lamb,Education,0.20889,11.38,5,1.8847
+Lamb_assembly_Dudley,2016,Lamb,Entertainment/public assembly,0.19066,9.3211,5,2.0047
+Lamb_education_Larissa,2016,Lamb,Education,0.22088,10.803,4,1.9543
+Lamb_education_Carlton,2016,Lamb,Education,0.21617,9.0476,5,1.9237
+Lamb_public_Bradly,2016,Lamb,Public services,0.40491,14.107,9,1.6839
+Lamb_education_Wilbert,2016,Lamb,Education,0.16104,8.7127,7,1.9096
+Lamb_education_Sunny,2016,Lamb,Education,0.19735,9.4676,5,1.9463
+Lamb_office_Vasiliki,2016,Lamb,Office,0.41736,8.9923,7,1.8774
+Lamb_assembly_Librada,2016,Lamb,Entertainment/public assembly,0.12871,8.8609,6,2.1839
+Lamb_assembly_Delilah,2016,Lamb,Entertainment/public assembly,0.26003,12.321,5,1.7757
+Lamb_office_Callie,2016,Lamb,Office,0.49712,9.8758,4,1.9028
+Lamb_education_Salvador,2016,Lamb,Education,0.19379,10.257,4,1.985
+Lamb_assembly_Steven,2016,Lamb,Entertainment/public assembly,0.24506,11.42,2,2.0943
+Lamb_industrial_Venessa,2016,Lamb,Manufacturing/industrial,0.51192,11.658,7,1.7421
+Lamb_lodging_Burt,2016,Lamb,Lodging/residential,0.21419,8.2473,6,1.9668
+Lamb_education_Fred,2016,Lamb,Education,0.22528,10.402,5,2.0179
+Lamb_education_Moses,2016,Lamb,Education,0.23392,10.785,4,1.9543
+Lamb_education_Terina,2016,Lamb,Education,0.30912,9.5239,7,1.7689
+Lamb_education_Emilie,2016,Lamb,Education,0.25683,10.433,6,1.7852
+Lamb_education_Garry,2016,Lamb,Education,0.25058,9.2681,8,1.7356
+Lamb_assembly_Walter,2016,Lamb,Entertainment/public assembly,0.2063,10.49,6,1.8966
+Lamb_education_Freddy,2016,Lamb,Education,0.24677,10.061,6,1.9113
+Lamb_education_Vaughn,2016,Lamb,Education,0.16295,8.6026,3,2.1496
+Lamb_education_Wanda,2016,Lamb,Education,0.19022,8.817,5,1.9888
+Lamb_education_Hellen,2016,Lamb,Education,0.17722,10.544,3,2.1213
+Lamb_assembly_Tasha,2016,Lamb,Entertainment/public assembly,0.39945,14.653,656,1.4261
+Lamb_education_Ellen,2016,Lamb,Education,0.24042,10.07,7,1.8965
+Lamb_education_Antonio,2016,Lamb,Education,0.25858,9.2995,9,1.8385
+Lamb_other_Minerva,2016,Lamb,Other,0.26619,9.1154,6,1.9645
+Lamb_assembly_Louis,2016,Lamb,Entertainment/public assembly,0.17196,11.297,4,1.9597
+Lamb_assembly_Ossie,2016,Lamb,Entertainment/public assembly,0.28495,9.7165,7,1.8865
+Lamb_assembly_Rosa,2016,Lamb,Entertainment/public assembly,0.14281,12.946,7,1.9118
+Lamb_education_Hubert,2016,Lamb,Education,0.26374,6.9626,4,1.9862
+Lamb_office_Velma,2016,Lamb,Office,0.41541,9.0845,9,1.8333
+Moose_education_Maria,2016,Moose,Education,0.45028,2.461,15,1.5243
+Moose_education_Marlon,2016,Moose,Education,0.51313,-1.0433,12,1.6324
+Moose_education_Marina,2016,Moose,Education,0.55843,9.0437,9,1.5959
+Moose_education_Rene,2016,Moose,Education,0.30444,0.19759,1,2.2079
+Moose_education_Lori,2016,Moose,Education,0.60707,-12.03,87,1.7129
+Moose_education_Clark,2016,Moose,Education,0.5921,10.541,12,1.4195
+Moose_education_Abbie,2016,Moose,Education,0.63735,7.6538,146,1.5107
+Moose_education_Gladys,2016,Moose,Education,0.68603,1.6612,14,1.3826
+Moose_education_Sasha,2016,Moose,Education,0.19884,2.1146,9,1.7615
+Moose_education_Ricardo,2016,Moose,Education,0.66676,-2.6997,18,1.5268
+Bull_office_Anne,2016,Bull,Office,0.4227,24.303,1,2.2122
+Bull_education_Magaret,2016,Bull,Education,0.20304,26.323,2,2.4496
+Bull_office_Myron,2016,Bull,Office,0.26273,26.238,1,2.566
+Bull_education_Bryon,2016,Bull,Education,0.28199,24.663,1,2.3026
+Bull_lodging_Charlotte,2016,Bull,Lodging/residential,0.18129,30.587,1,2.7841
+Bull_education_Clarice,2016,Bull,Education,0.32925,25.834,1,2.3098
+Bull_assembly_Lesa,2016,Bull,Entertainment/public assembly,0.3205,29.724,1,2.0459
+Bull_lodging_Allen,2016,Bull,Lodging/residential,0.16579,31.271,1,2.4382
+Bull_lodging_Lettie,2016,Bull,Lodging/residential,0.31616,19.491,1,2.554
+Bull_public_Jefferson,2016,Bull,Public services,0.30105,24.087,1,2.2867
+Bull_lodging_Leonard,2016,Bull,Lodging/residential,0.29715,20.574,1,2.5725
+Bull_education_Dania,2016,Bull,Education,0.34842,24.181,1,2.2902
+Bull_education_Reynaldo,2016,Bull,Education,0.28863,14.955,1,2.2615
+Bull_education_Genie,2016,Bull,Education,0.24881,25.433,1,2.561
+Bull_education_Mario,2016,Bull,Education,0.27706,26.985,1,2.4356
+Bull_assembly_Brandon,2016,Bull,Entertainment/public assembly,0.24593,27.893,1,2.316
+Bull_assembly_Dorethea,2016,Bull,Entertainment/public assembly,0.34266,23.618,1,2.08
+Bull_education_Miranda,2016,Bull,Education,0.312,25.954,1,2.3311
+Bull_lodging_Carie,2016,Bull,Lodging/residential,0.28988,21.904,1,2.3587
+Bull_lodging_Graciela,2016,Bull,Lodging/residential,0.38333,18.392,1,2.3879
+Bull_education_Geneva,2016,Bull,Education,0.17765,25.935,2,2.5797
+Bull_assembly_Goldie,2016,Bull,Entertainment/public assembly,0.22618,25.285,1,2.5943
+Bull_education_Patrina,2016,Bull,Education,0.25951,23.286,1,2.3069
+Bull_education_Lyn,2016,Bull,Education,0.29139,23.507,1,2.3499
+Bull_lodging_Abby,2016,Bull,Lodging/residential,0.44893,20.611,1,2.0604
+Bull_office_Mai,2016,Bull,Office,0.30572,23.783,15,1.7119
+Bull_services_Rachelle,2016,Bull,Services,0.31531,31.743,1,2.3185
+Bull_education_Pablo,2016,Bull,Education,0.28583,24.574,1,2.2629
+Bull_office_Debbie,2016,Bull,Office,0.27267,24.335,1,2.3214
+Bull_education_Venita,2016,Bull,Education,0.27242,25.231,1,2.5661
+Bull_education_Sebastian,2016,Bull,Education,0.30255,24.449,1,2.2613
+Bull_education_Elva,2016,Bull,Education,0.26707,22.995,1,2.5278
+Bull_education_Violeta,2016,Bull,Education,0.22056,17.223,1,1.9679
+Bull_lodging_Elena,2016,Bull,Lodging/residential,0.40511,20.214,2,2.04
+Bull_education_Brady,2016,Bull,Education,0.25871,23.929,1,2.3061
+Bull_education_Nolan,2016,Bull,Education,0.29013,25.599,1,2.323
+Bull_education_Lenny,2016,Bull,Education,0.29589,24.482,1,2.325
+Bull_assembly_Vanessa,2016,Bull,Entertainment/public assembly,0.27376,19.649,1,2.5817
+Bull_assembly_Daryl,2016,Bull,Entertainment/public assembly,0.11929,24.246,12,1.7081
+Bull_education_Gregory,2016,Bull,Education,0.25962,30.55,1,2.5665
+Bull_office_Ivette,2016,Bull,Office,0.35049,28.384,1,2.2789
+Bull_office_Nicolas,2016,Bull,Office,0.35391,18.437,1,2.5198
+Bull_education_Brandi,2016,Bull,Education,0.26309,23.454,4,1.9607
+Bull_education_Brenda,2016,Bull,Education,0.2761,25.753,1,2.5665
+Bull_office_Hilton,2016,Bull,Office,0.41432,23.058,1,2.2405
+Crow_education_Omer,2016,Crow,Education,0.37573,8.3792,1,2.1666
+Crow_education_Keisha,2016,Crow,Education,0.63499,2.4721,10,1.6113
+Crow_education_Kate,2016,Crow,Education,0.56689,17.023,11,1.4487
+Crow_education_Winston,2016,Crow,Education,0.46285,24.554,15,1.4559
+Crow_education_Marlin,2016,Crow,Education,0.31391,24.886,13,1.6055
+Shrew_office_Sherill,2016,Shrew,Office,0.48838,16.331,11,1.5479
+Shrew_office_Rose,2016,Shrew,Office,0.34487,12.059,5,2.0511
+Shrew_office_Nora,2016,Shrew,Office,0.45652,16.467,10,1.6271
+Shrew_office_Katherine,2016,Shrew,Office,0.51829,12.741,7,1.815
+Shrew_office_Ila,2016,Shrew,Office,0.49933,8.9562,8,1.7225
+Shrew_office_Doug,2016,Shrew,Office,0.61328,11.094,11,1.5077
+Shrew_office_Doris,2016,Shrew,Office,0.52184,12.997,9,1.6252
+Shrew_office_Lin,2016,Shrew,Office,0.54195,15.853,10,1.5982
+Shrew_office_Kenneth,2016,Shrew,Office,0.30667,6.685,11,1.8573
+Wolf_assembly_Sallie,2016,Wolf,Entertainment/public assembly,0.59856,11.917,14,1.5501
+Wolf_education_Cody,2016,Wolf,Education,0.21281,11.739,8,1.8709
+Wolf_office_Darleen,2016,Wolf,Office,0.4876,11.702,9,1.537
+Wolf_education_Roderick,2016,Wolf,Education,0.31856,9.8134,3,2.0192
+Wolf_education_Dolores,2016,Wolf,Education,0.34587,10.171,8,1.6896
+Wolf_retail_Toshia,2016,Wolf,Retail,0.34543,10.908,5,1.7297
+Wolf_education_Katie,2016,Wolf,Education,0.42629,9.7807,8,1.7158
+Wolf_public_Norma,2016,Wolf,Public services,0.46581,9.4582,9,1.5723
+Wolf_education_Miguel,2016,Wolf,Education,0.31866,8.9227,7,1.9564
+Wolf_education_Tammie,2016,Wolf,Education,0.58305,10.983,10,1.5377
+Wolf_office_Rochelle,2016,Wolf,Office,0.3739,10.163,8,1.7397
+Wolf_education_Laurinda,2016,Wolf,Education,0.45734,9.952,9,1.5629
+Wolf_education_Vivian,2016,Wolf,Education,0.42527,9.3498,10,1.6185
+Wolf_office_Cary,2016,Wolf,Office,0.57768,11.648,10,1.4622
+Wolf_office_Joana,2016,Wolf,Office,0.51058,9.4925,7,1.707
+Wolf_office_Emanuel,2016,Wolf,Office,0.33514,8.8544,6,1.9632
+Wolf_education_Dorris,2016,Wolf,Education,0.57712,10.31,8,1.6113
+Wolf_office_Bobbie,2016,Wolf,Office,0.47278,10.907,9,1.5699
+Wolf_education_Cheryl,2016,Wolf,Education,0.37195,10.033,7,1.7788
+Wolf_education_Arnulfo,2016,Wolf,Education,0.35951,9.9322,8,1.76
+Wolf_education_Clarissa,2016,Wolf,Education,0.53738,9.4867,8,1.6604
+Wolf_office_Nadia,2016,Wolf,Office,0.46789,11.772,8,1.7234
+Wolf_education_Loren,2016,Wolf,Education,0.52377,9.7949,9,1.5521
+Wolf_science_Alfreda,2016,Wolf,Technology/science,0.6857,8.2327,14,1.5104
+Wolf_office_Elisabeth,2016,Wolf,Office,0.76779,11.628,16,1.3998
+Wolf_education_Joaquin,2016,Wolf,Education,0.68384,9.6431,13,1.4942
+Wolf_education_Tori,2016,Wolf,Education,0.49602,10.716,9,1.7059
+Wolf_assembly_Elaine,2016,Wolf,Entertainment/public assembly,0.21735,8.8837,5,1.9143
+Wolf_education_Ursula,2016,Wolf,Education,0.48972,10.319,11,1.612
+Wolf_education_Bobby,2016,Wolf,Education,0.44649,9.6815,9,1.6325
+Wolf_retail_Marcella,2016,Wolf,Retail,0.32031,9.2212,10,1.7939
+Wolf_education_Josefa,2016,Wolf,Education,0.3154,9.2297,4,1.9951
+Wolf_retail_Harriett,2016,Wolf,Retail,0.38496,9.5591,10,1.8807
+Wolf_education_Eulalia,2016,Wolf,Education,0.27848,10.216,5,2.123
+Wolf_office_Haydee,2016,Wolf,Office,0.24394,9.1571,5,1.9345
+Hog_education_Hallie,2016,Hog,Education,0.72061,6.5582,12,1.4732
+Hog_education_Wayne,2016,Hog,Education,0.50451,20.084,7,1.67
+Hog_other_Noma,2016,Hog,Other,0.53747,19.43,3,1.6973
+Hog_office_Mari,2016,Hog,Office,0.23583,26.118,5,1.8388
+Hog_services_Adrianna,2016,Hog,Services,0.34923,-0.56689,31,1.8463
+Hog_office_Carri,2016,Hog,Office,0.3685,24.235,8,1.5568
+Hog_lodging_Shanti,2016,Hog,Lodging/residential,0.41145,13.389,7,1.7493
+Hog_education_Jordan,2016,Hog,Education,0.53092,22.511,13,1.518
+Hog_warehouse_Louise,2016,Hog,Warehouse/storage,0.26963,0.60848,9,1.9586
+Hog_other_Tobias,2016,Hog,Other,0.52726,-3.9123,6,1.7116
+Hog_parking_Antoinette,2016,Hog,Parking,0.47522,3.6612,9,1.7158
+Hog_office_Lavon,2016,Hog,Office,0.12272,24.977,14,1.5486
+Hog_office_Almeda,2016,Hog,Office,0.44966,10.778,6,1.7222
+Hog_office_Cornell,2016,Hog,Office,0.28263,25.634,1,2.0827
+Hog_office_Sonny,2016,Hog,Office,0.50102,25.923,17,1.4473
+Hog_office_Roger,2016,Hog,Office,0.72275,15.385,24,1.382
+Hog_office_Merilyn,2016,Hog,Office,0.50807,23.283,8,1.6068
+Hog_office_Elizbeth,2016,Hog,Office,0.57443,18.065,5,1.657
+Hog_office_Marlena,2016,Hog,Office,0.24828,5.6841,10,1.9425
+Hog_education_Donnie,2016,Hog,Education,0.28123,25.79,15,1.5528
+Hog_office_Shawnna,2016,Hog,Office,0.43665,24.604,9,1.6351
+Hog_office_Valda,2016,Hog,Office,0.29656,20.422,7,1.7029
+Hog_office_Candi,2016,Hog,Office,0.63054,14.534,13,1.4195
+Hog_office_Corey,2016,Hog,Office,0.25555,6.4115,1,2.5161
+Hog_office_Cordelia,2016,Hog,Office,0.31556,24.684,8,1.6259
+Hog_office_Thomas,2016,Hog,Office,0.20589,-1.0816,4,1.9231
+Hog_office_Sung,2016,Hog,Office,0.48689,25.009,10,1.4618
+Hog_public_Kevin,2016,Hog,Public services,0.2262,24.93,11,1.6689
+Hog_lodging_Shonda,2016,Hog,Lodging/residential,0.51853,8.5306,5,1.8455
+Hog_office_Marlene,2016,Hog,Office,0.28426,22.572,8,1.627
+Hog_education_Casandra,2016,Hog,Education,0.52321,24.596,88,1.3624
+Hog_services_Marshall,2016,Hog,Services,0.49025,25.502,18,1.4763
+Hog_assembly_Letha,2016,Hog,Entertainment/public assembly,0.53613,5.1075,11,1.6727
+Hog_office_Sarah,2016,Hog,Office,0.73816,9.6895,15,1.4647
+Hog_other_Lynette,2016,Hog,Other,0.48066,2.5352,1,2.2749
+Hog_office_Sydney,2016,Hog,Office,0.60916,12.167,12,1.5514
+Hog_office_Mack,2016,Hog,Office,0.32932,23.329,1,2.196
+Hog_office_Terry,2016,Hog,Office,0.26887,25.461,15,1.5095
+Hog_office_Buford,2016,Hog,Office,0.3852,19.67,24,1.7242
+Hog_office_Patrick,2016,Hog,Office,0.41182,20.164,9,1.5429
+Hog_office_Shawna,2016,Hog,Office,0.4683,8.0295,8,1.6183
+Hog_warehouse_Porsha,2016,Hog,Warehouse/storage,0.2534,-9.428,1,2.4229
+Hog_education_Janell,2016,Hog,Education,0.38635,26.006,15,1.4814
+Hog_lodging_Mauricio,2016,Hog,Lodging/residential,0.55789,24.63,46,1.4133
+Hog_office_Miriam,2016,Hog,Office,0.52597,18.918,9,1.5308
+Hog_health_Kesha,2016,Hog,Healthcare,0.56597,8.9625,1,1.8177
+Hog_office_Guadalupe,2016,Hog,Office,0.35126,8.262,6,1.7936
+Hog_warehouse_Rosanna,2016,Hog,Warehouse/storage,0.6308,0.47277,8,1.6014
+Hog_education_Madge,2016,Hog,Education,0.56862,10.335,14,1.5569
+Hog_office_Migdalia,2016,Hog,Office,0.37446,16.828,10,1.6958
+Hog_food_Morgan,2016,Hog,Food sales and service,0.46833,6.6861,5,1.6651
+Hog_services_Joe,2016,Hog,Services,0.33061,22.739,8,1.6335
+Hog_industrial_Quentin,2016,Hog,Manufacturing/industrial,0.38219,24.96,13,1.4359
+Hog_office_Elsy,2016,Hog,Office,0.475,17.59,10,1.544
+Hog_education_Rachael,2016,Hog,Education,0.46159,26.456,10,1.5359
+Hog_office_Joey,2016,Hog,Office,0.34684,25.045,27,1.4993
+Hog_assembly_Colette,2016,Hog,Entertainment/public assembly,0.28,22.31,3,1.9343
+Hog_education_Josh,2016,Hog,Education,0.37923,3.3981,8,1.9921
+Hog_office_Napoleon,2016,Hog,Office,0.50225,9.438,7,1.7625
+Hog_office_Lanell,2016,Hog,Office,0.33046,16.73,10,1.6053
+Hog_education_Beth,2016,Hog,Education,0.42689,8.8964,6,1.77
+Hog_office_Bessie,2016,Hog,Office,0.42384,17.28,9,1.639
+Hog_office_Randi,2016,Hog,Office,0.30772,24.692,9,1.6388
+Hog_office_Marilyn,2016,Hog,Office,0.50734,17.977,8,1.5669
+Hog_office_Catharine,2016,Hog,Office,0.42983,21.139,16,1.4863
+Hog_office_Gustavo,2016,Hog,Office,0.25509,8.1611,12,1.6187
+Hog_office_Darline,2016,Hog,Office,0.51656,4.9983,1,2.1451
+Hog_education_Sonia,2016,Hog,Education,0.67283,18.277,13,1.4265
+Hog_office_Rolando,2016,Hog,Office,0.21012,1.4489,1,2.3053
+Hog_office_Bill,2016,Hog,Office,0.49793,24.442,10,1.5282
+Hog_office_Man,2016,Hog,Office,0.62598,19.95,13,1.4837
+Hog_office_Mike,2016,Hog,Office,0.42078,16.833,7,1.6813
+Hog_office_Charla,2016,Hog,Office,0.71151,2.4669,14,1.4951
+Hog_office_Simon,2016,Hog,Office,0.35631,14.029,7,1.7359
+Hog_office_Betsy,2016,Hog,Office,0.26939,25.639,16,1.5024
+Hog_lodging_Ora,2016,Hog,Lodging/residential,0.558,13.99,19,1.4778
+Hog_industrial_Mariah,2016,Hog,Manufacturing/industrial,0.56415,1.6557,17,1.6574
+Hog_office_Elnora,2016,Hog,Office,0.68956,22.933,91,1.4233
+Hog_office_Elke,2016,Hog,Office,0.47548,12.022,10,1.4862
+Hog_education_Luvenia,2016,Hog,Education,0.58392,10.856,8,1.6384
+Hog_office_Mary,2016,Hog,Office,0.41317,7.2536,11,1.7266
+Hog_office_Alexis,2016,Hog,Office,0.26285,24.231,8,1.6247
+Hog_health_Hisako,2016,Hog,Healthcare,0.67827,14.875,10,1.4866
+Hog_parking_Marcus,2016,Hog,Parking,0.32951,-10.53,3,2.1302
+Hog_parking_Bernardo,2016,Hog,Parking,0.56388,13.194,10,1.4759
+Hog_office_Leanne,2016,Hog,Office,0.64812,9.8865,9,1.4753
+Hog_office_Josefina,2016,Hog,Office,0.62556,6.034,73,1.5514
+Hog_office_Nancie,2016,Hog,Office,0.39412,7.5451,8,1.6751
+Hog_education_Jared,2016,Hog,Education,0.29563,9.414,1,1.9993
+Hog_health_Jenny,2016,Hog,Healthcare,0.53627,11.608,1,1.7763
+Hog_office_Leon,2016,Hog,Office,0.35658,13.419,7,1.8748
+Hog_office_Shon,2016,Hog,Office,0.49849,7.3362,10,1.6427
+Hog_office_Corie,2016,Hog,Office,0.41958,7.3444,8,1.7693
+Hog_education_Bruno,2016,Hog,Education,0.54895,10.087,1,1.8492
+Hog_parking_Jean,2016,Hog,Parking,0.29312,-12.922,70,1.7909
+Hog_industrial_Jeremy,2016,Hog,Manufacturing/industrial,0.46078,1.7317,16,1.6028
+Hog_lodging_Nikki,2016,Hog,Lodging/residential,0.46402,24.832,38,1.5426
+Hog_office_Catalina,2016,Hog,Office,0.12691,4.1441,2,2.2746
+Hog_lodging_Celeste,2016,Hog,Lodging/residential,0.54794,6.4568,14,1.6213
+Hog_services_Kerrie,2016,Hog,Services,0.43166,12.797,10,1.704
+Hog_education_Caridad,2016,Hog,Education,0.26156,25.325,4,1.8379
+Hog_education_Roberto,2016,Hog,Education,0.5237,5.7934,10,1.5598
+Hog_lodging_Retha,2016,Hog,Lodging/residential,0.53537,-2.4156,20,1.7097
+Hog_education_George,2016,Hog,Education,0.60589,24.78,8,1.5714
+Hog_public_Octavia,2016,Hog,Public services,0.5881,1.8523,16,1.5932
+Hog_office_Lizzie,2016,Hog,Office,0.52174,17.156,13,1.4892
+Hog_assembly_Maribel,2016,Hog,Entertainment/public assembly,0.50362,24.789,15,1.5033
+Hog_parking_Cliff,2016,Hog,Parking,0.52469,22.559,11,1.5263
+Hog_industrial_Jay,2016,Hog,Manufacturing/industrial,0.62437,3.2553,15,1.5141
+Hog_office_Myles,2016,Hog,Office,0.41192,15.361,8,1.578
+Hog_education_Jewel,2016,Hog,Education,0.49897,12.646,14,1.5847
+Hog_parking_Jeana,2016,Hog,Parking,0.34311,-3.7697,2,2.2647
+Hog_lodging_Francisco,2016,Hog,Lodging/residential,0.51168,11.276,13,1.5767
+Hog_education_Leandro,2016,Hog,Education,0.64241,22.703,14,1.4313
+Hog_assembly_Dona,2016,Hog,Entertainment/public assembly,0.47921,13.52,8,1.7177
+Hog_industrial_Joanne,2016,Hog,Manufacturing/industrial,0.43218,10.844,9,1.671
+Hog_lodging_Brian,2016,Hog,Lodging/residential,0.46898,5.6926,2,1.9251
+Hog_parking_Shannon,2016,Hog,Parking,0.30297,-4.3304,20,1.8591
+Hog_office_Eloise,2016,Hog,Office,0.74002,13.189,14,1.3741
+Hog_office_Byron,2016,Hog,Office,0.62676,13.382,9,1.4999
+Hog_public_Gerard,2016,Hog,Public services,0.57761,4.68,15,1.5085
+Hog_assembly_Pedro,2016,Hog,Entertainment/public assembly,0.30698,1.847,8,1.906
+Hog_office_Sherrie,2016,Hog,Office,0.29947,22.407,8,1.6121
+Hog_education_Odell,2016,Hog,Education,0.68931,24.576,140,1.3671
+Hog_education_Robert,2016,Hog,Education,0.40506,23.426,12,1.6813
+Hog_lodging_Edgar,2016,Hog,Lodging/residential,0.50377,10.55,13,1.6465
+Hog_public_Brad,2016,Hog,Public services,0.76563,6.1801,39,1.4214
+Hog_office_Emmanuel,2016,Hog,Office,0.42324,6.2323,16,1.878
+Hog_education_Haywood,2016,Hog,Education,0.38212,15.666,1,2.4562
+Hog_public_Crystal,2016,Hog,Public services,0.44138,24.057,20,1.5968
+Hog_office_Cortney,2016,Hog,Office,0.40517,6.7747,8,1.6084
+Hog_office_Vera,2016,Hog,Office,0.30772,1.3844,1,2.3613
+Hog_office_Richelle,2016,Hog,Office,0.56983,7.6759,11,1.4841
+Hog_lodging_Hal,2016,Hog,Lodging/residential,0.48083,24.27,17,1.5726
+Hog_assembly_Jasmine,2016,Hog,Entertainment/public assembly,0.5818,23.453,15,1.439
+Hog_office_Garrett,2016,Hog,Office,0.31931,24.673,9,1.7173
+Hog_office_Denita,2016,Hog,Office,0.43037,9.5811,8,1.643
+Mouse_health_Modesto,2016,Mouse,Healthcare,0.50723,12.63,13,1.5643
+Mouse_lodging_Vicente,2016,Mouse,Lodging/residential,0.45484,14.997,13,1.6417
+Mouse_health_Justin,2016,Mouse,Healthcare,0.51378,21.346,10,1.6114
+Mouse_health_Ileana,2016,Mouse,Healthcare,0.37369,12.198,10,1.683
+Mouse_health_Estela,2016,Mouse,Healthcare,0.58306,14.807,10,1.5184
+Panther_parking_Lorriane,2017,Panther,Parking,0.44931,20.066,3,1.9072
+Panther_lodging_Cora,2017,Panther,Lodging/residential,0.56858,19.054,12,1.6687
+Panther_office_Hannah,2017,Panther,Office,0.21558,28.392,4,2.1951
+Panther_lodging_Hattie,2017,Panther,Lodging/residential,0.69016,28.042,105,1.3197
+Panther_education_Teofila,2017,Panther,Education,0.42095,18.367,4,1.9676
+Panther_education_Jerome,2017,Panther,Education,0.80022,28.321,20,1.2503
+Panther_retail_Felix,2017,Panther,Retail,0.51093,30.071,11,1.4394
+Panther_parking_Asia,2017,Panther,Parking,0.68945,20.696,15,1.2803
+Panther_education_Misty,2017,Panther,Education,0.51243,25.802,22,1.6357
+Panther_retail_Gilbert,2017,Panther,Retail,0.67151,23.245,14,1.322
+Panther_office_Catherine,2017,Panther,Office,0.32319,17.277,4,2.0378
+Panther_education_Tina,2017,Panther,Education,0.32346,29.212,10,1.5968
+Panther_office_Patti,2017,Panther,Office,0.6447,28.854,16,1.3912
+Panther_retail_Romeo,2017,Panther,Retail,0.71607,24.466,15,1.3331
+Panther_office_Lauretta,2017,Panther,Office,0.65968,28.97,15,1.4277
+Panther_parking_Alaina,2017,Panther,Parking,0.66167,22.397,13,1.3294
+Panther_office_Valarie,2017,Panther,Office,0.46171,13.535,12,1.7699
+Panther_lodging_Blaine,2017,Panther,Lodging/residential,0.51284,27.817,8,1.5605
+Panther_office_Karla,2017,Panther,Office,0.34053,16.692,13,1.8436
+Panther_education_Quintin,2017,Panther,Education,0.38198,16.056,3,2.113
+Panther_assembly_Pamella,2017,Panther,Entertainment/public assembly,0.29317,28.48,14,1.5532
+Panther_office_Graham,2017,Panther,Office,0.54272,26.13,10,1.4053
+Panther_office_Larry,2017,Panther,Office,0.48849,25.519,12,1.519
+Panther_lodging_Jorge,2017,Panther,Lodging/residential,0.55407,26.843,15,1.4767
+Panther_education_Violet,2017,Panther,Education,0.63984,29.093,12,1.4054
+Panther_lodging_Edison,2017,Panther,Lodging/residential,0.58467,27.284,69,1.3967
+Panther_office_Ruthie,2017,Panther,Office,0.69133,20.598,52,1.395
+Panther_lodging_Awilda,2017,Panther,Lodging/residential,0.53257,17.93,16,1.7374
+Panther_lodging_Gale,2017,Panther,Lodging/residential,0.66418,18.374,42,1.4764
+Panther_education_Edna,2017,Panther,Education,0.57797,25.426,13,1.4272
+Panther_lodging_Kara,2017,Panther,Lodging/residential,0.58432,21.275,18,1.6529
+Panther_office_Garth,2017,Panther,Office,0.5281,24.724,8,1.6489
+Panther_parking_Mellissa,2017,Panther,Parking,0.46999,18.213,7,1.7597
+Panther_assembly_Carrol,2017,Panther,Entertainment/public assembly,0.21806,24.843,5,1.8533
+Panther_lodging_Jana,2017,Panther,Lodging/residential,0.51289,27.817,12,1.5132
+Panther_lodging_Myrtle,2017,Panther,Lodging/residential,0.6076,20.408,34,1.5213
+Panther_education_Sophia,2017,Panther,Education,0.78809,24.172,886,1.2956
+Panther_office_Shauna,2017,Panther,Office,0.29884,19.904,2,2.3591
+Panther_other_Bethel,2017,Panther,Other,0.51224,16.08,13,1.6598
+Panther_lodging_Cornelia,2017,Panther,Lodging/residential,0.32754,28.336,3,2.0237
+Panther_education_Hugh,2017,Panther,Education,0.87397,23.43,1509,1.189
+Panther_lodging_Marisol,2017,Panther,Lodging/residential,0.55047,20.585,7,1.7623
+Panther_other_Bettie,2017,Panther,Other,0.63396,25.482,11,1.4942
+Panther_office_Jesus,2017,Panther,Office,0.46589,29.817,10,1.4035
+Panther_office_Taryn,2017,Panther,Office,0.66425,26.594,13,1.324
+Panther_education_Annetta,2017,Panther,Education,0.41315,22.338,3,2.0288
+Panther_office_Otto,2017,Panther,Office,0.55427,20.152,15,1.5733
+Panther_lodging_Janice,2017,Panther,Lodging/residential,0.58795,18.004,60,1.533
+Panther_education_Ivan,2017,Panther,Education,0.42136,18.66,3,2.0283
+Panther_education_Alecia,2017,Panther,Education,0.48347,21.418,8,1.8119
+Panther_office_Christian,2017,Panther,Office,0.51447,17.473,21,1.5671
+Panther_education_Rosalie,2017,Panther,Education,0.65451,25.945,62,1.3704
+Panther_lodging_Else,2017,Panther,Lodging/residential,0.34207,15.44,21,1.7316
+Panther_lodging_Dianna,2017,Panther,Lodging/residential,0.56051,15.571,15,1.6563
+Panther_office_Clementine,2017,Panther,Office,0.49546,23.257,12,1.6434
+Panther_education_Neal,2017,Panther,Education,0.42851,21.439,4,1.7012
+Panther_office_Danica,2017,Panther,Office,0.32722,27.675,4,1.7565
+Panther_education_Mohammad,2017,Panther,Education,0.54582,26.528,10,1.5012
+Panther_other_Lucina,2017,Panther,Other,0.78878,26.795,19,1.2606
+Panther_parking_Charlene,2017,Panther,Parking,0.60863,21.106,13,1.4784
+Panther_lodging_Russell,2017,Panther,Lodging/residential,0.47611,15.519,135,1.5412
+Panther_education_Enriqueta,2017,Panther,Education,0.32002,17.043,2,2.2371
+Panther_assembly_David,2017,Panther,Entertainment/public assembly,0.16656,22.964,13,1.7333
+Panther_education_Shelton,2017,Panther,Education,0.49995,13.901,6,1.7903
+Panther_other_Lula,2017,Panther,Other,0.28165,27.455,6,1.7567
+Panther_lodging_Fausto,2017,Panther,Lodging/residential,0.41699,15.278,118,1.5946
+Panther_lodging_Alita,2017,Panther,Lodging/residential,0.63223,26.069,27,1.4241
+Panther_education_Aurora,2017,Panther,Education,0.56124,25.046,16,1.439
+Panther_lodging_Willa,2017,Panther,Lodging/residential,0.60211,17.056,66,1.5482
+Panther_office_Antonette,2017,Panther,Office,0.52649,15.35,15,1.6212
+Panther_office_Kristen,2017,Panther,Office,0.50347,18.646,158,1.4397
+Panther_education_Vincent,2017,Panther,Education,0.49305,25.246,7,1.618
+Panther_parking_Stanley,2017,Panther,Parking,0.72574,18.474,14,1.2735
+Panther_retail_Rachel,2017,Panther,Retail,0.28906,27.747,7,1.7261
+Panther_education_Mattie,2017,Panther,Education,0.25935,28.428,10,1.6548
+Panther_education_Genevieve,2017,Panther,Education,0.59496,25.644,49,1.5742
+Panther_lodging_Floyd,2017,Panther,Lodging/residential,0.62435,27.914,66,1.3446
+Panther_education_Diann,2017,Panther,Education,0.45664,21.061,15,1.5614
+Panther_education_Emily,2017,Panther,Education,0.29216,17.632,2,2.4027
+Panther_education_Scarlett,2017,Panther,Education,0.33027,25.614,3,1.948
+Panther_education_Zelda,2017,Panther,Education,0.38845,21.998,4,2.0533
+Panther_retail_Kristina,2017,Panther,Retail,0.40415,27.116,8,1.5107
+Panther_lodging_Sonja,2017,Panther,Lodging/residential,0.62531,27.745,19,1.3806
+Panther_office_Jeane,2017,Panther,Office,0.40147,28.944,12,1.4798
+Panther_lodging_Teresita,2017,Panther,Lodging/residential,0.55596,27.131,15,1.4494
+Panther_office_Lavinia,2017,Panther,Office,0.43909,16.924,7,1.8256
+Panther_parking_Adela,2017,Panther,Parking,0.60169,22.651,13,1.4462
+Panther_assembly_Denice,2017,Panther,Entertainment/public assembly,0.55008,24.588,12,1.5345
+Panther_lodging_Kirk,2017,Panther,Lodging/residential,0.57687,19.203,11,1.6823
+Panther_education_Gina,2017,Panther,Education,0.72695,27.607,180,1.3063
+Panther_lodging_Kaitlin,2017,Panther,Lodging/residential,0.44097,27.587,8,1.588
+Panther_assembly_Gwyneth,2017,Panther,Entertainment/public assembly,0.373,25.005,8,1.7256
+Panther_retail_Lester,2017,Panther,Retail,0.2702,29.26,6,1.7252
+Panther_education_Karri,2017,Panther,Education,0.52538,24.16,66,1.5005
+Panther_lodging_Edmond,2017,Panther,Lodging/residential,0.45939,27.787,12,1.5606
+Panther_lodging_Tracie,2017,Panther,Lodging/residential,0.47835,25.149,8,1.5746
+Panther_education_Cleopatra,2017,Panther,Education,0.32385,18.908,3,2.1076
+Panther_other_Tyrone,2017,Panther,Other,0.53707,30.239,18,1.3301
+Robin_public_Carolina,2017,Robin,Public services,0.54459,13.068,10,1.6702
+Robin_lodging_Dorthy,2017,Robin,Lodging/residential,0.46277,8.6837,4,1.8523
+Robin_education_Zenia,2017,Robin,Education,0.49515,20.05,11,1.6384
+Robin_office_Dina,2017,Robin,Office,0.42541,13.593,9,1.6141
+Robin_education_Derick,2017,Robin,Education,0.57553,15.25,13,1.5433
+Robin_education_Della,2017,Robin,Education,0.23274,10.315,4,2.1993
+Robin_education_Leslie,2017,Robin,Education,0.58358,16.301,10,1.6161
+Robin_office_Sammie,2017,Robin,Office,0.50989,10.196,10,1.6644
+Robin_education_Mercedes,2017,Robin,Education,0.41902,21.095,11,1.6888
+Robin_education_Julius,2017,Robin,Education,0.48284,11.738,7,1.7321
+Robin_education_Lashandra,2017,Robin,Education,0.44125,15.379,9,1.7141
+Robin_education_Lizbeth,2017,Robin,Education,0.46254,20.981,10,1.703
+Robin_office_Gayle,2017,Robin,Office,0.42834,13.413,7,1.6846
+Robin_office_Shirlene,2017,Robin,Office,0.49495,11.826,9,1.6646
+Robin_education_Madeline,2017,Robin,Education,0.5633,14.937,1,1.828
+Robin_lodging_Phillip,2017,Robin,Lodging/residential,0.34191,8.2777,10,1.8269
+Robin_education_Jasper,2017,Robin,Education,0.66812,12.632,11,1.4985
+Robin_office_Wai,2017,Robin,Office,0.34348,12.107,10,1.5813
+Robin_education_Terrance,2017,Robin,Education,0.57267,12.268,10,1.6122
+Robin_lodging_Elmer,2017,Robin,Lodging/residential,0.48546,8.093,6,1.7877
+Robin_office_Addie,2017,Robin,Office,0.4527,17.734,9,1.6605
+Robin_education_Cecilia,2017,Robin,Education,0.42504,16.589,8,1.7529
+Robin_education_Kiera,2017,Robin,Education,0.44081,13.545,7,1.6034
+Robin_lodging_Pricilla,2017,Robin,Lodging/residential,0.36978,4.6647,9,1.8157
+Robin_education_So,2017,Robin,Education,0.72007,12.368,12,1.4248
+Robin_office_Maryann,2017,Robin,Office,0.56544,15.23,11,1.5477
+Robin_office_Serena,2017,Robin,Office,0.29046,16.407,7,1.7666
+Robin_education_Derrick,2017,Robin,Education,0.57789,15.174,9,1.6224
+Robin_education_Megan,2017,Robin,Education,0.60659,14.234,9,1.6314
+Robin_office_Adolph,2017,Robin,Office,0.5182,12.597,10,1.6532
+Robin_office_Lindsay,2017,Robin,Office,0.49484,12.585,8,1.7841
+Robin_education_Takako,2017,Robin,Education,0.48541,18.336,14,1.5215
+Robin_lodging_Oliva,2017,Robin,Lodging/residential,0.40909,5.4843,11,1.8517
+Robin_office_Victor,2017,Robin,Office,0.47279,13.726,9,1.5858
+Robin_education_Margarito,2017,Robin,Education,0.60555,21.331,15,1.5167
+Robin_public_Cami,2017,Robin,Public services,0.58903,15.326,11,1.4787
+Robin_education_Kristopher,2017,Robin,Education,0.46744,17.923,10,1.6757
+Robin_education_Billi,2017,Robin,Education,0.33834,13.389,7,1.7207
+Robin_lodging_Celia,2017,Robin,Lodging/residential,0.42219,8.9061,3,1.8657
+Robin_office_Donald,2017,Robin,Office,0.53536,12.107,9,1.6915
+Robin_assembly_Colleen,2017,Robin,Entertainment/public assembly,0.53513,12.515,11,1.6287
+Robin_office_Soledad,2017,Robin,Office,0.34775,10.971,8,1.9418
+Robin_education_Audrea,2017,Robin,Education,0.69188,17.209,15,1.4365
+Robin_office_Saul,2017,Robin,Office,0.24005,7.2629,11,1.8564
+Robin_lodging_Donna,2017,Robin,Lodging/residential,0.47117,9.0764,3,1.9297
+Robin_office_Antonina,2017,Robin,Office,0.58989,18.404,11,1.5146
+Robin_office_Zelma,2017,Robin,Office,0.52127,12.197,9,1.5546
+Robin_lodging_Renea,2017,Robin,Lodging/residential,0.48833,9.3313,4,1.8059
+Robin_lodging_Armand,2017,Robin,Lodging/residential,0.50926,8.6503,6,1.7677
+Robin_education_Karyl,2017,Robin,Education,0.50294,16.32,9,1.6368
+Robin_lodging_Janie,2017,Robin,Lodging/residential,0.37302,3.9577,13,1.754
+Fox_lodging_Stephen,2017,Fox,Lodging/residential,0.61722,23.86,11,1.4568
+Fox_education_Virginia,2017,Fox,Education,0.14225,13.551,5,2.1452
+Fox_lodging_Stephan,2017,Fox,Lodging/residential,0.63044,31.713,14,1.4052
+Fox_office_Israel,2017,Fox,Office,0.58561,25.911,14,1.3927
+Fox_education_Lilly,2017,Fox,Education,0.59599,27.1,12,1.3574
+Fox_education_Kris,2017,Fox,Education,0.38007,37.433,9,1.4466
+Fox_lodging_Warren,2017,Fox,Lodging/residential,0.57903,27.239,7,1.5161
+Fox_education_Andre,2017,Fox,Education,0.74976,31.846,14,1.2531
+Fox_retail_Manie,2017,Fox,Retail,0.54054,24.569,35,1.3366
+Fox_assembly_Emma,2017,Fox,Entertainment/public assembly,0.60421,31.678,14,1.3727
+Fox_education_Willis,2017,Fox,Education,0.80403,34.939,495,1.1514
+Fox_education_Charles,2017,Fox,Education,0.31669,38.866,3,1.8071
+Fox_office_Gaylord,2017,Fox,Office,0.35668,36.842,9,1.4549
+Fox_office_Margarita,2017,Fox,Office,0.52845,34.968,11,1.376
+Fox_lodging_Frances,2017,Fox,Lodging/residential,0.69344,36.006,129,1.2766
+Fox_office_Clayton,2017,Fox,Office,0.45048,37.186,10,1.3997
+Fox_office_Demetrius,2017,Fox,Office,0.32408,13.218,5,1.9653
+Fox_office_Berniece,2017,Fox,Office,0.36861,12.458,10,1.75
+Fox_office_Susanne,2017,Fox,Office,0.29564,37.777,6,1.5906
+Fox_office_Alice,2017,Fox,Office,0.7712,33.021,17,1.2011
+Fox_education_Leota,2017,Fox,Education,0.5819,26.649,11,1.4298
+Fox_assembly_Adrianne,2017,Fox,Entertainment/public assembly,0.40484,29.433,17,1.4943
+Fox_lodging_Morris,2017,Fox,Lodging/residential,0.67356,26.145,20,1.3323
+Fox_education_Theodore,2017,Fox,Education,0.87534,25.96,1773,1.1351
+Fox_assembly_Gary,2017,Fox,Entertainment/public assembly,0.65403,25.89,15,1.4001
+Fox_assembly_Bradley,2017,Fox,Entertainment/public assembly,0.25899,19.174,7,1.6828
+Fox_office_Molly,2017,Fox,Office,0.18732,34.919,6,1.6845
+Fox_education_Dewayne,2017,Fox,Education,0.43051,29.807,7,1.559
+Fox_assembly_Johnnie,2017,Fox,Entertainment/public assembly,0.68561,35.176,15,1.2376
+Fox_education_Yolande,2017,Fox,Education,0.77502,26.184,14,1.2389
+Fox_education_Lesley,2017,Fox,Education,0.17919,23.468,5,1.7558
+Fox_assembly_Renna,2017,Fox,Entertainment/public assembly,0.78744,26.125,108,1.2309
+Fox_lodging_Wallace,2017,Fox,Lodging/residential,0.70002,31.862,17,1.2689
+Fox_education_Maris,2017,Fox,Education,0.53429,21.178,10,1.4685
+Fox_warehouse_Pearl,2017,Fox,Warehouse/storage,0.3077,35.982,7,1.7644
+Fox_education_John,2017,Fox,Education,0.4184,36.714,29,1.4373
+Fox_food_Scott,2017,Fox,Food sales and service,0.47797,23.311,9,1.5857
+Fox_education_Marcelina,2017,Fox,Education,0.11608,11.855,3,2.1466
+Fox_utility_Marian,2017,Fox,Utility,0.22122,31.984,5,1.759
+Fox_education_Sterling,2017,Fox,Education,0.35271,29.901,6,1.4717
+Fox_education_Elvira,2017,Fox,Education,0.4135,15.523,8,1.7955
+Fox_lodging_Isabell,2017,Fox,Lodging/residential,0.63019,20.114,10,1.514
+Fox_education_Ollie,2017,Fox,Education,0.60843,28.145,13,1.401
+Fox_education_Elois,2017,Fox,Education,0.44997,28.006,8,1.6073
+Fox_education_Melinda,2017,Fox,Education,0.73287,31.369,79,1.276
+Fox_education_Geoffrey,2017,Fox,Education,0.71892,27.133,43,1.2952
+Fox_office_Brandy,2017,Fox,Office,0.2864,37.357,9,1.5071
+Fox_public_Bart,2017,Fox,Public services,0.56774,31.105,16,1.264
+Fox_lodging_Angla,2017,Fox,Lodging/residential,0.52371,28.245,10,1.4176
+Fox_education_Tamika,2017,Fox,Education,0.42956,35.707,12,1.4622
+Fox_office_Vicki,2017,Fox,Office,0.60031,36.514,12,1.2968
+Fox_education_Janina,2017,Fox,Education,0.54954,16.76,15,1.4978
+Fox_education_Burton,2017,Fox,Education,0.46117,26.992,8,1.6052
+Fox_office_Karima,2017,Fox,Office,0.51327,32.028,17,1.2746
+Fox_assembly_Lakeisha,2017,Fox,Entertainment/public assembly,0.30974,36.618,5,1.6321
+Fox_assembly_Cathy,2017,Fox,Entertainment/public assembly,0.60546,27.39,14,1.3655
+Fox_office_Zachary,2017,Fox,Office,0.38192,11.103,9,1.8562
+Fox_education_Gloria,2017,Fox,Education,0.81191,35.549,495,1.1818
+Fox_education_Nilda,2017,Fox,Education,0.58344,30.225,12,1.3711
+Fox_parking_Tommie,2017,Fox,Parking,0.82094,27.314,166,1.2236
+Fox_education_Ashli,2017,Fox,Education,0.41882,17.724,26,1.6806
+Fox_office_Joy,2017,Fox,Office,0.58976,35.384,12,1.3005
+Fox_public_Denny,2017,Fox,Public services,0.5473,38.699,14,1.3116
+Fox_health_Lorena,2017,Fox,Healthcare,0.40796,24.607,8,1.8074
+Fox_lodging_Helen,2017,Fox,Lodging/residential,0.6071,28.947,9,1.4013
+Fox_education_Miguelina,2017,Fox,Education,0.35128,30.993,3,1.7851
+Fox_education_Long,2017,Fox,Education,0.56556,24.523,11,1.402
+Fox_education_Louie,2017,Fox,Education,0.60607,27.895,12,1.4179
+Fox_lodging_Jina,2017,Fox,Lodging/residential,0.71275,26.479,17,1.2881
+Fox_education_Shaun,2017,Fox,Education,0.16642,14.454,3,2.1989
+Fox_education_Kim,2017,Fox,Education,0.55565,27.429,14,1.3678
+Fox_parking_Lynelle,2017,Fox,Parking,0.52713,29.874,9,1.4839
+Fox_education_Otilia,2017,Fox,Education,0.86673,30.837,1322,1.1305
+Fox_lodging_Alana,2017,Fox,Lodging/residential,0.60374,28.375,12,1.4062
+Fox_assembly_Kathie,2017,Fox,Entertainment/public assembly,0.23343,14.644,10,1.7902
+Fox_office_Easter,2017,Fox,Office,0.29124,21.183,5,2.0922
+Fox_education_Tonya,2017,Fox,Education,0.6949,29.88,22,1.3499
+Fox_assembly_Christie,2017,Fox,Entertainment/public assembly,0.30874,35.469,8,1.4767
+Fox_office_Juana,2017,Fox,Office,0.25721,18.907,4,1.9301
+Fox_assembly_Boyce,2017,Fox,Entertainment/public assembly,0.40915,30.772,8,1.6489
+Fox_education_Eddy,2017,Fox,Education,0.59171,13.983,20,1.5356
+Fox_education_Melvin,2017,Fox,Education,0.43231,29.736,13,1.3853
+Fox_assembly_Audrey,2017,Fox,Entertainment/public assembly,0.36905,25.4,5,1.7953
+Fox_education_Eldon,2017,Fox,Education,0.85499,31.287,1254,1.1445
+Fox_education_Suzan,2017,Fox,Education,0.33851,25.314,12,1.4947
+Fox_assembly_Cindy,2017,Fox,Entertainment/public assembly,0.55349,33.276,12,1.4245
+Fox_education_Shirley,2017,Fox,Education,0.31612,17.564,7,1.8812
+Fox_lodging_Winifred,2017,Fox,Lodging/residential,0.68589,34.165,17,1.3156
+Fox_food_Francesco,2017,Fox,Food sales and service,0.46803,29.973,14,1.507
+Fox_education_Claude,2017,Fox,Education,0.75316,27.047,11,1.3258
+Fox_assembly_Sheldon,2017,Fox,Entertainment/public assembly,0.54046,31.089,11,1.4233
+Fox_education_Maureen,2017,Fox,Education,0.65315,30.632,10,1.3654
+Fox_education_Dominique,2017,Fox,Education,0.74171,32.32,13,1.2316
+Fox_office_Carson,2017,Fox,Office,0.53957,21.655,15,1.5094
+Fox_assembly_Cecelia,2017,Fox,Entertainment/public assembly,0.32195,39.513,9,1.5171
+Fox_office_Sheila,2017,Fox,Office,0.35165,38.333,12,1.492
+Fox_education_Stacia,2017,Fox,Education,0.83674,26.169,686,1.1825
+Fox_education_Ray,2017,Fox,Education,0.49552,11.32,20,1.6291
+Fox_education_Marlana,2017,Fox,Education,0.75174,28.699,19,1.2632
+Fox_education_Rudolph,2017,Fox,Education,0.48149,23.808,11,1.4849
+Fox_office_Thelma,2017,Fox,Office,0.54542,29.86,10,1.2937
+Fox_education_Leona,2017,Fox,Education,0.62045,30.024,10,1.3218
+Fox_education_Kendrick,2017,Fox,Education,0.22126,23.304,4,2.1585
+Fox_public_Lauren,2017,Fox,Public services,0.73399,20.265,67,1.3109
+Fox_education_Heriberto,2017,Fox,Education,0.51667,32.033,13,1.3891
+Fox_public_Martin,2017,Fox,Public services,0.76194,35.963,20,1.1951
+Fox_assembly_Leeanne,2017,Fox,Entertainment/public assembly,0.42542,38.137,4,1.595
+Fox_assembly_Tony,2017,Fox,Entertainment/public assembly,0.56625,34.047,14,1.3593
+Fox_education_Carleen,2017,Fox,Education,0.40872,35.386,4,1.6758
+Fox_office_Essie,2017,Fox,Office,0.28281,30.476,6,1.5096
+Fox_parking_Felipa,2017,Fox,Parking,0.69256,33.111,15,1.3276
+Fox_public_Belle,2017,Fox,Public services,0.59618,38.083,17,1.3077
+Fox_office_Rowena,2017,Fox,Office,0.44659,32.37,10,1.408
+Fox_education_Cynthia,2017,Fox,Education,0.54848,14.504,13,1.6782
+Fox_office_Bernard,2017,Fox,Office,0.66116,15.968,9,1.4584
+Fox_education_Rosie,2017,Fox,Education,0.56598,11.48,94,1.5508
+Fox_education_Shawanda,2017,Fox,Education,0.24185,37.743,9,1.4671
+Fox_education_Henrietta,2017,Fox,Education,0.28781,31.953,2,1.7129
+Fox_education_Virgil,2017,Fox,Education,0.75578,28.638,14,1.2454
+Fox_assembly_Dixie,2017,Fox,Entertainment/public assembly,0.28514,36.436,7,1.4871
+Fox_education_Claire,2017,Fox,Education,0.52848,27.6,176,1.339
+Fox_education_Wendell,2017,Fox,Education,0.84697,30.987,785,1.1418
+Fox_public_Rhonda,2017,Fox,Public services,0.50234,15.3,14,1.5609
+Fox_education_Etta,2017,Fox,Education,0.51984,37.533,14,1.3724
+Fox_religion_Maurice,2017,Fox,Religious worship,0.37772,37.506,85,1.2816
+Fox_assembly_Terrell,2017,Fox,Entertainment/public assembly,0.2291,34.732,6,1.9468
+Fox_education_Delma,2017,Fox,Education,0.22108,31.264,5,1.5542
+Fox_office_Edythe,2017,Fox,Office,0.60041,28.86,11,1.352
+Fox_assembly_Carlos,2017,Fox,Entertainment/public assembly,0.32709,27.324,4,1.705
+Fox_education_Jaclyn,2017,Fox,Education,0.61213,28.679,37,1.4628
+Fox_office_Yong,2017,Fox,Office,0.49868,16.121,13,1.6275
+Bear_public_Orville,2017,Bear,Public services,0.35429,22.516,10,1.5789
+Bear_education_Lidia,2017,Bear,Education,0.39782,17.602,7,1.628
+Bear_education_Nanette,2017,Bear,Education,0.4059,22.388,13,1.6038
+Bear_education_Lewis,2017,Bear,Education,0.465,17.572,8,1.5786
+Bear_science_Alison,2017,Bear,Technology/science,0.79333,19.74,136,1.3396
+Bear_education_Darrell,2017,Bear,Education,0.36367,16.671,11,1.559
+Bear_education_Thuy,2017,Bear,Education,0.49931,17.591,12,1.5436
+Bear_lodging_Erick,2017,Bear,Lodging/residential,0.46832,9.8493,14,1.6713
+Bear_education_Mara,2017,Bear,Education,0.79323,18.077,32,1.364
+Bear_education_Bulah,2017,Bear,Education,0.69911,22.484,54,1.4075
+Bear_lodging_Evan,2017,Bear,Lodging/residential,0.59812,17.004,11,1.5347
+Bear_education_Iris,2017,Bear,Education,0.42127,15.098,8,1.7406
+Bear_education_Rebecca,2017,Bear,Education,0.72246,19.205,22,1.4179
+Bear_education_Herb,2017,Bear,Education,0.40688,16.077,8,1.8022
+Bear_education_Tara,2017,Bear,Education,0.32753,15.257,6,1.9198
+Bear_education_Augusta,2017,Bear,Education,0.47939,17.051,9,1.4611
+Bear_education_Maryjane,2017,Bear,Education,0.62256,21.935,46,1.4198
+Bear_education_Curtis,2017,Bear,Education,0.62016,19.477,10,1.5146
+Bear_education_Arnold,2017,Bear,Education,0.23152,15.771,9,1.7189
+Bear_education_Chana,2017,Bear,Education,0.55895,17.057,12,1.5392
+Bear_education_Sandy,2017,Bear,Education,0.59252,17.377,9,1.5586
+Bear_parking_Bridget,2017,Bear,Parking,0.45418,16.425,6,1.7143
+Bear_education_Holly,2017,Bear,Education,0.32228,14.634,8,1.8404
+Bear_education_Gavin,2017,Bear,Education,0.76638,19.785,21,1.3599
+Bear_education_Paola,2017,Bear,Education,0.39352,20.207,7,1.738
+Bear_education_Santos,2017,Bear,Education,0.19374,17.316,13,1.9534
+Bear_parking_Bruce,2017,Bear,Parking,0.73823,12.246,111,1.4541
+Bear_education_Lorie,2017,Bear,Education,0.64366,21.982,15,1.4729
+Bear_education_Merrill,2017,Bear,Education,0.37692,21.024,8,1.5859
+Bear_education_Oscar,2017,Bear,Education,0.43394,19.942,9,1.626
+Bear_assembly_Jose,2017,Bear,Entertainment/public assembly,0.47936,21.215,10,1.6569
+Bear_education_Marta,2017,Bear,Education,0.42002,17.323,9,1.5883
+Bear_lodging_Dannie,2017,Bear,Lodging/residential,0.33922,13.961,5,2.0027
+Bear_education_Danna,2017,Bear,Education,0.45379,19.215,10,1.5212
+Bear_education_Destiny,2017,Bear,Education,0.36321,20.434,3,1.8673
+Bear_education_Patricia,2017,Bear,Education,0.75471,20.66,16,1.3731
+Bear_assembly_Danial,2017,Bear,Entertainment/public assembly,0.56595,21.268,11,1.555
+Bear_education_Lila,2017,Bear,Education,0.73602,18.304,15,1.3383
+Bear_education_Zandra,2017,Bear,Education,0.75286,18.144,43,1.3877
+Bear_education_Elise,2017,Bear,Education,0.45312,16.823,7,1.7538
+Bear_education_Bob,2017,Bear,Education,0.48882,17.426,9,1.5434
+Bear_education_Sharon,2017,Bear,Education,0.69741,16.423,12,1.4558
+Bear_education_Yuri,2017,Bear,Education,0.34831,16.001,8,1.6634
+Bear_education_Wilton,2017,Bear,Education,0.67953,21.272,20,1.4559
+Bear_education_Fannie,2017,Bear,Education,0.68545,21.462,57,1.3641
+Bear_education_Chad,2017,Bear,Education,0.62232,22.381,11,1.5171
+Bear_assembly_Genia,2017,Bear,Entertainment/public assembly,0.4288,15.33,6,1.7103
+Bear_education_Derek,2017,Bear,Education,0.66035,21.525,11,1.5142
+Bear_education_Carlo,2017,Bear,Education,0.23866,16.36,4,2.0109
+Bear_education_Pattie,2017,Bear,Education,0.58378,21.484,9,1.5597
+Bear_science_Eleanor,2017,Bear,Technology/science,0.41415,21.893,21,1.511
+Bear_public_Jocelyn,2017,Bear,Public services,0.54839,18.245,9,1.5323
+Bear_assembly_Ruby,2017,Bear,Entertainment/public assembly,0.59835,15.527,12,1.6241
+Bear_public_Arlean,2017,Bear,Public services,0.43449,21.838,15,1.5313
+Bear_education_Marsha,2017,Bear,Education,0.50432,16.947,7,1.7058
+Bear_education_Chun,2017,Bear,Education,0.46069,21.128,15,1.5024
+Bear_education_Clint,2017,Bear,Education,0.62068,17.535,10,1.5518
+Bear_education_Owen,2017,Bear,Education,0.55714,17.037,11,1.4644
+Bear_assembly_Harry,2017,Bear,Entertainment/public assembly,0.35882,14.462,7,1.7475
+Bear_education_Herman,2017,Bear,Education,0.30724,17.153,7,1.8469
+Bear_education_Katy,2017,Bear,Education,0.43853,21.572,10,1.5544
+Bear_education_Laurette,2017,Bear,Education,0.77684,16.88,19,1.3791
+Bear_education_Leonel,2017,Bear,Education,0.31,21.017,9,1.6569
+Bear_education_Val,2017,Bear,Education,0.7138,15.82,11,1.4454
+Bear_public_Lowell,2017,Bear,Public services,0.61084,20.432,8,1.477
+Bear_education_Marie,2017,Bear,Education,0.38281,16.874,8,1.6665
+Bear_education_Benjamin,2017,Bear,Education,0.22659,11.469,4,1.9723
+Bear_education_Austin,2017,Bear,Education,0.3087,16.495,10,1.6524
+Bear_education_Bonita,2017,Bear,Education,0.21638,14.645,7,1.839
+Bear_education_Wm,2017,Bear,Education,0.53403,16.763,8,1.5948
+Bear_education_Shelley,2017,Bear,Education,0.56748,18.182,10,1.4396
+Bear_assembly_Roxy,2017,Bear,Entertainment/public assembly,0.21581,16.572,10,1.6472
+Bear_education_Alvaro,2017,Bear,Education,0.6812,21.249,16,1.4224
+Bear_utility_Sidney,2017,Bear,Utility,0.79856,16.153,84,1.3599
+Bear_parking_Gordon,2017,Bear,Parking,0.93865,15.89,8760,1.1837
+Bear_public_Valorie,2017,Bear,Public services,0.57203,20.683,19,1.4463
+Bear_education_Benita,2017,Bear,Education,0.75877,21.868,165,1.3443
+Bear_assembly_Beatrice,2017,Bear,Entertainment/public assembly,0.52019,14.698,13,1.5933
+Bear_assembly_Angel,2017,Bear,Entertainment/public assembly,0.45802,16.381,5,1.7479
+Bear_education_Millie,2017,Bear,Education,0.58231,12.968,22,1.5904
+Bear_assembly_Diana,2017,Bear,Entertainment/public assembly,0.3412,16.262,5,1.9918
+Bear_education_Irene,2017,Bear,Education,0.44121,14.626,28,1.5276
+Bear_education_Wade,2017,Bear,Education,0.35746,13.308,4,1.9448
+Bear_education_Babara,2017,Bear,Education,0.73174,21.944,30,1.3855
+Bear_lodging_Esperanza,2017,Bear,Lodging/residential,0.50076,13.523,7,1.7283
+Bear_education_Alfredo,2017,Bear,Education,0.28267,14.214,9,1.8358
+Bear_education_Yvette,2017,Bear,Education,0.35273,15.224,9,1.888
+Bear_education_Lashanda,2017,Bear,Education,0.46187,17.122,11,1.6545
+Bear_public_Rayna,2017,Bear,Public services,0.46667,16.203,10,1.4382
+Lamb_education_Daniel,2017,Lamb,Education,0.15927,11.003,4,2.0082
+Lamb_education_Gabriel,2017,Lamb,Education,0.068407,6.0137,6,1.8967
+Lamb_education_Domitila,2017,Lamb,Education,0.18162,10.175,6,1.7723
+Lamb_education_Luz,2017,Lamb,Education,0.23824,10.612,8,1.735
+Lamb_education_Nichol,2017,Lamb,Education,0.029748,6.9637,2,2.1771
+Lamb_health_Ken,2017,Lamb,Healthcare,0.25691,9.3527,10,1.7734
+Lamb_office_Caitlin,2017,Lamb,Office,0.11941,8.9326,8,1.9911
+Lamb_office_Peggy,2017,Lamb,Office,0.02601,6.4128,3,2.1344
+Lamb_education_Harold,2017,Lamb,Education,0.030193,6.0056,5,2.0846
+Lamb_public_Angeline,2017,Lamb,Public services,0.070258,6.3804,7,1.905
+Lamb_office_Jo,2017,Lamb,Office,0.027752,6.0799,8,1.9554
+Lamb_education_Darrel,2017,Lamb,Education,0.17603,10.362,7,1.796
+Lamb_office_Raymond,2017,Lamb,Office,0.044225,6.3356,5,2.0616
+Lamb_education_Felipe,2017,Lamb,Education,0.12761,6.0216,7,1.8749
+Lamb_public_Gracie,2017,Lamb,Public services,0.11364,7.0512,9,1.8474
+Lamb_assembly_Elinor,2017,Lamb,Entertainment/public assembly,0.13778,13.926,12,1.6464
+Lamb_education_Rodrigo,2017,Lamb,Education,0.21516,10.542,8,1.7593
+Lamb_education_Emery,2017,Lamb,Education,0.12566,9.75,7,2.0098
+Lamb_education_Isabelle,2017,Lamb,Education,0.073084,5.9207,8,1.8493
+Lamb_other_Katharina,2017,Lamb,Other,0.068784,5.2957,16,1.934
+Lamb_education_Lawrence,2017,Lamb,Education,0.10045,10.502,5,2.1076
+Lamb_assembly_Corliss,2017,Lamb,Entertainment/public assembly,0.097956,7.1517,6,1.8155
+Lamb_education_Robin,2017,Lamb,Education,0.13712,10.031,7,1.9042
+Lamb_education_Hui,2017,Lamb,Education,0.05895,5.5439,6,1.9691
+Lamb_public_Grace,2017,Lamb,Public services,0.16275,8.613,11,1.633
+Lamb_education_Sara,2017,Lamb,Education,0.088875,9.2317,4,2.1084
+Lamb_assembly_Katelyn,2017,Lamb,Entertainment/public assembly,0.15325,9.0148,3,2.1074
+Lamb_education_Maxwell,2017,Lamb,Education,0.052233,5.7141,2,2.2857
+Lamb_assembly_Dillon,2017,Lamb,Entertainment/public assembly,0.15262,7.8071,12,1.7867
+Lamb_education_Gabrielle,2017,Lamb,Education,0.090982,12.169,8,1.866
+Lamb_education_Mckenzie,2017,Lamb,Education,0.17668,9.903,7,1.8252
+Lamb_office_Maggie,2017,Lamb,Office,0.043246,6.3678,5,2.0791
+Lamb_education_Stefan,2017,Lamb,Education,0.051746,5.4727,5,2.0011
+Lamb_education_Philomena,2017,Lamb,Education,0.1779,9.661,5,1.915
+Lamb_office_Stefani,2017,Lamb,Office,0.16629,13.283,7,1.8627
+Lamb_assembly_Alden,2017,Lamb,Entertainment/public assembly,0.12745,6.501,6,1.9146
+Lamb_education_Lucas,2017,Lamb,Education,0.053499,5.75,3,2.2958
+Lamb_public_Vania,2017,Lamb,Public services,0.17021,10.839,1,2.2399
+Lamb_education_Lazaro,2017,Lamb,Education,0.10659,12.205,6,1.8613
+Lamb_assembly_Isa,2017,Lamb,Entertainment/public assembly,0.091958,12.201,5,1.9738
+Lamb_industrial_Enrique,2017,Lamb,Manufacturing/industrial,0.17618,10.921,3,2.0096
+Lamb_education_Rick,2017,Lamb,Education,0.047333,6.2588,5,2.0022
+Lamb_industrial_Carla,2017,Lamb,Manufacturing/industrial,0.23174,6.8518,3,1.8506
+Lamb_assembly_Dorothy,2017,Lamb,Entertainment/public assembly,0.1998,6.9088,15,1.7838
+Lamb_office_Bertha,2017,Lamb,Office,0.1981,12.108,8,1.7361
+Lamb_education_Eula,2017,Lamb,Education,0.03011,6.319,7,1.8526
+Lamb_education_Williams,2017,Lamb,Education,0.12109,10.291,6,1.9491
+Lamb_assembly_Zita,2017,Lamb,Entertainment/public assembly,0.99994,11.135,8639,1.1491
+Lamb_education_Patsy,2017,Lamb,Education,0.028762,6.0319,2,2.2664
+Lamb_assembly_Cesar,2017,Lamb,Entertainment/public assembly,0.069616,6.0633,3,2.0876
+Lamb_education_Princess,2017,Lamb,Education,0.055734,6.0651,8,1.9421
+Lamb_education_Bettye,2017,Lamb,Education,0.083034,11.852,4,1.9563
+Lamb_assembly_Cherie,2017,Lamb,Entertainment/public assembly,0.25123,9.8836,14,1.6191
+Lamb_education_Manuel,2017,Lamb,Education,0.067017,6.4785,6,1.8504
+Lamb_office_Gerardo,2017,Lamb,Office,0.059042,6.2009,8,1.9714
+Lamb_education_Dwayne,2017,Lamb,Education,0.18291,11.446,5,1.9114
+Lamb_education_Augustine,2017,Lamb,Education,0.052374,6.0796,5,1.9862
+Lamb_assembly_Bertie,2017,Lamb,Entertainment/public assembly,0.1391,9.3436,10,1.7998
+Lamb_education_Mae,2017,Lamb,Education,0.15853,8.7241,5,1.9294
+Lamb_education_Junior,2017,Lamb,Education,0.16862,10,9,1.785
+Lamb_education_Armando,2017,Lamb,Education,0.16441,9.9258,7,1.8606
+Lamb_education_Hilary,2017,Lamb,Education,0.063485,5.4852,8,1.922
+Lamb_education_Larissa,2017,Lamb,Education,0.08762,12.146,6,1.862
+Lamb_education_Hillary,2017,Lamb,Education,0.027231,6.0225,2,2.1313
+Lamb_education_Sunny,2017,Lamb,Education,0.14473,10.914,4,1.9509
+Lamb_office_Vasiliki,2017,Lamb,Office,0.28283,9.9189,9,1.7457
+Lamb_assembly_Librada,2017,Lamb,Entertainment/public assembly,0.10881,9.7854,5,2.1067
+Lamb_office_Callie,2017,Lamb,Office,0.20949,11.75,4,1.8416
+Lamb_assembly_Steven,2017,Lamb,Entertainment/public assembly,0.068766,11.723,2,2.3144
+Lamb_industrial_Venessa,2017,Lamb,Manufacturing/industrial,0.17392,15.255,4,1.9716
+Lamb_lodging_Burt,2017,Lamb,Lodging/residential,0.066653,6.3993,8,1.9771
+Lamb_education_Terina,2017,Lamb,Education,0.20815,10.072,7,1.8687
+Lamb_education_Garry,2017,Lamb,Education,0.033205,6.0497,7,1.8931
+Lamb_assembly_Walter,2017,Lamb,Entertainment/public assembly,0.07183,6.8709,7,1.9605
+Lamb_education_Freddy,2017,Lamb,Education,0.056944,7.4787,2,2.0654
+Lamb_assembly_Tasha,2017,Lamb,Entertainment/public assembly,0.059483,7.2522,9,1.7089
+Lamb_education_Antonio,2017,Lamb,Education,0.16003,9.8653,5,1.9983
+Lamb_assembly_Louis,2017,Lamb,Entertainment/public assembly,0.16664,12.812,4,1.8875
+Lamb_assembly_Ossie,2017,Lamb,Entertainment/public assembly,0.080071,6.2816,9,1.9173
+Lamb_assembly_Rosa,2017,Lamb,Entertainment/public assembly,0.08872,11.758,6,1.9596
+Lamb_education_Hubert,2017,Lamb,Education,0.048476,6.1424,5,2.0868
+Lamb_office_Velma,2017,Lamb,Office,0.30463,9.8253,7,1.7164
+Bull_office_Anne,2017,Bull,Office,0.3444,24.097,1,2.3971
+Bull_education_Magaret,2017,Bull,Education,0.22397,24.169,1,2.6512
+Bull_education_Myra,2017,Bull,Education,0.24372,22.787,1,2.574
+Bull_education_Dakota,2017,Bull,Education,0.2496,26.132,1,2.5339
+Bull_education_Bryon,2017,Bull,Education,0.27077,23.876,1,2.5771
+Bull_lodging_Charlotte,2017,Bull,Lodging/residential,0.23223,30.993,1,2.3547
+Bull_education_Clarice,2017,Bull,Education,0.3961,27.46,1,2.1275
+Bull_assembly_Lesa,2017,Bull,Entertainment/public assembly,0.41917,27.99,8,1.6982
+Bull_education_Joseph,2017,Bull,Education,0.24935,23.422,1,2.4236
+Bull_education_Summer,2017,Bull,Education,0.29064,24.593,1,2.4087
+Bull_lodging_Allen,2017,Bull,Lodging/residential,0.2472,31.357,1,2.2719
+Bull_lodging_Lettie,2017,Bull,Lodging/residential,0.35406,21.245,1,2.4438
+Bull_public_Jefferson,2017,Bull,Public services,0.25678,26.039,1,2.5515
+Bull_lodging_Leonard,2017,Bull,Lodging/residential,0.34497,21.608,1,2.4625
+Bull_education_Dania,2017,Bull,Education,0.32181,23.937,1,2.4807
+Bull_education_Reynaldo,2017,Bull,Education,0.24919,21.534,1,2.5593
+Bull_education_Reina,2017,Bull,Education,0.24158,25.773,1,2.3831
+Bull_assembly_Freddie,2017,Bull,Entertainment/public assembly,0.27957,23.095,1,2.4299
+Bull_education_Genie,2017,Bull,Education,0.24344,24.342,1,2.4612
+Bull_education_Tracey,2017,Bull,Education,0.26377,21.827,1,2.5596
+Bull_lodging_Carie,2017,Bull,Lodging/residential,0.29443,21.273,1,2.3759
+Bull_lodging_Graciela,2017,Bull,Lodging/residential,0.33603,19.59,1,2.3372
+Bull_lodging_Xavier,2017,Bull,Lodging/residential,0.26302,31.498,1,2.133
+Bull_education_Geneva,2017,Bull,Education,0.37203,27.775,7,1.689
+Bull_assembly_Goldie,2017,Bull,Entertainment/public assembly,0.25413,26.798,1,2.4515
+Bull_education_Krista,2017,Bull,Education,0.26234,24.614,1,2.4701
+Bull_assembly_Gerri,2017,Bull,Entertainment/public assembly,0.29666,22.415,1,2.486
+Bull_education_Patrina,2017,Bull,Education,0.26351,23.575,1,2.363
+Bull_education_Lyn,2017,Bull,Education,0.25045,21.506,1,2.6222
+Bull_lodging_Abby,2017,Bull,Lodging/residential,0.39333,21.647,1,2.2768
+Bull_office_Claudia,2017,Bull,Office,0.35657,20.212,1,2.4966
+Bull_education_Dora,2017,Bull,Education,0.20378,24.219,1,2.3705
+Bull_assembly_Beau,2017,Bull,Entertainment/public assembly,0.24925,20.938,5,2.038
+Bull_education_Pablo,2017,Bull,Education,0.23973,24.476,1,2.5618
+Bull_assembly_Katia,2017,Bull,Entertainment/public assembly,0.082379,21.815,3,2.3696
+Bull_office_Debbie,2017,Bull,Office,0.23436,24.355,1,2.507
+Bull_education_Venita,2017,Bull,Education,0.32383,25.081,1,2.5086
+Bull_education_Sebastian,2017,Bull,Education,0.25625,24.089,1,2.4265
+Bull_education_Olive,2017,Bull,Education,0.26125,30.611,1,2.4227
+Bull_education_Elva,2017,Bull,Education,0.34686,25.705,1,2.4324
+Bull_lodging_Jeremiah,2017,Bull,Lodging/residential,0.25726,24.697,1,2.468
+Bull_lodging_Perry,2017,Bull,Lodging/residential,0.34483,21.714,1,2.3297
+Bull_lodging_Elena,2017,Bull,Lodging/residential,0.37595,20.641,1,2.0856
+Bull_education_Brady,2017,Bull,Education,0.19837,23.812,1,2.6027
+Bull_education_Nolan,2017,Bull,Education,0.28474,25.43,1,2.4584
+Bull_education_Lenny,2017,Bull,Education,0.29866,24.115,1,2.4506
+Bull_services_Nadine,2017,Bull,Services,0.44219,26.155,1,2.1552
+Bull_assembly_Daryl,2017,Bull,Entertainment/public assembly,0.12004,23.985,10,1.8221
+Bull_office_Ivette,2017,Bull,Office,0.28164,28.93,1,2.4516
+Bull_office_Nicolas,2017,Bull,Office,0.44297,14.233,1,2.0898
+Bull_education_Brandi,2017,Bull,Education,0.25436,23.193,1,2.3845
+Bull_office_Hilton,2017,Bull,Office,0.42947,25.833,1,2.0748
+Bull_education_Miquel,2017,Bull,Education,0.26961,23.904,1,2.4298
+Wolf_assembly_Sallie,2017,Wolf,Entertainment/public assembly,0.61431,13.113,14,1.523
+Wolf_education_Cody,2017,Wolf,Education,0.16849,10.601,10,1.8962
+Wolf_office_Darleen,2017,Wolf,Office,0.50908,12.051,9,1.4896
+Wolf_education_Roderick,2017,Wolf,Education,0.26129,9.4612,2,2.1941
+Wolf_education_Anisa,2017,Wolf,Education,0.27921,7.7658,1,2.0843
+Wolf_education_Dolores,2017,Wolf,Education,0.36114,10.731,8,1.6492
+Wolf_retail_Toshia,2017,Wolf,Retail,0.34767,10.744,7,1.7377
+Wolf_education_Katie,2017,Wolf,Education,0.37116,9.9692,6,1.8591
+Wolf_public_Norma,2017,Wolf,Public services,0.46236,11.056,9,1.5573
+Wolf_education_Miguel,2017,Wolf,Education,0.33987,10.005,8,1.9069
+Wolf_education_Tammie,2017,Wolf,Education,0.56221,12.061,9,1.5644
+Wolf_office_Rochelle,2017,Wolf,Office,0.35231,11.334,7,1.799
+Wolf_education_Laurinda,2017,Wolf,Education,0.40796,10.974,9,1.6318
+Wolf_education_Vivian,2017,Wolf,Education,0.41837,9.7344,9,1.6449
+Wolf_office_Cary,2017,Wolf,Office,0.58388,13.177,10,1.4583
+Wolf_office_Joana,2017,Wolf,Office,0.46549,9.4584,8,1.769
+Wolf_office_Emanuel,2017,Wolf,Office,0.37678,9.9792,9,1.8444
+Wolf_education_Dorris,2017,Wolf,Education,0.6465,10.851,10,1.5013
+Wolf_office_Bobbie,2017,Wolf,Office,0.47051,10.338,9,1.5894
+Wolf_education_Cheryl,2017,Wolf,Education,0.34973,10.246,7,1.801
+Wolf_education_Arnulfo,2017,Wolf,Education,0.38825,10.112,9,1.7089
+Wolf_education_Clarissa,2017,Wolf,Education,0.50615,10.225,8,1.6784
+Wolf_office_Nadia,2017,Wolf,Office,0.46137,12.119,7,1.8568
+Wolf_education_Loren,2017,Wolf,Education,0.49477,9.9392,9,1.6109
+Wolf_science_Alfreda,2017,Wolf,Technology/science,0.65117,9.1054,12,1.5535
+Wolf_office_Elisabeth,2017,Wolf,Office,0.7445,12.751,16,1.4601
+Wolf_education_Joaquin,2017,Wolf,Education,0.71019,10.226,14,1.4677
+Wolf_education_Tori,2017,Wolf,Education,0.51126,11.522,8,1.6186
+Wolf_assembly_Elaine,2017,Wolf,Entertainment/public assembly,0.19823,9.3345,4,1.9548
+Wolf_education_Ursula,2017,Wolf,Education,0.41571,11.18,8,1.7082
+Wolf_education_Bobby,2017,Wolf,Education,0.3755,10.207,9,1.8355
+Wolf_retail_Marcella,2017,Wolf,Retail,0.33379,9.9049,6,1.9569
+Wolf_education_Josefa,2017,Wolf,Education,0.31647,9.5729,4,1.9406
+Wolf_retail_Harriett,2017,Wolf,Retail,0.3396,10.216,7,1.9509
+Wolf_education_Eulalia,2017,Wolf,Education,0.23001,10.376,1,2.4471
+Wolf_office_Haydee,2017,Wolf,Office,0.19354,9.7273,3,2.2134
+Hog_education_Hallie,2017,Hog,Education,0.7638,10.008,14,1.4004
+Hog_education_Wayne,2017,Hog,Education,0.55696,15.062,8,1.5599
+Hog_other_Noma,2017,Hog,Other,0.57451,-0.59567,2,1.8397
+Hog_office_Mari,2017,Hog,Office,0.26479,26.051,9,1.6833
+Hog_services_Adrianna,2017,Hog,Services,0.37751,-7.4558,26,1.8983
+Hog_office_Carri,2017,Hog,Office,0.35531,22.725,8,1.5933
+Hog_lodging_Shanti,2017,Hog,Lodging/residential,0.39984,13.572,13,1.7875
+Hog_education_Jordan,2017,Hog,Education,0.47118,21.643,7,1.6897
+Hog_office_Bryan,2017,Hog,Office,0.50963,10.555,9,1.5706
+Hog_warehouse_Louise,2017,Hog,Warehouse/storage,0.27529,1.4358,9,1.93
+Hog_other_Tobias,2017,Hog,Other,0.49444,-4.5567,5,1.8075
+Hog_parking_Antoinette,2017,Hog,Parking,0.47642,2.373,11,1.7186
+Hog_office_Lavon,2017,Hog,Office,0.083107,25.011,9,1.7074
+Hog_office_Alisha,2017,Hog,Office,0.52498,22.307,1,1.8364
+Hog_office_Almeda,2017,Hog,Office,0.43,6.0152,5,1.8544
+Hog_office_Cornell,2017,Hog,Office,0.40463,24.543,12,1.6465
+Hog_office_Sonny,2017,Hog,Office,0.51138,25.632,13,1.4706
+Hog_office_Roger,2017,Hog,Office,0.53744,18.194,44,1.6562
+Hog_office_Merilyn,2017,Hog,Office,0.57004,22.253,346,1.4063
+Hog_office_Elizbeth,2017,Hog,Office,0.59197,16.137,8,1.6158
+Hog_office_Marlena,2017,Hog,Office,0.24782,6.5438,1,2.2393
+Hog_education_Donnie,2017,Hog,Education,0.2931,25.981,14,1.4948
+Hog_office_Shawnna,2017,Hog,Office,0.43604,24.17,9,1.583
+Hog_office_Valda,2017,Hog,Office,0.29751,17.112,7,1.7552
+Hog_office_Candi,2017,Hog,Office,0.61016,8.1514,13,1.4626
+Hog_office_Corey,2017,Hog,Office,0.24808,6.0631,1,2.4417
+Hog_office_Cordelia,2017,Hog,Office,0.30005,23.445,9,1.6919
+Hog_office_Sung,2017,Hog,Office,0.45997,24.624,15,1.4907
+Hog_public_Kevin,2017,Hog,Public services,0.24011,24.882,11,1.6322
+Hog_lodging_Shonda,2017,Hog,Lodging/residential,0.51259,8.898,2,1.8786
+Hog_office_Marlene,2017,Hog,Office,0.28161,21.432,8,1.6816
+Hog_education_Casandra,2017,Hog,Education,0.46448,25.004,36,1.4357
+Hog_services_Marshall,2017,Hog,Services,0.50802,25.347,16,1.4831
+Hog_assembly_Letha,2017,Hog,Entertainment/public assembly,0.49696,7.0979,6,1.6221
+Hog_office_Sarah,2017,Hog,Office,0.80029,12.074,37,1.3507
+Hog_other_Lynette,2017,Hog,Other,0.58966,-4.7922,213,1.552
+Hog_office_Sydney,2017,Hog,Office,0.62006,12.411,10,1.5517
+Hog_office_Mack,2017,Hog,Office,0.5507,21.147,10,1.5158
+Hog_office_Clemencia,2017,Hog,Office,0.31359,3.1576,1,2.323
+Hog_office_Terry,2017,Hog,Office,0.27755,24.921,12,1.5843
+Hog_office_Buford,2017,Hog,Office,0.32891,9.4677,71,1.5856
+Hog_office_Patrick,2017,Hog,Office,0.34358,16.326,7,1.8219
+Hog_office_Shawna,2017,Hog,Office,0.44296,8.5783,8,1.6285
+Hog_science_Max,2017,Hog,Technology/science,0.55196,8.006,1,1.9348
+Hog_warehouse_Porsha,2017,Hog,Warehouse/storage,0.26675,-9.2598,1,2.3905
+Hog_education_Janell,2017,Hog,Education,0.38545,26.017,12,1.5738
+Hog_lodging_Mauricio,2017,Hog,Lodging/residential,0.53822,23.983,47,1.4196
+Hog_office_Miriam,2017,Hog,Office,0.53223,17.53,10,1.5109
+Hog_health_Kesha,2017,Hog,Healthcare,0.74522,6.8687,11,1.4046
+Hog_office_Guadalupe,2017,Hog,Office,0.33954,8.6283,6,1.8498
+Hog_warehouse_Rosanna,2017,Hog,Warehouse/storage,0.41841,25.015,29,1.3865
+Hog_education_Madge,2017,Hog,Education,0.61357,10.514,16,1.4774
+Hog_office_Migdalia,2017,Hog,Office,0.3732,16.327,10,1.6651
+Hog_food_Morgan,2017,Hog,Food sales and service,0.44127,7.6086,5,1.7183
+Hog_services_Joe,2017,Hog,Services,0.26611,21.926,1,1.9812
+Hog_industrial_Quentin,2017,Hog,Manufacturing/industrial,0.32093,23.916,11,1.5369
+Hog_office_Elsy,2017,Hog,Office,0.4566,16.504,10,1.6086
+Hog_education_Rachael,2017,Hog,Education,0.48342,26.061,11,1.4829
+Hog_office_Nia,2017,Hog,Office,0.36337,25.8,14,1.4811
+Hog_office_Joey,2017,Hog,Office,0.38423,23.073,33,1.5131
+Hog_assembly_Colette,2017,Hog,Entertainment/public assembly,0.30895,22.804,11,1.7071
+Hog_office_Napoleon,2017,Hog,Office,0.60631,8.2624,12,1.4994
+Hog_office_Lanell,2017,Hog,Office,0.45282,9.8892,7,1.6707
+Hog_education_Beth,2017,Hog,Education,0.4955,7.3033,10,1.6703
+Hog_office_Concetta,2017,Hog,Office,0.20683,24.966,12,1.6582
+Hog_office_Bessie,2017,Hog,Office,0.42245,16.37,9,1.6054
+Hog_office_Randi,2017,Hog,Office,0.29295,24.157,11,1.6897
+Hog_office_Marilyn,2017,Hog,Office,0.4023,15.258,8,1.6479
+Hog_office_Catharine,2017,Hog,Office,0.41381,19.195,14,1.5576
+Hog_office_Gustavo,2017,Hog,Office,0.66131,7.9424,13,1.4497
+Hog_office_Darline,2017,Hog,Office,0.46144,12.941,1,2.205
+Hog_education_Sonia,2017,Hog,Education,0.68063,21.874,12,1.4297
+Hog_office_Rolando,2017,Hog,Office,0.54627,7.3977,1,1.9873
+Hog_office_Bill,2017,Hog,Office,0.52913,23.59,12,1.449
+Hog_office_Man,2017,Hog,Office,0.61546,19.654,14,1.4559
+Hog_office_Mike,2017,Hog,Office,0.41007,13.89,6,1.763
+Hog_office_Charla,2017,Hog,Office,0.70713,8.6754,14,1.4815
+Hog_office_Simon,2017,Hog,Office,0.3516,13.289,8,1.7953
+Hog_office_Betsy,2017,Hog,Office,0.2492,25.155,15,1.5536
+Hog_lodging_Ora,2017,Hog,Lodging/residential,0.56012,18.184,19,1.4818
+Hog_industrial_Mariah,2017,Hog,Manufacturing/industrial,0.46704,12.085,4,1.62
+Hog_office_Elnora,2017,Hog,Office,0.6666,23.873,69,1.3952
+Hog_office_Elke,2017,Hog,Office,0.47427,12.382,9,1.5017
+Hog_education_Luvenia,2017,Hog,Education,0.59478,21.97,38,1.4005
+Hog_education_Cathleen,2017,Hog,Education,0.57908,17.902,1,1.7319
+Hog_office_Mary,2017,Hog,Office,0.44692,7.9151,10,1.6478
+Hog_office_Alexis,2017,Hog,Office,0.2685,22.637,8,1.66
+Hog_health_Hisako,2017,Hog,Healthcare,0.7189,12.843,11,1.3963
+Hog_parking_Marcus,2017,Hog,Parking,0.49031,-9.6269,65,1.7418
+Hog_parking_Bernardo,2017,Hog,Parking,0.525,6.0691,11,1.669
+Hog_office_Leanne,2017,Hog,Office,0.68467,7.8554,10,1.4357
+Hog_office_Josefina,2017,Hog,Office,0.62792,7.5084,11,1.5836
+Hog_office_Nancie,2017,Hog,Office,0.40493,10.308,8,1.635
+Hog_education_Jared,2017,Hog,Education,0.28923,7.7621,3,2.0178
+Hog_health_Jenny,2017,Hog,Healthcare,0.55183,7.021,3,1.7532
+Hog_office_Leon,2017,Hog,Office,0.30764,11.447,12,1.8782
+Hog_office_Shon,2017,Hog,Office,0.48385,7.3781,10,1.671
+Hog_office_Corie,2017,Hog,Office,0.45439,6.6819,8,1.6799
+Hog_education_Bruno,2017,Hog,Education,0.52621,8.3522,1,1.9613
+Hog_parking_Jean,2017,Hog,Parking,0.29886,-12.379,105,1.826
+Hog_industrial_Jeremy,2017,Hog,Manufacturing/industrial,0.45502,3.8329,15,1.6494
+Hog_lodging_Nikki,2017,Hog,Lodging/residential,0.43725,21.015,15,1.6015
+Hog_office_Catalina,2017,Hog,Office,0.15662,2.6822,14,1.7496
+Hog_lodging_Celeste,2017,Hog,Lodging/residential,0.56298,7.911,13,1.5846
+Hog_services_Kerrie,2017,Hog,Services,0.47568,16.745,7,1.694
+Hog_education_Caridad,2017,Hog,Education,0.34203,25.57,11,1.6575
+Hog_education_Roberto,2017,Hog,Education,0.49935,6.3131,8,1.6017
+Hog_lodging_Retha,2017,Hog,Lodging/residential,0.43972,6.6898,16,1.6599
+Hog_education_George,2017,Hog,Education,0.58059,23.407,2,1.6801
+Hog_public_Octavia,2017,Hog,Public services,0.56997,6.3516,16,1.6127
+Hog_office_Lizzie,2017,Hog,Office,0.60444,17.128,15,1.44
+Hog_assembly_Maribel,2017,Hog,Entertainment/public assembly,0.50922,24.159,12,1.5119
+Hog_parking_Cliff,2017,Hog,Parking,0.49837,23.288,11,1.6318
+Hog_industrial_Jay,2017,Hog,Manufacturing/industrial,0.6096,2.0654,15,1.5064
+Hog_office_Myles,2017,Hog,Office,0.41092,13.052,8,1.6224
+Hog_education_Jewel,2017,Hog,Education,0.5226,17.458,11,1.61
+Hog_parking_Jeana,2017,Hog,Parking,0.30422,1.558,2,2.2541
+Hog_lodging_Francisco,2017,Hog,Lodging/residential,0.49189,11.356,12,1.5907
+Hog_education_Leandro,2017,Hog,Education,0.59092,22.433,9,1.5673
+Hog_assembly_Dona,2017,Hog,Entertainment/public assembly,0.46467,15.074,8,1.6628
+Hog_industrial_Joanne,2017,Hog,Manufacturing/industrial,0.45826,5.42,13,1.7131
+Hog_lodging_Brian,2017,Hog,Lodging/residential,0.47738,4.4988,3,1.9352
+Hog_parking_Shannon,2017,Hog,Parking,0.30438,2.6434,2,2.2542
+Hog_office_Eloise,2017,Hog,Office,0.6565,16.279,10,1.5353
+Hog_office_Byron,2017,Hog,Office,0.5139,14.629,7,1.7853
+Hog_public_Gerard,2017,Hog,Public services,0.54924,-0.41678,15,1.6573
+Hog_assembly_Pedro,2017,Hog,Entertainment/public assembly,0.32515,9.2131,11,1.6417
+Hog_office_Sherrie,2017,Hog,Office,0.29483,20.4,8,1.6536
+Hog_education_Odell,2017,Hog,Education,0.71039,22.731,45,1.3934
+Hog_education_Robert,2017,Hog,Education,0.4018,22.288,8,1.6776
+Hog_public_Brad,2017,Hog,Public services,0.79439,7.2539,39,1.3719
+Hog_office_Emmanuel,2017,Hog,Office,0.39068,6.5632,1,2.3241
+Hog_education_Haywood,2017,Hog,Education,0.51875,9.3792,1,2.1189
+Hog_public_Crystal,2017,Hog,Public services,0.43433,24.019,12,1.539
+Hog_office_Vera,2017,Hog,Office,0.47807,1.1939,11,1.6502
+Hog_office_Richelle,2017,Hog,Office,0.56246,7.0482,10,1.515
+Hog_lodging_Hal,2017,Hog,Lodging/residential,0.31512,19.69,12,1.803
+Hog_assembly_Jasmine,2017,Hog,Entertainment/public assembly,0.54119,17.082,14,1.5573
+Hog_office_Garrett,2017,Hog,Office,0.2962,23.165,9,1.7812
+Hog_office_Denita,2017,Hog,Office,0.401,11.137,9,1.6259
+Cockatoo_lodging_Aimee,2017,Cockatoo,Lodging/residential,0.52556,5.7966,7,1.822
+Cockatoo_public_Chiquita,2017,Cockatoo,Public services,0.56121,12.916,8,1.5635
+Cockatoo_assembly_Meredith,2017,Cockatoo,Entertainment/public assembly,0.53734,13.895,12,1.5936
+Cockatoo_assembly_Rodger,2017,Cockatoo,Entertainment/public assembly,0.47541,6.6707,3,1.9474
+Cockatoo_assembly_Genoveva,2017,Cockatoo,Entertainment/public assembly,0.33345,15.345,5,1.8796
+Cockatoo_office_Jimmy,2017,Cockatoo,Office,0.29535,21.425,4,1.9312
+Cockatoo_office_Rodney,2017,Cockatoo,Office,0.55084,8.29,10,1.6115
+Cockatoo_industrial_Sarita,2017,Cockatoo,Manufacturing/industrial,0.57617,15.95,12,1.5306
+Cockatoo_education_Helene,2017,Cockatoo,Education,0.59059,2.8234,10,1.7115
+Cockatoo_assembly_Griselda,2017,Cockatoo,Entertainment/public assembly,0.53381,7.0752,11,1.6355
+Cockatoo_lodging_Cletus,2017,Cockatoo,Lodging/residential,0.58435,9.53,6,1.6456
+Cockatoo_education_Eunice,2017,Cockatoo,Education,0.54351,12.014,6,1.6444
+Cockatoo_lodging_Lana,2017,Cockatoo,Lodging/residential,0.46408,2.6777,3,1.9707
+Cockatoo_lodging_Katharine,2017,Cockatoo,Lodging/residential,0.4952,8.4231,6,1.8333
+Cockatoo_lodging_Tesha,2017,Cockatoo,Lodging/residential,0.48184,16.4,18,1.5962
+Cockatoo_education_Mayra,2017,Cockatoo,Education,0.42887,6.4865,8,1.8557
+Cockatoo_lodging_Kyle,2017,Cockatoo,Lodging/residential,0.58326,10.437,12,1.5563
+Cockatoo_assembly_Emilio,2017,Cockatoo,Entertainment/public assembly,0.57918,7.4587,14,1.6168
+Cockatoo_office_Delores,2017,Cockatoo,Office,0.58757,6.8274,10,1.627
+Cockatoo_education_Sheryl,2017,Cockatoo,Education,0.75791,10.227,12,1.401
+Cockatoo_science_Rex,2017,Cockatoo,Technology/science,0.63296,8.4677,10,1.5621
+Cockatoo_office_Kristin,2017,Cockatoo,Office,0.71989,3.6974,36,1.507
+Cockatoo_education_Melanie,2017,Cockatoo,Education,0.27058,10.982,1,2.0606
+Cockatoo_education_Collin,2017,Cockatoo,Education,0.63401,15.204,11,1.4661
+Cockatoo_education_Laurence,2017,Cockatoo,Education,0.31677,8.3273,4,1.9181
+Cockatoo_lodging_Lynne,2017,Cockatoo,Lodging/residential,0.5301,12.847,9,1.6595
+Cockatoo_assembly_Fernanda,2017,Cockatoo,Entertainment/public assembly,0.55882,19.829,14,1.5938
+Cockatoo_office_Elbert,2017,Cockatoo,Office,0.49035,10.318,8,1.67
+Cockatoo_education_Brendan,2017,Cockatoo,Education,0.63469,10.95,10,1.5567
+Cockatoo_education_Joel,2017,Cockatoo,Education,0.55962,11.64,9,1.6589
+Cockatoo_office_Georgia,2017,Cockatoo,Office,0.63131,8.1479,11,1.5766
+Cockatoo_education_Jack,2017,Cockatoo,Education,0.33466,13.303,6,1.7788
+Cockatoo_education_Magdalena,2017,Cockatoo,Education,0.42205,2.7968,22,1.6515
+Cockatoo_lodging_Alicia,2017,Cockatoo,Lodging/residential,0.49992,8.8819,8,1.7473
+Cockatoo_lodging_Mandy,2017,Cockatoo,Lodging/residential,0.56504,13.688,5,1.6693
+Cockatoo_education_Shawn,2017,Cockatoo,Education,0.57843,9.254,10,1.6035
+Cockatoo_industrial_Nathaniel,2017,Cockatoo,Manufacturing/industrial,0.3649,2.4065,13,1.6884
+Cockatoo_lodging_Tessie,2017,Cockatoo,Lodging/residential,0.5373,9.7035,7,1.6328
+Cockatoo_education_Brigitte,2017,Cockatoo,Education,0.73856,9.4983,12,1.3803
+Cockatoo_assembly_Heath,2017,Cockatoo,Entertainment/public assembly,0.33796,4.7545,2,2.2484
+Cockatoo_lodging_Jim,2017,Cockatoo,Lodging/residential,0.67086,2.7692,16,1.5798
+Cockatoo_lodging_Eric,2017,Cockatoo,Lodging/residential,0.47875,5.3305,8,1.7437
+Cockatoo_education_Claudine,2017,Cockatoo,Education,0.60899,-0.40792,4,1.8121
+Cockatoo_utility_Sherri,2017,Cockatoo,Utility,0.46463,10.254,9,1.6009
+Cockatoo_education_Joeann,2017,Cockatoo,Education,0.51877,3.8974,13,1.5909
+Cockatoo_education_Erik,2017,Cockatoo,Education,0.61416,21.345,11,1.4641
+Cockatoo_education_Clifton,2017,Cockatoo,Education,0.74826,10.556,16,1.4485
+Cockatoo_education_Victoria,2017,Cockatoo,Education,0.44616,7.2977,6,1.8571
+Cockatoo_education_Charity,2017,Cockatoo,Education,0.70266,10.297,11,1.4942
+Cockatoo_education_Nelda,2017,Cockatoo,Education,0.65897,5.6287,14,1.5751
+Cockatoo_education_Terrence,2017,Cockatoo,Education,0.71627,10.275,11,1.4633
+Cockatoo_office_Pansy,2017,Cockatoo,Office,0.4906,10.163,8,1.6098
+Cockatoo_lodging_Javier,2017,Cockatoo,Lodging/residential,0.57509,16.676,8,1.5999
+Cockatoo_lodging_Emory,2017,Cockatoo,Lodging/residential,0.60368,12.677,20,1.5135
+Cockatoo_office_Paige,2017,Cockatoo,Office,0.60952,10.163,10,1.4931
+Cockatoo_office_Lorraine,2017,Cockatoo,Office,0.38257,6.5115,2,2.0428
+Cockatoo_assembly_Ed,2017,Cockatoo,Entertainment/public assembly,0.47235,14.07,8,1.719
+Cockatoo_lodging_Olga,2017,Cockatoo,Lodging/residential,0.4227,-3.7624,13,1.8579
+Cockatoo_assembly_Valencia,2017,Cockatoo,Entertainment/public assembly,0.39356,8.1759,11,1.6807
+Cockatoo_education_Maynard,2017,Cockatoo,Education,0.326,10.376,2,2.1796
+Cockatoo_assembly_Evelyn,2017,Cockatoo,Entertainment/public assembly,0.1899,8.8224,7,1.8436
+Cockatoo_office_Margaret,2017,Cockatoo,Office,0.48592,0.74159,7,1.9835
+Cockatoo_education_Doreen,2017,Cockatoo,Education,0.61122,12.79,8,1.6055
+Cockatoo_education_Gussie,2017,Cockatoo,Education,0.70648,10.778,13,1.4819
+Cockatoo_education_Jon,2017,Cockatoo,Education,0.46876,6.7275,12,1.5992
+Cockatoo_public_Valerie,2017,Cockatoo,Public services,0.73012,9.4112,154,1.4365
+Cockatoo_office_Alton,2017,Cockatoo,Office,0.51342,9.7704,8,1.7389
+Cockatoo_education_Deloris,2017,Cockatoo,Education,0.70822,6.2935,11,1.5341
+Cockatoo_office_Laila,2017,Cockatoo,Office,0.71063,13.78,11,1.4483
+Cockatoo_lodging_Johnathan,2017,Cockatoo,Lodging/residential,0.57444,3.4715,6,1.7205
+Cockatoo_lodging_Judi,2017,Cockatoo,Lodging/residential,0.42489,7.6797,3,1.8958
+Cockatoo_lodging_Albert,2017,Cockatoo,Lodging/residential,0.61485,6.6123,7,1.6284
+Cockatoo_education_Rita,2017,Cockatoo,Education,0.40115,7.1105,7,1.8653
+Cockatoo_assembly_Tabitha,2017,Cockatoo,Entertainment/public assembly,0.45641,7.2954,5,1.8681
+Cockatoo_lodging_Linwood,2017,Cockatoo,Lodging/residential,0.41505,3.6052,5,2.0368
+Cockatoo_education_Arlen,2017,Cockatoo,Education,0.52296,8.8568,7,1.7207
+Cockatoo_lodging_Carmen,2017,Cockatoo,Lodging/residential,0.46606,5.0739,5,1.8618
+Cockatoo_lodging_Ana,2017,Cockatoo,Lodging/residential,0.46006,3.9051,3,1.9393
+Cockatoo_office_Gail,2017,Cockatoo,Office,0.36948,8.9144,7,1.8461
+Cockatoo_lodging_Elvia,2017,Cockatoo,Lodging/residential,0.6254,4.6457,14,1.5869
+Cockatoo_education_Flora,2017,Cockatoo,Education,0.87242,17.3,1510,1.2726
+Cockatoo_office_Jodie,2017,Cockatoo,Office,0.52999,-2.9579,10,1.7651
+Cockatoo_education_Orlando,2017,Cockatoo,Education,0.62318,6.3454,10,1.5744
+Cockatoo_office_Giovanni,2017,Cockatoo,Office,0.55192,17.791,9,1.5564
+Cockatoo_office_Roxanna,2017,Cockatoo,Office,0.51408,3.2783,9,1.8309
+Cockatoo_lodging_Raphael,2017,Cockatoo,Lodging/residential,0.50309,7.6285,10,1.7017
+Cockatoo_religion_Diedre,2017,Cockatoo,Religious worship,0.37291,11.77,4,1.8505
+Cockatoo_assembly_Ralph,2017,Cockatoo,Entertainment/public assembly,0.55623,1.1396,5,1.9145
+Cockatoo_office_Christy,2017,Cockatoo,Office,0.58025,14.409,5,1.6684
+Cockatoo_assembly_Doyle,2017,Cockatoo,Entertainment/public assembly,0.54031,11.57,14,1.4874
+Cockatoo_assembly_Pierre,2017,Cockatoo,Entertainment/public assembly,0.52476,16.306,11,1.6361
+Cockatoo_education_Julio,2017,Cockatoo,Education,0.72671,1.7423,120,1.5161
+Cockatoo_lodging_Homer,2017,Cockatoo,Lodging/residential,0.72067,14.207,15,1.4179
+Cockatoo_office_Ada,2017,Cockatoo,Office,0.78405,12.049,19,1.3779
+Cockatoo_education_Julia,2017,Cockatoo,Education,0.53606,10.527,14,1.6686
+Cockatoo_lodging_Josephine,2017,Cockatoo,Lodging/residential,0.39158,10.717,5,1.8662
+Cockatoo_education_Janet,2017,Cockatoo,Education,0.7382,22.307,16,1.35
+Cockatoo_education_Minh,2017,Cockatoo,Education,0.58413,15.112,15,1.5109
+Cockatoo_education_Oliver,2017,Cockatoo,Education,0.60666,16.877,7,1.5603
+Cockatoo_education_Marva,2017,Cockatoo,Education,0.46074,11.292,7,1.5761
+Cockatoo_education_June,2017,Cockatoo,Education,0.65496,16.954,9,1.4926
+Cockatoo_education_Lionel,2017,Cockatoo,Education,0.75161,5.0597,18,1.445
+Cockatoo_public_Leah,2017,Cockatoo,Public services,0.69601,6.7215,17,1.4391
+Cockatoo_education_Amira,2017,Cockatoo,Education,0.45225,15.964,5,1.6988
+Cockatoo_public_Harland,2017,Cockatoo,Public services,0.6352,12.715,11,1.4756
+Cockatoo_public_Caleb,2017,Cockatoo,Public services,0.59117,9.4771,15,1.4733
+Cockatoo_education_Tyler,2017,Cockatoo,Education,0.84376,10.711,264,1.3142
+Cockatoo_public_Shad,2017,Cockatoo,Public services,0.43914,7.9882,10,1.78

@@ -25,5 +25,11 @@
     "transformers": false,
     "generators": true
   },
-  "verdict": "fails"
+  "verdict": "fails",
+  "transformers_measured_retest": {
+    "what": "share of explained variance in log p_star across measured building-years carried by air temperature in the top 10% of load hours, against load shape (Shapley split)",
+    "ambient_share": 0.09,
+    "n_building_years": 1418,
+    "below_half": true
+  }
 }

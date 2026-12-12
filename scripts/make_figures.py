@@ -184,7 +184,7 @@ def fig5_generators():
     ax.legend(loc="upper left", fontsize=7.5)
     ax.set_title("Gas turbines carry a fraction of the\nthermodynamic winter gain", loc="left", fontsize=10, color=INK)
     out = pd.concat([nf.assign(set="nonflat"), al.assign(set="all")]).reset_index()
-    save(fig, "fig6_gas_turbine_seasonal", out)
+    save(fig, "fig7_gas_turbine_seasonal", out)
 
 
 def fig6_screen():
@@ -208,7 +208,7 @@ def fig6_screen():
     ax.text(0.97, 0.04, f"Spearman {s['holdout_all']['spearman']:.2f} on {s['holdout_all']['n']} unseen station-years",
             transform=ax.transAxes, ha="right", fontsize=7.5, color=INK2)
     ax.set_title("The screen ranks unseen stations;\nthe wind source sets the level", loc="left", fontsize=10, color=INK)
-    save(fig, "fig7_screen_holdout", d)
+    save(fig, "fig8_screen_holdout", d)
 
 
 def fig7_feeder():
@@ -233,8 +233,32 @@ def fig7_feeder():
     save(fig, "fig5_feeder_equal_life_peak", d)
 
 
+def fig8_buildings():
+    p = RES / "building_aging.csv"
+    if not p.exists():
+        return
+    d = pd.read_csv(p)
+    og = pd.read_csv(RES / "building_aging_ochre_transfer.csv")
+    h = json.loads((RES / "building_aging.json").read_text())
+    fig, ax = plt.subplots(figsize=(5.6, 4.2))
+    ax.scatter(d.load_factor, d.p_star, s=7, color=SLOT[0], alpha=0.45, lw=0, label=f"Measured building-years ({len(d):,})")
+    ax.scatter(og.load_factor, og.p_star_hourly, s=34, color=SLOT[1], edgecolor="white", lw=0.8,
+               label="Simulated home groups (OCHRE, hourly)", zorder=3)
+    ax.axhline(1.0, color=INK2, lw=1, ls="--")
+    ax.text(0.99, 1.03, "peak at nameplate", transform=ax.get_yaxis_transform(), ha="right", fontsize=7.5, color=INK2)
+    ax.set_xlabel("Load factor (mean load / annual peak)")
+    ax.set_ylabel("Annual peak (x nameplate) at normal aging rate")
+    ax.set_ylim(0.9, max(3.2, float(d.p_star.max()) + 0.1))
+    ax.legend(loc="upper right", fontsize=7.5)
+    ax.text(0.02, 0.12, f"Leave-one-site-out screen: R-squared {h['loso_r2_log']:.2f} (log)",
+            transform=ax.transAxes, fontsize=7.5, color=INK2)
+    ax.set_title("Load shape, not climate, sets how hard\na transformer can be peaked", loc="left", fontsize=10, color=INK)
+    save(fig, "fig6_building_equal_life_peak", d[["building_id", "year", "site", "use", "load_factor", "ambient_top10_c",
+                                                  "longest_run_80_h", "p_star"]])
+
+
 if __name__ == "__main__":
     for f in (fig1_static_bracket, fig2_aar_vs_static, fig3_peak_headroom, fig4_transformer_duration,
-              fig5_generators, fig6_screen, fig7_feeder):
+              fig5_generators, fig6_screen, fig7_feeder, fig8_buildings):
         f()
         print(f.__name__)
