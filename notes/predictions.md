@@ -35,3 +35,25 @@ the same on a fixed set of 10 site-years. At k = 8, coincidence sizing undersize
 transformer by a median 7.2% (95% site-bootstrap interval 4.8% to 9.5%), inside the predicted
 2% to 10%. Item 2 did not trigger: H / p*_G at k = 8 was 1.078. The session 6 screen ranked
 groups at Spearman 0.93 with a median ratio of 1.05.
+
+## Session 8: which limit binds, aging or temperature (stated 13 Dec 2026, before any limit was computed)
+
+Setup. Sessions 5 to 7 size every transformer by insulation aging alone: p_star, the annual peak
+at which a year's aging equals normal life. Session 8 adds temperature limits, marched with the
+same Clause 7 model over the same years: the year's highest top-oil and hot-spot temperatures.
+Limits tested: (a) top oil 120 deg C and hot spot 200 deg C, the residential distribution
+transformer limits restated from C57.91-2011 by Dong, Nassif and Li (2019); (b) hot spot
+140 deg C, the long-time emergency level; (c) hot spot 120 deg C, a stricter cap. The binding
+tolerable peak is the lowest of the aging peak and the limit peaks.
+
+1. Temperature, not aging, usually binds on measured buildings. Under (a), a temperature limit
+   (most often top oil) binds before normal aging in more than half of the 1,418 building-years,
+   and the median binding peak is 1.35 to 1.60 times nameplate, against 1.66 for aging alone.
+   Under (b), temperature binds in more than 90%. Falsified if (a) binds in fewer than half.
+2. Load shape still dominates. Under (a), air temperature's share of the explained variance in
+   the binding peak rises above the 9% found for aging alone but stays under 50%, so the
+   transformer half of the cross-track hypothesis still holds on measured loads.
+3. Sharing still costs headroom. Under (a), applying the coincidence factor to separately sized
+   nameplates still undersizes a transformer shared by eight buildings, by a median 2% to 10%.
+
+No prediction is made for the 18 simulated home groups; they are reported as found.
