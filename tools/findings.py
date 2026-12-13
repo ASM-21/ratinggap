@@ -70,7 +70,7 @@ def render() -> str:
     return "\n".join([BEGIN, "", "### Session 1: typical-year weather, seven climates", "",
                       f"Case: {case}. Bracket = reported calms set to 1.03 m/s (low) and 0 m/s (high); "
                       "headroom and variance shares are for the 0 m/s treatment.", "", table, "", *findings, "",
-                      render_actual(), "", render_session3(), "", render_session4(), "", render_session5(), "", render_session6(), "", END])
+                      render_actual(), "", render_session3(), "", render_session4(), "", render_session5(), "", render_session6(), "", render_session7(), "", END])
 
 
 def render_actual() -> str:
@@ -390,6 +390,47 @@ def render_session6() -> str:
             f"failure came from a 2 x 2 design whose ranges set the answer. Across {c['n_building_years']:,} measured "
             f"building-years, air temperature carries {pct(c['ambient_share'], 0)} of the explained variance in the tolerable "
             f"peak. The pre-stated verdict stays as scored; this is a second test added afterwards, and is labelled as such.")
+    return "\n".join(lines)
+
+
+def render_session7() -> str:
+    path = ROOT / "results" / "building_groups.json"
+    if not path.exists():
+        return ""
+    b = json.loads(path.read_text())
+    e, r = b["equal_peak"], b["raw_kw"]
+    k8, give = e["8"], b["giveback_share_of_coincidence_saving"]
+    ci = b["k8_bootstrap_95ci"]["coincidence_sizing_error"]
+    above, nsites = b["k8_sites_with_headroom_ratio_above_1"]
+    sc = b["screen_on_groups"]
+    held = all(v for k, v in b["prediction_scoring"].items() if not k.startswith("2_")) and \
+        not b["prediction_scoring"]["2_falsified_k8_headroom_ratio_below_1_02"]
+    lines = ["### Session 7: buildings sharing one transformer", "",
+             f"{b['n_groups'] - e['all']['n_groups']:,} random groups of 2 to 32 measured buildings, each from one site and "
+             f"year, plus the full set at each of the {e['all']['n_groups']} site-years. Each building's load is scaled to its own peak before summing, so members count equally, as "
+             f"similar-sized customers would. The prediction was written and pushed before the script existed "
+             f"(notes/predictions.md).", ""]
+    lines.append(
+        f"23. **Sharing a transformer saves less nameplate than the coincidence factor says.** Eight buildings together "
+        f"peak at {k8['cf']['median']:.2f} of their summed peaks (median), which promises a "
+        f"{pct(1 - k8['cf']['median'], 0)} smaller nameplate. The saving at normal aging is {pct(1 - k8['saving']['median'], 0)}: "
+        f"the summed load is flatter (load factor {k8['load_factor']['median']:.2f} against "
+        f"{b['single_building_load_factor_median']:.2f} for single buildings), so it can be run less far above nameplate "
+        f"(median {k8['p_star_group']['median']:.2f} times against {b['single_building_p_star_median']:.2f}). That gives back "
+        f"{pct(give['8'], 0)} of the promised saving, from {pct(give['2'], 0)} for pairs to {pct(give['32'], 0)} for 32 "
+        f"buildings. Applying the coincidence factor to separately sized nameplates therefore undersizes the shared "
+        f"transformer by a median {pct(-k8['coincidence_sizing_error']['median'], 1)} at 8 buildings (95% site-bootstrap "
+        f"interval {pct(-ci[1], 1)} to {pct(-ci[0], 1)}), in {pct(k8['share_undersized'], 0)} of groups and at {above} of "
+        f"{nsites} sites, and by {pct(-e['32']['coincidence_sizing_error']['median'], 1)} at 32. The rise with group size "
+        f"holds on a fixed set of {len(b['fixed_site_years_for_trend'])} site-years, so it is not a change in site mix. "
+        f"Summing metered kW, where large buildings dominate, gives {pct(-r['8']['coincidence_sizing_error']['median'], 1)} "
+        f"at 8. " + ("All three parts of the prediction held; the rise slowed but did not level off within 32 buildings."
+                     if held else "Part of the prediction failed; see notes/predictions.md."))
+    lines.append(
+        f"24. **The single-building screen carries over to shared transformers.** The session 6 screen, fitted only on "
+        f"single buildings, ranks the groups' tolerable peak at Spearman {sc['spearman']:.2f} and is within 10% for "
+        f"{pct(sc['within_10pct'], 0)} of groups. It errs high by a median {pct(sc['median_ratio_screen_over_actual'] - 1, 0)}, "
+        f"so it captures most but not all of the headroom a flatter summed load gives up.")
     return "\n".join(lines)
 
 

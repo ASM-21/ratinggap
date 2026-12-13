@@ -59,6 +59,23 @@ def equal_life_peak(shape: np.ndarray, ambient_c: np.ndarray, step_min: float, i
     return 0.5 * (lo + hi)
 
 
+def sharing_terms(peaks: np.ndarray, p_ind: np.ndarray, group_peak: np.ndarray, p_group: np.ndarray):
+    """Split the nameplate saving from sharing one transformer into its two factors.
+
+    peaks, p_ind: (k, N) each member's annual peak and its own p_star (columns are groups).
+    group_peak, p_group: (N,) the summed load's peak and its p_star.
+    Returns cf (group peak over the sum of peaks), h (peak-weighted harmonic mean of the members'
+    p_star) and saving (shared nameplate over the sum of separate nameplates). By construction
+    saving = cf * h / p_group: coincidence lowers the peak, and h / p_group is the headroom the
+    flatter summed load gives up.
+    """
+    separate = (peaks / p_ind).sum(axis=0)
+    cf = group_peak / peaks.sum(axis=0)
+    h = peaks.sum(axis=0) / separate
+    saving = (group_peak / p_group) / separate
+    return cf, h, saving
+
+
 def longest_run_hours(shape: np.ndarray, frac: float, step_min: float) -> np.ndarray:
     """Longest run of consecutive steps at or above frac of the annual peak, per column, in hours."""
     above = shape >= frac

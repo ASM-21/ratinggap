@@ -25,3 +25,13 @@ H / p*_G = 1.
    matter next to the 10% screen tolerance used elsewhere in this repo.
 3. The session 6 screen (fitted on single buildings, never on groups) ranks group p*_G at
    Spearman 0.7 or better, with a median ratio of screen to actual between 0.9 and 1.1.
+
+### Result (run 13 Dec 2026; results/building_groups.json, `prediction_scoring`)
+
+All three held as written. Median H / p*_G was above 1 at every k (1.018, 1.052, 1.078, 1.098,
+1.119 for k = 2 to 32) and rose with k. It slowed (3.4 points from 2 to 4 buildings, 2.1 from 16
+to 32) but did not level off within 32 buildings, so "levelling off" overstated it; the trend is
+the same on a fixed set of 10 site-years. At k = 8, coincidence sizing undersized the shared
+transformer by a median 7.2% (95% site-bootstrap interval 4.8% to 9.5%), inside the predicted
+2% to 10%. Item 2 did not trigger: H / p*_G at k = 8 was 1.078. The session 6 screen ranked
+groups at Spearman 0.93 with a median ratio of 1.05.

@@ -66,7 +66,10 @@ This product includes third-party material under its own licence:
     temperature from Building Data Genome 2 (commit 9b97ccbe90096aff42ed4fd6493bf7ae692d7118),
     CC BY-SA 4.0, kept so tests can recompute results; derivatives of it stay CC BY-SA 4.0. The full
     meter file (data/meters/cleaned/electricity_cleaned.csv) is not redistributed; its hash is in
-    data/bdg2_meters/SOURCE.txt and scripts/run_building_aging.py.
+    data/bdg2_meters/SOURCE.txt and scripts/run_building_aging.py. data/bdg2_meters/groups_sample.npz
+    holds the summed, peak-scaled hourly load of eight groups of those buildings with site air
+    temperature (written by scripts/run_building_groups.py; hash in groups_sample.txt), under the
+    same CC BY-SA 4.0 terms.
 
 Runtime dependency linerate (Statnett SF, MIT licence) is installed from PyPI, not vendored.
 Optional extras install transformer-thermal-model (Alliander N.V. and contributors, MPL-2.0),

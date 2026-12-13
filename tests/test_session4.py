@@ -255,3 +255,60 @@ def test_building_results_pinned():
     assert d.groupby(["building_id", "year"]).size().max() == 1
     c = json.loads((RES / "cross_track.json").read_text())
     assert c["verdict"] == "fails" and c["transformers_measured_retest"]["below_half"]
+
+
+# ---------- session 7: buildings sharing one transformer ----------
+
+def test_sharing_terms_identity_and_limits():
+    from ratinggap import building_aging as ba
+    rng = np.random.default_rng(7)
+    peaks, p_ind = rng.uniform(1, 9, (5, 40)), rng.uniform(1.2, 2.4, (5, 40))
+    gpeak, pg = rng.uniform(0.7, 1.0, 40) * peaks.sum(axis=0), rng.uniform(1.2, 2.4, 40)
+    cf, h, saving = ba.sharing_terms(peaks, p_ind, gpeak, pg)
+    assert np.allclose(saving, cf * h / pg)
+    assert np.all((h >= p_ind.min(axis=0) - 1e-12) & (h <= p_ind.max(axis=0) + 1e-12))
+    # identical members: no coincidence saving, and the group tolerates what each member does
+    same = np.full((4, 1), 1.7)
+    cf, h, saving = ba.sharing_terms(np.ones((4, 1)), same, np.array([4.0]), np.array([1.7]))
+    assert cf[0] == 1.0 and h[0] == pytest.approx(1.7) and saving[0] == pytest.approx(1.0)
+
+
+def test_group_sample_recomputes():
+    from ratinggap import building_aging as ba
+    z = np.load(ROOT / "data" / "bdg2_meters" / "groups_sample.npz")
+    tags = sorted({k.split("|")[0] for k in z.files})
+    assert len(tags) == 8
+    d = pd.read_csv(RES / "building_groups.csv", dtype={"k": str})
+    d = d[d.variant == "equal_peak"]
+    p = {}
+    for year in ("2016", "2017"):  # 2016 has 8,784 hours
+        ty = [t for t in tags if t.startswith(year)]
+        shape = np.column_stack([z[f"{t}|shape"].astype(float) for t in ty])
+        amb = np.column_stack([z[f"{t}|ambient"].astype(float) for t in ty])
+        p.update(zip(ty, ba.equal_life_peak(shape, amb, 60.0)))
+    for t, pj in p.items():
+        assert pj == pytest.approx(float(z[f"{t}|p_star_group"]), rel=2e-4)  # float32 storage of the inputs
+        year, site, k, draw = t.split("_")
+        row = d[(d.year == int(year)) & (d.site == site) & (d.k == k) & (d.draw == int(draw))]
+        assert len(row) == 1 and float(row.p_star_group.iloc[0]) == pytest.approx(pj, rel=2e-4)
+
+
+def test_building_groups_pinned():
+    h = json.loads((RES / "building_groups.json").read_text())
+    d = pd.read_csv(RES / "building_groups.csv", dtype={"k": str})
+    assert np.allclose(d.saving, d.cf * d.h / d.p_star_group, rtol=1e-4)
+    assert np.allclose(d.coincidence_sizing_error, d.p_star_group / d.h - 1, atol=1e-5)
+    assert (d.cf <= 1 + 1e-9).all() and (d[d.variant == "equal_peak"].cf >= 1 / d[d.variant == "equal_peak"].n_members - 1e-9).all()
+    e = h["equal_peak"]
+    meds = [e[str(k)]["headroom_ratio"]["median"] for k in h["ks"]]
+    assert all(m > 1 for m in meds) and np.all(np.diff(meds) > 0)
+    fixed = list(h["headroom_ratio_median_by_k_fixed_site_years"].values())
+    assert np.all(np.diff(fixed) > 0)  # the rise is not a change in site mix
+    assert e["8"]["saving"]["median"] > e["8"]["cf"]["median"]
+    lo, hi = h["k8_bootstrap_95ci"]["coincidence_sizing_error"]
+    assert lo < hi < 0
+    assert h["screen_on_groups"]["spearman"] > 0.7
+    sc = h["prediction_scoring"]
+    assert not sc.pop("2_falsified_k8_headroom_ratio_below_1_02") and all(sc.values())
+    notes = (ROOT / "notes" / "predictions.md").read_text()
+    assert "## Session 7" in notes and "### Result" in notes

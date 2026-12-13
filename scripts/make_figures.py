@@ -184,7 +184,7 @@ def fig5_generators():
     ax.legend(loc="upper left", fontsize=7.5)
     ax.set_title("Gas turbines carry a fraction of the\nthermodynamic winter gain", loc="left", fontsize=10, color=INK)
     out = pd.concat([nf.assign(set="nonflat"), al.assign(set="all")]).reset_index()
-    save(fig, "fig7_gas_turbine_seasonal", out)
+    save(fig, "fig8_gas_turbine_seasonal", out)
 
 
 def fig6_screen():
@@ -208,7 +208,7 @@ def fig6_screen():
     ax.text(0.97, 0.04, f"Spearman {s['holdout_all']['spearman']:.2f} on {s['holdout_all']['n']} unseen station-years",
             transform=ax.transAxes, ha="right", fontsize=7.5, color=INK2)
     ax.set_title("The screen ranks unseen stations;\nthe wind source sets the level", loc="left", fontsize=10, color=INK)
-    save(fig, "fig8_screen_holdout", d)
+    save(fig, "fig9_screen_holdout", d)
 
 
 def fig7_feeder():
@@ -257,8 +257,46 @@ def fig8_buildings():
                                                   "longest_run_80_h", "p_star"]])
 
 
+def fig9_shared():
+    p = RES / "building_groups.json"
+    if not p.exists():
+        return
+    h = json.loads(p.read_text())
+    ks = [str(k) for k in h["ks"]]
+    rows = [{"buildings": int(k), "coincidence_factor": h["equal_peak"][k]["cf"]["median"],
+             "shared_over_separate": h["equal_peak"][k]["saving"]["median"],
+             "shared_p25": h["equal_peak"][k]["saving"]["p25"], "shared_p75": h["equal_peak"][k]["saving"]["p75"],
+             "groups": h["equal_peak"][k]["n_groups"], "sites": h["equal_peak"][k]["n_sites"]} for k in ks]
+    d = pd.DataFrame(rows)
+    fig, ax = plt.subplots(figsize=(5.6, 3.9))
+    x = np.log2(d.buildings)
+    ax.fill_between(x, d.shared_p25, d.shared_p75, color=SLOT[0], alpha=0.15, lw=0)
+    ax.plot(x, d.coincidence_factor, color=SLOT[1], lw=2, ls="--", marker="o", ms=5)
+    ax.plot(x, d.shared_over_separate, color=SLOT[0], lw=2, marker="o", ms=5)
+    ax.axhline(1.0, color=INK2, lw=1)
+    ax.text(x.iloc[0], 1.006, "no saving: one transformer per building", fontsize=7.5, color=INK2, va="bottom")
+    end = x.iloc[-1] + 0.12
+    ax.text(end, d.coincidence_factor.iloc[-1], "Coincidence factor alone\n(what diversity promises)",
+            fontsize=7.5, color=INK, va="center")
+    ax.text(end, d.shared_over_separate.iloc[-1], "Shared transformer at\nnormal aging (actual;\nshaded: middle half)", fontsize=7.5,
+            color=INK, va="center")
+    k8 = d.set_index("buildings").loc[8]
+    give = h["giveback_share_of_coincidence_saving"]["8"]
+    ax.annotate("", xy=(3, k8.shared_over_separate - 0.004), xytext=(3, k8.coincidence_factor + 0.004),
+                arrowprops={"arrowstyle": "<->", "color": INK2, "lw": 1})
+    ax.text(3.1, k8.coincidence_factor + 0.024, f"gives back {give:.0%} of the\npromised saving (median)",
+            fontsize=7.5, color=INK2, va="center")
+    ax.set_xticks(x, [str(b) for b in d.buildings])
+    ax.set_xlim(x.iloc[0] - 0.2, x.iloc[-1] + 1.55)
+    ax.set_ylim(0.7, 1.04)
+    ax.set_xlabel("Measured buildings sharing one transformer")
+    ax.set_ylabel("Nameplate needed / sum of separate nameplates")
+    ax.set_title("Sharing a transformer saves less than\nthe coincidence factor says", loc="left", fontsize=10, color=INK)
+    save(fig, "fig7_shared_transformer", d)
+
+
 if __name__ == "__main__":
     for f in (fig1_static_bracket, fig2_aar_vs_static, fig3_peak_headroom, fig4_transformer_duration,
-              fig5_generators, fig6_screen, fig7_feeder, fig8_buildings):
+              fig5_generators, fig6_screen, fig7_feeder, fig8_buildings, fig9_shared):
         f()
         print(f.__name__)

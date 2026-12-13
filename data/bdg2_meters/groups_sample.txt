@@ -1,0 +1,2 @@
+groups_sample.npz: the summed, peak-scaled hourly load of eight building groups (one each of 2, 8 and 32 buildings and a whole site, per year; keys are year_site_k_draw), with site air temperature and the group p_star, written by scripts/run_building_groups.py so tests can recompute p_star. A derivative of Building Data Genome 2; it stays under CC BY-SA 4.0.
+sha256 cb3bae5ea835be73fc6f895c3e185986ba0b29b960bd056765a62e55799ed43b

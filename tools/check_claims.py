@@ -39,6 +39,7 @@ REQUIRED = [
     "imputation upstream",
     "design ranges set",
     "pre-stated cross-track test fails",
+    "not from a real secondary network",
 ]
 FORBIDDEN_CLAIMS = ["proves", "for the first time", "novel finding", "we discovered", "always unsafe", "never unsafe",
                     "validated against measured", "measured conductor temperatures show"]
