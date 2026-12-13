@@ -65,7 +65,7 @@ def build_groups(x: pd.DataFrame, amb: np.ndarray, site: np.ndarray, p_ind: np.n
             eq_cols.append(eq)
             raw_cols.append(raw)
             amb_cols.append(amb[:, m[0]])
-            rows.append({"site": s, "k": k, "n_members": len(m), "draw": d,
+            rows.append({"site": s, "k": k, "n_members": len(m), "draw": d, "members": m,
                          "eq_peaks": np.ones(len(m)), "raw_peaks": peak[m], "p_ind": p_ind[m],
                          "eq_group_peak": eq.max(), "raw_group_peak": raw.max()})
     return rows, np.column_stack(eq_cols), np.column_stack(raw_cols), np.column_stack(amb_cols)

@@ -1,0 +1,1419 @@
+building_id,year,site,use,p_star,p_top_oil_120,p_hot_spot_200,p_hot_spot_140,p_hot_spot_120,p_bind_a_distribution,binder_a_distribution,p_bind_b_hot_spot_140,binder_b_hot_spot_140,p_bind_c_hot_spot_120,binder_c_hot_spot_120
+Robin_public_Carolina,2016,Robin,Public services,1.6734,1.7704,1.9397,1.5044,1.341,1.6734,aging,1.5044,hot_spot_140,1.341,hot_spot_120
+Robin_lodging_Dorthy,2016,Robin,Lodging/residential,1.9001,1.9677,2.0454,1.5908,1.4204,1.9001,aging,1.5908,hot_spot_140,1.4204,hot_spot_120
+Robin_education_Zenia,2016,Robin,Education,1.5525,1.5967,1.8436,1.3729,1.1922,1.5525,aging,1.3729,hot_spot_140,1.1922,hot_spot_120
+Robin_office_Dina,2016,Robin,Office,1.7123,1.6643,1.8294,1.4095,1.2514,1.6643,top_oil_120,1.4095,hot_spot_140,1.2514,hot_spot_120
+Robin_education_Derick,2016,Robin,Education,1.557,1.4684,1.7207,1.2793,1.1097,1.4684,top_oil_120,1.2793,hot_spot_140,1.1097,hot_spot_120
+Robin_education_Della,2016,Robin,Education,1.9483,1.8778,1.9534,1.5346,1.3785,1.8778,top_oil_120,1.5346,hot_spot_140,1.3785,hot_spot_120
+Robin_education_Leslie,2016,Robin,Education,1.5981,1.5146,1.7645,1.3131,1.1396,1.5146,top_oil_120,1.3131,hot_spot_140,1.1396,hot_spot_120
+Robin_office_Sammie,2016,Robin,Office,1.6761,1.7219,1.8561,1.4397,1.2835,1.6761,aging,1.4397,hot_spot_140,1.2835,hot_spot_120
+Robin_education_Mercedes,2016,Robin,Education,1.72,1.5672,1.7867,1.3302,1.1548,1.5672,top_oil_120,1.3302,hot_spot_140,1.1548,hot_spot_120
+Robin_education_Julius,2016,Robin,Education,1.5508,1.6351,1.9043,1.4185,1.2307,1.5508,aging,1.4185,hot_spot_140,1.2307,hot_spot_120
+Robin_education_Lashandra,2016,Robin,Education,1.5634,1.5838,1.7719,1.3519,1.1915,1.5634,aging,1.3519,hot_spot_140,1.1915,hot_spot_120
+Robin_education_Lizbeth,2016,Robin,Education,1.6168,1.5452,1.7983,1.3398,1.1628,1.5452,top_oil_120,1.3398,hot_spot_140,1.1628,hot_spot_120
+Robin_office_Gayle,2016,Robin,Office,1.6172,1.5599,1.7687,1.3167,1.1431,1.5599,top_oil_120,1.3167,hot_spot_140,1.1431,hot_spot_120
+Robin_office_Shirlene,2016,Robin,Office,1.5939,1.6581,1.8889,1.4189,1.2362,1.5939,aging,1.4189,hot_spot_140,1.2362,hot_spot_120
+Robin_education_Madeline,2016,Robin,Education,1.9534,2.0806,2.2546,1.7569,1.5688,1.9534,aging,1.7569,hot_spot_140,1.5688,hot_spot_120
+Robin_lodging_Phillip,2016,Robin,Lodging/residential,1.8391,2.0325,2.0478,1.6067,1.4422,1.8391,aging,1.6067,hot_spot_140,1.4422,hot_spot_120
+Robin_education_Jasper,2016,Robin,Education,1.4784,1.4758,1.7256,1.284,1.1141,1.4758,top_oil_120,1.284,hot_spot_140,1.1141,hot_spot_120
+Robin_office_Wai,2016,Robin,Office,1.6341,1.4755,1.7149,1.276,1.1075,1.4755,top_oil_120,1.276,hot_spot_140,1.1075,hot_spot_120
+Robin_education_Terrance,2016,Robin,Education,1.584,1.4726,1.7161,1.2771,1.1084,1.4726,top_oil_120,1.2771,hot_spot_140,1.1084,hot_spot_120
+Robin_lodging_Elmer,2016,Robin,Lodging/residential,1.847,2.0126,2.0721,1.6176,1.4476,1.847,aging,1.6176,hot_spot_140,1.4476,hot_spot_120
+Robin_office_Addie,2016,Robin,Office,1.6333,1.5264,1.7808,1.3241,1.1487,1.5264,top_oil_120,1.3241,hot_spot_140,1.1487,hot_spot_120
+Robin_education_Cecilia,2016,Robin,Education,1.6964,1.5257,1.7532,1.3044,1.1319,1.5257,top_oil_120,1.3044,hot_spot_140,1.1319,hot_spot_120
+Robin_education_Kiera,2016,Robin,Education,1.6697,1.6057,1.8608,1.3846,1.2017,1.6057,top_oil_120,1.3846,hot_spot_140,1.2017,hot_spot_120
+Robin_lodging_Pricilla,2016,Robin,Lodging/residential,1.8133,1.8838,2.0248,1.5953,1.434,1.8133,aging,1.5953,hot_spot_140,1.434,hot_spot_120
+Robin_education_So,2016,Robin,Education,1.5052,1.625,1.8767,1.4119,1.2302,1.5052,aging,1.4119,hot_spot_140,1.2302,hot_spot_120
+Robin_office_Maryann,2016,Robin,Office,1.469,1.4558,1.6982,1.2627,1.0952,1.4558,top_oil_120,1.2627,hot_spot_140,1.0952,hot_spot_120
+Robin_office_Serena,2016,Robin,Office,1.7888,1.6023,1.7917,1.3469,1.1771,1.6023,top_oil_120,1.3469,hot_spot_140,1.1771,hot_spot_120
+Robin_education_Derrick,2016,Robin,Education,1.5478,1.4783,1.7229,1.2822,1.1129,1.4783,top_oil_120,1.2822,hot_spot_140,1.1129,hot_spot_120
+Robin_education_Megan,2016,Robin,Education,1.6084,1.5435,1.7762,1.3237,1.15,1.5435,top_oil_120,1.3237,hot_spot_140,1.15,hot_spot_120
+Robin_office_Adolph,2016,Robin,Office,1.6523,1.7849,1.9692,1.5146,1.3329,1.6523,aging,1.5146,hot_spot_140,1.3329,hot_spot_120
+Robin_office_Lindsay,2016,Robin,Office,1.8328,1.8466,1.9424,1.5171,1.3582,1.8328,aging,1.5171,hot_spot_140,1.3582,hot_spot_120
+Robin_education_Takako,2016,Robin,Education,1.579,1.4669,1.7089,1.2715,1.1034,1.4669,top_oil_120,1.2715,hot_spot_140,1.1034,hot_spot_120
+Robin_lodging_Oliva,2016,Robin,Lodging/residential,1.804,1.8494,1.9642,1.5421,1.3833,1.804,aging,1.5421,hot_spot_140,1.3833,hot_spot_120
+Robin_office_Victor,2016,Robin,Office,1.6582,1.5939,1.8531,1.3789,1.1967,1.5939,top_oil_120,1.3789,hot_spot_140,1.1967,hot_spot_120
+Robin_education_Margarito,2016,Robin,Education,1.6387,1.5341,1.7717,1.3192,1.1455,1.5341,top_oil_120,1.3192,hot_spot_140,1.1455,hot_spot_120
+Robin_public_Cami,2016,Robin,Public services,1.4462,1.4613,1.7115,1.2747,1.107,1.4462,aging,1.2747,hot_spot_140,1.107,hot_spot_120
+Robin_education_Kristopher,2016,Robin,Education,1.6854,1.7468,1.8796,1.4675,1.3135,1.6854,aging,1.4675,hot_spot_140,1.3135,hot_spot_120
+Robin_education_Billi,2016,Robin,Education,1.621,1.5389,1.7864,1.3291,1.1534,1.5389,top_oil_120,1.3291,hot_spot_140,1.1534,hot_spot_120
+Robin_lodging_Celia,2016,Robin,Lodging/residential,1.9287,2.1251,2.1764,1.7121,1.5278,1.9287,aging,1.7121,hot_spot_140,1.5278,hot_spot_120
+Robin_office_Donald,2016,Robin,Office,1.7167,1.7328,1.8921,1.4876,1.3037,1.7167,aging,1.4876,hot_spot_140,1.3037,hot_spot_120
+Robin_assembly_Colleen,2016,Robin,Entertainment/public assembly,1.8746,1.8151,1.951,1.5192,1.3575,1.8151,top_oil_120,1.5192,hot_spot_140,1.3575,hot_spot_120
+Robin_office_Soledad,2016,Robin,Office,1.9776,1.9505,2.0791,1.6344,1.4688,1.9505,top_oil_120,1.6344,hot_spot_140,1.4688,hot_spot_120
+Robin_education_Audrea,2016,Robin,Education,1.9281,1.9089,2.2246,1.6608,1.4447,1.9089,top_oil_120,1.6608,hot_spot_140,1.4447,hot_spot_120
+Robin_office_Saul,2016,Robin,Office,1.8099,1.7897,1.9053,1.4915,1.3371,1.7897,top_oil_120,1.4915,hot_spot_140,1.3371,hot_spot_120
+Robin_lodging_Donna,2016,Robin,Lodging/residential,1.87,1.9688,2.0279,1.5801,1.4124,1.87,aging,1.5801,hot_spot_140,1.4124,hot_spot_120
+Robin_office_Antonina,2016,Robin,Office,1.4602,1.4648,1.7041,1.273,1.1046,1.4602,aging,1.273,hot_spot_140,1.1046,hot_spot_120
+Robin_office_Zelma,2016,Robin,Office,1.5502,1.6843,1.8451,1.4273,1.2704,1.5502,aging,1.4273,hot_spot_140,1.2704,hot_spot_120
+Robin_lodging_Renea,2016,Robin,Lodging/residential,1.8912,2.0365,2.0811,1.642,1.4788,1.8912,aging,1.642,hot_spot_140,1.4788,hot_spot_120
+Robin_lodging_Armand,2016,Robin,Lodging/residential,1.7596,1.9104,2.0235,1.5724,1.4,1.7596,aging,1.5724,hot_spot_140,1.4,hot_spot_120
+Robin_education_Karyl,2016,Robin,Education,1.862,1.9128,1.9885,1.5565,1.3952,1.862,aging,1.5565,hot_spot_140,1.3952,hot_spot_120
+Robin_lodging_Janie,2016,Robin,Lodging/residential,1.7989,1.8812,1.982,1.5713,1.419,1.7989,aging,1.5713,hot_spot_140,1.419,hot_spot_120
+Fox_lodging_Stephen,2016,Fox,Lodging/residential,1.4987,1.6424,1.8296,1.3904,1.2027,1.4987,aging,1.3904,hot_spot_140,1.2027,hot_spot_120
+Fox_education_Virginia,2016,Fox,Education,1.9725,1.958,2.0433,1.6088,1.4471,1.958,top_oil_120,1.6088,hot_spot_140,1.4471,hot_spot_120
+Fox_lodging_Stephan,2016,Fox,Lodging/residential,1.4278,1.4712,1.7369,1.2809,1.1048,1.4278,aging,1.2809,hot_spot_140,1.1048,hot_spot_120
+Fox_office_Israel,2016,Fox,Office,1.3916,1.4078,1.6721,1.2262,1.0534,1.3916,aging,1.2262,hot_spot_140,1.0534,hot_spot_120
+Fox_education_Lilly,2016,Fox,Education,1.4014,1.4503,1.7376,1.2826,1.0959,1.4014,aging,1.2826,hot_spot_140,1.0959,hot_spot_120
+Fox_education_Kris,2016,Fox,Education,1.468,1.3745,1.6808,1.2193,1.0394,1.3745,top_oil_120,1.2193,hot_spot_140,1.0394,hot_spot_120
+Fox_education_Gayla,2016,Fox,Education,1.4322,1.4623,1.734,1.2825,1.1084,1.4322,aging,1.2825,hot_spot_140,1.1084,hot_spot_120
+Fox_lodging_Warren,2016,Fox,Lodging/residential,1.4576,1.4815,1.7521,1.2976,1.1186,1.4576,aging,1.2976,hot_spot_140,1.1186,hot_spot_120
+Fox_education_Andre,2016,Fox,Education,1.3879,1.539,1.7784,1.3365,1.1579,1.3879,aging,1.3365,hot_spot_140,1.1579,hot_spot_120
+Fox_retail_Manie,2016,Fox,Retail,1.3376,1.5079,1.7567,1.3246,1.138,1.3376,aging,1.3246,hot_spot_140,1.138,hot_spot_120
+Fox_assembly_Emma,2016,Fox,Entertainment/public assembly,1.5167,1.4932,1.8448,1.3237,1.1158,1.4932,top_oil_120,1.3237,hot_spot_140,1.1158,hot_spot_120
+Fox_education_Willis,2016,Fox,Education,1.1584,1.3045,1.6245,1.1713,0.99389,1.1584,aging,1.1584,aging,0.99389,hot_spot_120
+Fox_education_Charles,2016,Fox,Education,1.7875,1.5517,1.7794,1.2919,1.1019,1.5517,top_oil_120,1.2919,hot_spot_140,1.1019,hot_spot_120
+Fox_office_Gaylord,2016,Fox,Office,1.4207,1.3339,1.6543,1.188,1.005,1.3339,top_oil_120,1.188,hot_spot_140,1.005,hot_spot_120
+Fox_office_Margarita,2016,Fox,Office,1.6297,1.6723,2.0471,1.4966,1.2737,1.6297,aging,1.4966,hot_spot_140,1.2737,hot_spot_120
+Fox_lodging_Frances,2016,Fox,Lodging/residential,1.429,1.4547,1.7133,1.2427,1.0592,1.429,aging,1.2427,hot_spot_140,1.0592,hot_spot_120
+Fox_office_Clayton,2016,Fox,Office,1.5767,1.5197,1.7963,1.3242,1.1418,1.5197,top_oil_120,1.3242,hot_spot_140,1.1418,hot_spot_120
+Fox_office_Demetrius,2016,Fox,Office,1.8973,1.8617,1.9852,1.5616,1.4038,1.8617,top_oil_120,1.5616,hot_spot_140,1.4038,hot_spot_120
+Fox_office_Berniece,2016,Fox,Office,1.7786,1.7742,1.9305,1.5115,1.355,1.7742,top_oil_120,1.5115,hot_spot_140,1.355,hot_spot_120
+Fox_office_Susanne,2016,Fox,Office,1.498,1.3786,1.6743,1.202,1.0167,1.3786,top_oil_120,1.202,hot_spot_140,1.0167,hot_spot_120
+Fox_office_Alice,2016,Fox,Office,1.2405,1.4064,1.7097,1.255,1.0661,1.2405,aging,1.2405,aging,1.0661,hot_spot_120
+Fox_education_Leota,2016,Fox,Education,1.4032,1.4614,1.7684,1.2969,1.1107,1.4032,aging,1.2969,hot_spot_140,1.1107,hot_spot_120
+Fox_assembly_Adrianne,2016,Fox,Entertainment/public assembly,1.5903,1.5133,1.7493,1.3062,1.1334,1.5133,top_oil_120,1.3062,hot_spot_140,1.1334,hot_spot_120
+Fox_lodging_Morris,2016,Fox,Lodging/residential,1.4169,1.5852,1.8205,1.3825,1.2017,1.4169,aging,1.3825,hot_spot_140,1.2017,hot_spot_120
+Fox_education_Theodore,2016,Fox,Education,1.1334,1.3438,1.6306,1.1925,1.0224,1.1334,aging,1.1334,aging,1.0224,hot_spot_120
+Fox_assembly_Jerrod,2016,Fox,Entertainment/public assembly,2.2807,2.0989,2.2909,1.6906,1.4597,2.0989,top_oil_120,1.6906,hot_spot_140,1.4597,hot_spot_120
+Fox_assembly_Gary,2016,Fox,Entertainment/public assembly,1.4469,1.5648,1.7929,1.3489,1.1659,1.4469,aging,1.3489,hot_spot_140,1.1659,hot_spot_120
+Fox_office_Molly,2016,Fox,Office,1.6439,1.4118,1.6876,1.2215,1.0396,1.4118,top_oil_120,1.2215,hot_spot_140,1.0396,hot_spot_120
+Fox_education_Dewayne,2016,Fox,Education,1.396,1.4211,1.7069,1.255,1.0775,1.396,aging,1.255,hot_spot_140,1.0775,hot_spot_120
+Fox_assembly_Johnnie,2016,Fox,Entertainment/public assembly,1.3155,1.3784,1.6644,1.2075,1.0293,1.3155,aging,1.2075,hot_spot_140,1.0293,hot_spot_120
+Fox_education_Yolande,2016,Fox,Education,1.2626,1.426,1.7581,1.28,1.0898,1.2626,aging,1.2626,aging,1.0898,hot_spot_120
+Fox_education_Lesley,2016,Fox,Education,2.4099,2.4135,2.5247,1.9779,1.7741,2.4099,aging,1.9779,hot_spot_140,1.7741,hot_spot_120
+Fox_assembly_Renna,2016,Fox,Entertainment/public assembly,1.2065,1.3982,1.6849,1.2354,1.0592,1.2065,aging,1.2065,aging,1.0592,hot_spot_120
+Fox_lodging_Wallace,2016,Fox,Lodging/residential,1.2841,1.408,1.6838,1.2435,1.0646,1.2841,aging,1.2435,hot_spot_140,1.0646,hot_spot_120
+Fox_warehouse_Pearl,2016,Fox,Warehouse/storage,1.8404,1.6114,1.8571,1.3789,1.195,1.6114,top_oil_120,1.3789,hot_spot_140,1.195,hot_spot_120
+Fox_education_John,2016,Fox,Education,1.4391,1.3895,1.6843,1.2158,1.0325,1.3895,top_oil_120,1.2158,hot_spot_140,1.0325,hot_spot_120
+Fox_food_Scott,2016,Fox,Food sales and service,1.6196,1.731,1.8949,1.4612,1.2935,1.6196,aging,1.4612,hot_spot_140,1.2935,hot_spot_120
+Fox_education_Marcelina,2016,Fox,Education,2.1919,2.3021,2.3133,1.7997,1.6075,2.1919,aging,1.7997,hot_spot_140,1.6075,hot_spot_120
+Fox_utility_Marian,2016,Fox,Utility,1.8633,1.8522,2.0499,1.5177,1.3131,1.8522,top_oil_120,1.5177,hot_spot_140,1.3131,hot_spot_120
+Fox_education_Sterling,2016,Fox,Education,1.437,1.5073,1.8191,1.3364,1.132,1.437,aging,1.3364,hot_spot_140,1.132,hot_spot_120
+Fox_education_Elvira,2016,Fox,Education,1.7764,1.8558,1.9838,1.5448,1.3805,1.7764,aging,1.5448,hot_spot_140,1.3805,hot_spot_120
+Fox_lodging_Isabell,2016,Fox,Lodging/residential,1.4611,1.6394,1.8172,1.3786,1.2119,1.4611,aging,1.3786,hot_spot_140,1.2119,hot_spot_120
+Fox_education_Ollie,2016,Fox,Education,1.462,1.4477,1.6958,1.2523,1.0812,1.4477,top_oil_120,1.2523,hot_spot_140,1.0812,hot_spot_120
+Fox_education_Elois,2016,Fox,Education,1.724,1.5803,1.7962,1.3083,1.1185,1.5803,top_oil_120,1.3083,hot_spot_140,1.1185,hot_spot_120
+Fox_education_Melinda,2016,Fox,Education,1.26,1.3771,1.6624,1.2218,1.0498,1.26,aging,1.2218,hot_spot_140,1.0498,hot_spot_120
+Fox_education_Geoffrey,2016,Fox,Education,1.3412,1.5112,1.7489,1.3193,1.1403,1.3412,aging,1.3193,hot_spot_140,1.1403,hot_spot_120
+Fox_office_Brandy,2016,Fox,Office,1.4879,1.3841,1.6951,1.2191,1.0325,1.3841,top_oil_120,1.2191,hot_spot_140,1.0325,hot_spot_120
+Fox_public_Bart,2016,Fox,Public services,1.3291,1.4233,1.704,1.2705,1.0805,1.3291,aging,1.2705,hot_spot_140,1.0805,hot_spot_120
+Fox_lodging_Angla,2016,Fox,Lodging/residential,1.3884,1.4907,1.7661,1.2927,1.1091,1.3884,aging,1.2927,hot_spot_140,1.1091,hot_spot_120
+Fox_education_Tamika,2016,Fox,Education,1.3465,1.3589,1.6692,1.2051,1.0236,1.3465,aging,1.2051,hot_spot_140,1.0236,hot_spot_120
+Fox_office_Vicki,2016,Fox,Office,1.3321,1.3721,1.6985,1.2264,1.0417,1.3321,aging,1.2264,hot_spot_140,1.0417,hot_spot_120
+Fox_education_Janina,2016,Fox,Education,1.513,1.678,1.8546,1.4302,1.2704,1.513,aging,1.4302,hot_spot_140,1.2704,hot_spot_120
+Fox_education_Burton,2016,Fox,Education,1.5551,1.5909,1.8161,1.358,1.1822,1.5551,aging,1.358,hot_spot_140,1.1822,hot_spot_120
+Fox_office_Karima,2016,Fox,Office,1.2833,1.4217,1.6959,1.2472,1.0737,1.2833,aging,1.2472,hot_spot_140,1.0737,hot_spot_120
+Fox_assembly_Lakeisha,2016,Fox,Entertainment/public assembly,1.8283,1.5556,1.8709,1.3529,1.1504,1.5556,top_oil_120,1.3529,hot_spot_140,1.1504,hot_spot_120
+Fox_assembly_Cathy,2016,Fox,Entertainment/public assembly,1.4344,1.5906,1.8217,1.3912,1.1985,1.4344,aging,1.3912,hot_spot_140,1.1985,hot_spot_120
+Fox_office_Zachary,2016,Fox,Office,1.8194,1.8008,1.9183,1.5118,1.3604,1.8008,top_oil_120,1.5118,hot_spot_140,1.3604,hot_spot_120
+Fox_education_Gloria,2016,Fox,Education,1.1362,1.3212,1.6146,1.1752,1.0043,1.1362,aging,1.1362,aging,1.0043,hot_spot_120
+Fox_education_Nilda,2016,Fox,Education,1.5026,1.5387,1.7583,1.3057,1.1316,1.5026,aging,1.3057,hot_spot_140,1.1316,hot_spot_120
+Fox_parking_Tommie,2016,Fox,Parking,1.1744,1.348,1.6931,1.2144,1.0263,1.1744,aging,1.1744,aging,1.0263,hot_spot_120
+Fox_education_Ashli,2016,Fox,Education,1.2928,1.3883,1.6684,1.2237,1.0513,1.2928,aging,1.2237,hot_spot_140,1.0513,hot_spot_120
+Fox_office_Joy,2016,Fox,Office,1.3661,1.3865,1.6813,1.2216,1.0424,1.3661,aging,1.2216,hot_spot_140,1.0424,hot_spot_120
+Fox_public_Denny,2016,Fox,Public services,1.3508,1.3524,1.6605,1.2025,1.0221,1.3508,aging,1.2025,hot_spot_140,1.0221,hot_spot_120
+Fox_health_Lorena,2016,Fox,Healthcare,1.6937,1.7062,1.8456,1.4457,1.2964,1.6937,aging,1.4457,hot_spot_140,1.2964,hot_spot_120
+Fox_lodging_Helen,2016,Fox,Lodging/residential,1.4428,1.5755,1.7825,1.3443,1.1772,1.4428,aging,1.3443,hot_spot_140,1.1772,hot_spot_120
+Fox_education_Miguelina,2016,Fox,Education,2.0638,2.0313,2.3309,1.7685,1.5192,2.0313,top_oil_120,1.7685,hot_spot_140,1.5192,hot_spot_120
+Fox_education_Long,2016,Fox,Education,1.3251,1.4573,1.7438,1.275,1.093,1.3251,aging,1.275,hot_spot_140,1.093,hot_spot_120
+Fox_education_Louie,2016,Fox,Education,1.379,1.4717,1.7378,1.2705,1.0891,1.379,aging,1.2705,hot_spot_140,1.0891,hot_spot_120
+Fox_lodging_Jina,2016,Fox,Lodging/residential,1.3005,1.4761,1.7495,1.2922,1.1102,1.3005,aging,1.2922,hot_spot_140,1.1102,hot_spot_120
+Fox_education_Kim,2016,Fox,Education,1.3964,1.4451,1.7182,1.2691,1.0958,1.3964,aging,1.2691,hot_spot_140,1.0958,hot_spot_120
+Fox_parking_Lynelle,2016,Fox,Parking,1.3858,1.4915,1.728,1.2849,1.1146,1.3858,aging,1.2849,hot_spot_140,1.1146,hot_spot_120
+Fox_education_Otilia,2016,Fox,Education,1.1555,1.308,1.6094,1.1678,0.9956,1.1555,aging,1.1555,aging,0.9956,hot_spot_120
+Fox_lodging_Alana,2016,Fox,Lodging/residential,1.3657,1.4789,1.7203,1.2758,1.1047,1.3657,aging,1.2758,hot_spot_140,1.1047,hot_spot_120
+Fox_assembly_Kathie,2016,Fox,Entertainment/public assembly,1.7698,1.7469,1.8813,1.4668,1.3077,1.7469,top_oil_120,1.4668,hot_spot_140,1.3077,hot_spot_120
+Fox_office_Easter,2016,Fox,Office,2.1586,2.2657,2.2505,1.7631,1.5751,2.1586,aging,1.7631,hot_spot_140,1.5751,hot_spot_120
+Fox_education_Tonya,2016,Fox,Education,1.3608,1.4244,1.6881,1.2521,1.0843,1.3608,aging,1.2521,hot_spot_140,1.0843,hot_spot_120
+Fox_assembly_Christie,2016,Fox,Entertainment/public assembly,1.626,1.4313,1.7462,1.2596,1.0643,1.4313,top_oil_120,1.2596,hot_spot_140,1.0643,hot_spot_120
+Fox_education_Elizabeth,2016,Fox,Education,1.3793,1.4819,1.7317,1.293,1.1248,1.3793,aging,1.293,hot_spot_140,1.1248,hot_spot_120
+Fox_office_Juana,2016,Fox,Office,1.9831,1.8981,2.0637,1.5949,1.4169,1.8981,top_oil_120,1.5949,hot_spot_140,1.4169,hot_spot_120
+Fox_education_Eddy,2016,Fox,Education,1.5121,1.7526,1.926,1.4982,1.3367,1.5121,aging,1.4982,hot_spot_140,1.3367,hot_spot_120
+Fox_education_Melvin,2016,Fox,Education,1.4561,1.4818,1.7247,1.2857,1.1173,1.4561,aging,1.2857,hot_spot_140,1.1173,hot_spot_120
+Fox_assembly_Audrey,2016,Fox,Entertainment/public assembly,1.7244,1.6755,1.8472,1.3909,1.2169,1.6755,top_oil_120,1.3909,hot_spot_140,1.2169,hot_spot_120
+Fox_education_Eldon,2016,Fox,Education,1.2142,1.3951,1.6718,1.2333,1.0639,1.2142,aging,1.2142,aging,1.0639,hot_spot_120
+Fox_education_Suzan,2016,Fox,Education,1.9412,1.9202,1.9894,1.5298,1.3566,1.9202,top_oil_120,1.5298,hot_spot_140,1.3566,hot_spot_120
+Fox_assembly_Cindy,2016,Fox,Entertainment/public assembly,1.387,1.3783,1.6828,1.2131,1.025,1.3783,top_oil_120,1.2131,hot_spot_140,1.025,hot_spot_120
+Fox_education_Shirley,2016,Fox,Education,1.9464,1.9724,2.0848,1.6254,1.4535,1.9464,aging,1.6254,hot_spot_140,1.4535,hot_spot_120
+Fox_lodging_Winifred,2016,Fox,Lodging/residential,1.331,1.4224,1.7055,1.2467,1.0663,1.331,aging,1.2467,hot_spot_140,1.0663,hot_spot_120
+Fox_food_Francesco,2016,Fox,Food sales and service,1.5608,1.5482,1.7925,1.3312,1.1538,1.5482,top_oil_120,1.3312,hot_spot_140,1.1538,hot_spot_120
+Fox_education_Claude,2016,Fox,Education,1.362,1.4962,1.7438,1.2624,1.0745,1.362,aging,1.2624,hot_spot_140,1.0745,hot_spot_120
+Fox_assembly_Sheldon,2016,Fox,Entertainment/public assembly,1.3748,1.408,1.7482,1.2628,1.0658,1.3748,aging,1.2628,hot_spot_140,1.0658,hot_spot_120
+Fox_education_Dominique,2016,Fox,Education,1.3364,1.3509,1.6559,1.2033,1.0269,1.3364,aging,1.2033,hot_spot_140,1.0269,hot_spot_120
+Fox_office_Carson,2016,Fox,Office,1.5359,1.6279,1.9642,1.4539,1.2407,1.5359,aging,1.4539,hot_spot_140,1.2407,hot_spot_120
+Fox_assembly_Cecelia,2016,Fox,Entertainment/public assembly,1.4739,1.3686,1.6802,1.213,1.0303,1.3686,top_oil_120,1.213,hot_spot_140,1.0303,hot_spot_120
+Fox_office_Sheila,2016,Fox,Office,1.5037,1.38,1.6755,1.2094,1.027,1.38,top_oil_120,1.2094,hot_spot_140,1.027,hot_spot_120
+Fox_education_Stacia,2016,Fox,Education,1.2444,1.4507,1.7278,1.2969,1.1065,1.2444,aging,1.2444,aging,1.1065,hot_spot_120
+Fox_education_Ray,2016,Fox,Education,1.6736,1.7082,1.8618,1.4488,1.2941,1.6736,aging,1.4488,hot_spot_140,1.2941,hot_spot_120
+Fox_education_Marlana,2016,Fox,Education,1.3715,1.5229,1.8148,1.3373,1.1501,1.3715,aging,1.3373,hot_spot_140,1.1501,hot_spot_120
+Fox_education_Rudolph,2016,Fox,Education,1.549,1.5894,1.9023,1.3908,1.1923,1.549,aging,1.3908,hot_spot_140,1.1923,hot_spot_120
+Fox_office_Thelma,2016,Fox,Office,1.3018,1.3726,1.682,1.2143,1.0313,1.3018,aging,1.2143,hot_spot_140,1.0313,hot_spot_120
+Fox_education_Leona,2016,Fox,Education,1.3399,1.3677,1.6556,1.2067,1.032,1.3399,aging,1.2067,hot_spot_140,1.032,hot_spot_120
+Fox_education_Kendrick,2016,Fox,Education,2.0504,1.8352,1.9355,1.4898,1.3219,1.8352,top_oil_120,1.4898,hot_spot_140,1.3219,hot_spot_120
+Fox_public_Lauren,2016,Fox,Public services,1.2429,1.3906,1.7005,1.2435,1.0569,1.2429,aging,1.2429,aging,1.0569,hot_spot_120
+Fox_education_Heriberto,2016,Fox,Education,1.4757,1.4947,1.8652,1.341,1.1318,1.4757,aging,1.341,hot_spot_140,1.1318,hot_spot_120
+Fox_public_Martin,2016,Fox,Public services,1.2231,1.3402,1.6637,1.2034,1.0236,1.2231,aging,1.2034,hot_spot_140,1.0236,hot_spot_120
+Fox_assembly_Leeanne,2016,Fox,Entertainment/public assembly,1.485,1.4363,1.693,1.2392,1.0632,1.4363,top_oil_120,1.2392,hot_spot_140,1.0632,hot_spot_120
+Fox_assembly_Tony,2016,Fox,Entertainment/public assembly,1.352,1.4425,1.7429,1.2811,1.0921,1.352,aging,1.2811,hot_spot_140,1.0921,hot_spot_120
+Fox_education_Carleen,2016,Fox,Education,1.8377,1.7161,1.8685,1.3998,1.2205,1.7161,top_oil_120,1.3998,hot_spot_140,1.2205,hot_spot_120
+Fox_office_Essie,2016,Fox,Office,1.5219,1.4212,1.7016,1.2495,1.0744,1.4212,top_oil_120,1.2495,hot_spot_140,1.0744,hot_spot_120
+Fox_parking_Felipa,2016,Fox,Parking,1.3479,1.537,1.8054,1.3238,1.1372,1.3479,aging,1.3238,hot_spot_140,1.1372,hot_spot_120
+Fox_public_Belle,2016,Fox,Public services,1.2021,1.342,1.6175,1.1899,1.0245,1.2021,aging,1.1899,hot_spot_140,1.0245,hot_spot_120
+Fox_office_Rowena,2016,Fox,Office,1.5272,1.3692,1.6509,1.2072,1.035,1.3692,top_oil_120,1.2072,hot_spot_140,1.035,hot_spot_120
+Fox_education_Cynthia,2016,Fox,Education,1.7026,1.7206,1.868,1.4508,1.2943,1.7026,aging,1.4508,hot_spot_140,1.2943,hot_spot_120
+Fox_office_Bernard,2016,Fox,Office,1.544,1.7372,1.9536,1.5213,1.3166,1.544,aging,1.5213,hot_spot_140,1.3166,hot_spot_120
+Fox_education_Rosie,2016,Fox,Education,1.6116,1.7377,1.8661,1.4682,1.3201,1.6116,aging,1.4682,hot_spot_140,1.3201,hot_spot_120
+Fox_education_Shawanda,2016,Fox,Education,1.5585,1.3602,1.6505,1.1935,1.0149,1.3602,top_oil_120,1.1935,hot_spot_140,1.0149,hot_spot_120
+Fox_education_Henrietta,2016,Fox,Education,2.0334,1.8587,1.9661,1.4489,1.2492,1.8587,top_oil_120,1.4489,hot_spot_140,1.2492,hot_spot_120
+Fox_education_Virgil,2016,Fox,Education,1.2631,1.3569,1.6777,1.207,1.0186,1.2631,aging,1.207,hot_spot_140,1.0186,hot_spot_120
+Fox_assembly_Dixie,2016,Fox,Entertainment/public assembly,1.3666,1.3392,1.6556,1.1888,1.0057,1.3392,top_oil_120,1.1888,hot_spot_140,1.0057,hot_spot_120
+Fox_education_Claire,2016,Fox,Education,1.3583,1.4317,1.7189,1.2545,1.0741,1.3583,aging,1.2545,hot_spot_140,1.0741,hot_spot_120
+Fox_education_Wendell,2016,Fox,Education,1.1629,1.3499,1.6453,1.2032,1.0258,1.1629,aging,1.1629,aging,1.0258,hot_spot_120
+Fox_public_Rhonda,2016,Fox,Public services,1.4966,1.6542,1.8617,1.4239,1.2584,1.4966,aging,1.4239,hot_spot_140,1.2584,hot_spot_120
+Fox_education_Etta,2016,Fox,Education,1.3453,1.308,1.6145,1.1658,0.99022,1.308,top_oil_120,1.1658,hot_spot_140,0.99022,hot_spot_120
+Fox_warehouse_Lorretta,2016,Fox,Warehouse/storage,1.8551,1.739,1.8836,1.4296,1.2572,1.739,top_oil_120,1.4296,hot_spot_140,1.2572,hot_spot_120
+Fox_assembly_Terrell,2016,Fox,Entertainment/public assembly,1.7146,1.6545,1.8316,1.3943,1.2273,1.6545,top_oil_120,1.3943,hot_spot_140,1.2273,hot_spot_120
+Fox_education_Delma,2016,Fox,Education,1.6232,1.6481,1.8997,1.4133,1.2252,1.6232,aging,1.4133,hot_spot_140,1.2252,hot_spot_120
+Fox_office_Edythe,2016,Fox,Office,1.3208,1.3747,1.6801,1.2246,1.0469,1.3208,aging,1.2246,hot_spot_140,1.0469,hot_spot_120
+Fox_assembly_Carlos,2016,Fox,Entertainment/public assembly,1.6126,1.6173,1.845,1.3635,1.1779,1.6126,aging,1.3635,hot_spot_140,1.1779,hot_spot_120
+Fox_education_Jaclyn,2016,Fox,Education,1.3329,1.3772,1.6849,1.224,1.0394,1.3329,aging,1.224,hot_spot_140,1.0394,hot_spot_120
+Fox_office_Yong,2016,Fox,Office,1.6432,1.7758,1.9582,1.5253,1.342,1.6432,aging,1.5253,hot_spot_140,1.342,hot_spot_120
+Bear_public_Orville,2016,Bear,Public services,1.662,1.4956,1.729,1.2804,1.1076,1.4956,top_oil_120,1.2804,hot_spot_140,1.1076,hot_spot_120
+Bear_education_Lidia,2016,Bear,Education,1.7382,1.7178,1.8547,1.4345,1.2766,1.7178,top_oil_120,1.4345,hot_spot_140,1.2766,hot_spot_120
+Bear_education_Lewis,2016,Bear,Education,1.5988,1.5777,1.7915,1.3526,1.1845,1.5777,top_oil_120,1.3526,hot_spot_140,1.1845,hot_spot_120
+Bear_science_Alison,2016,Bear,Technology/science,1.3789,1.4361,1.6984,1.2563,1.0859,1.3789,aging,1.2563,hot_spot_140,1.0859,hot_spot_120
+Bear_education_Darrell,2016,Bear,Education,1.4463,1.67,1.8336,1.4183,1.2622,1.4463,aging,1.4183,hot_spot_140,1.2622,hot_spot_120
+Bear_education_Thuy,2016,Bear,Education,1.5426,1.4799,1.7456,1.2915,1.1161,1.4799,top_oil_120,1.2915,hot_spot_140,1.1161,hot_spot_120
+Bear_lodging_Erick,2016,Bear,Lodging/residential,1.7697,1.7381,1.8671,1.4558,1.3019,1.7381,top_oil_120,1.4558,hot_spot_140,1.3019,hot_spot_120
+Bear_education_Mara,2016,Bear,Education,1.287,1.4527,1.692,1.265,1.1014,1.287,aging,1.265,hot_spot_140,1.1014,hot_spot_120
+Bear_education_Bulah,2016,Bear,Education,1.5049,1.444,1.6973,1.2574,1.0878,1.444,top_oil_120,1.2574,hot_spot_140,1.0878,hot_spot_120
+Bear_lodging_Evan,2016,Bear,Lodging/residential,1.4532,1.4924,1.7615,1.3049,1.129,1.4532,aging,1.3049,hot_spot_140,1.129,hot_spot_120
+Bear_education_Iris,2016,Bear,Education,1.6718,1.7145,1.8528,1.4431,1.2897,1.6718,aging,1.4431,hot_spot_140,1.2897,hot_spot_120
+Bear_education_Rebecca,2016,Bear,Education,1.3605,1.4827,1.7347,1.3023,1.126,1.3605,aging,1.3023,hot_spot_140,1.126,hot_spot_120
+Bear_education_Herb,2016,Bear,Education,1.7631,1.8169,1.9894,1.5444,1.3595,1.7631,aging,1.5444,hot_spot_140,1.3595,hot_spot_120
+Bear_education_Tara,2016,Bear,Education,1.7076,1.7389,1.8897,1.4646,1.305,1.7076,aging,1.4646,hot_spot_140,1.305,hot_spot_120
+Bear_education_Augusta,2016,Bear,Education,1.5059,1.7098,1.876,1.4406,1.2763,1.5059,aging,1.4406,hot_spot_140,1.2763,hot_spot_120
+Bear_education_Maryjane,2016,Bear,Education,1.4407,1.5414,1.7895,1.3344,1.1598,1.4407,aging,1.3344,hot_spot_140,1.1598,hot_spot_120
+Bear_education_Curtis,2016,Bear,Education,1.5424,1.4713,1.7297,1.2813,1.1085,1.4713,top_oil_120,1.2813,hot_spot_140,1.1085,hot_spot_120
+Bear_education_Arnold,2016,Bear,Education,1.7828,1.6992,1.8653,1.4331,1.2702,1.6992,top_oil_120,1.4331,hot_spot_140,1.2702,hot_spot_120
+Bear_education_Chana,2016,Bear,Education,1.5036,1.6501,1.8217,1.3977,1.2377,1.5036,aging,1.3977,hot_spot_140,1.2377,hot_spot_120
+Bear_education_Sandy,2016,Bear,Education,1.6305,1.7557,1.908,1.4503,1.2767,1.6305,aging,1.4503,hot_spot_140,1.2767,hot_spot_120
+Bear_education_Holly,2016,Bear,Education,1.7158,1.7343,1.8768,1.4715,1.3203,1.7158,aging,1.4715,hot_spot_140,1.3203,hot_spot_120
+Bear_education_Gavin,2016,Bear,Education,1.401,1.4578,1.7177,1.2793,1.1081,1.401,aging,1.2793,hot_spot_140,1.1081,hot_spot_120
+Bear_education_Paola,2016,Bear,Education,1.6417,1.6185,1.8269,1.3779,1.2044,1.6185,top_oil_120,1.3779,hot_spot_140,1.2044,hot_spot_120
+Bear_education_Santos,2016,Bear,Education,1.7222,1.6408,1.8187,1.4026,1.246,1.6408,top_oil_120,1.4026,hot_spot_140,1.246,hot_spot_120
+Bear_parking_Bruce,2016,Bear,Parking,1.4218,1.6953,1.8996,1.4622,1.2909,1.4218,aging,1.4218,aging,1.2909,hot_spot_120
+Bear_education_Deena,2016,Bear,Education,1.6495,1.7916,1.9444,1.4897,1.3179,1.6495,aging,1.4897,hot_spot_140,1.3179,hot_spot_120
+Bear_education_Lorie,2016,Bear,Education,1.5932,1.498,1.747,1.2918,1.1164,1.498,top_oil_120,1.2918,hot_spot_140,1.1164,hot_spot_120
+Bear_education_Oscar,2016,Bear,Education,1.5553,1.4785,1.7168,1.2744,1.1024,1.4785,top_oil_120,1.2744,hot_spot_140,1.1024,hot_spot_120
+Bear_assembly_Jose,2016,Bear,Entertainment/public assembly,1.6068,1.4971,1.7323,1.2848,1.1115,1.4971,top_oil_120,1.2848,hot_spot_140,1.1115,hot_spot_120
+Bear_education_Marta,2016,Bear,Education,1.6223,1.7375,1.8973,1.4643,1.2827,1.6223,aging,1.4643,hot_spot_140,1.2827,hot_spot_120
+Bear_lodging_Dannie,2016,Bear,Lodging/residential,2.0067,1.9868,2.0687,1.5959,1.418,1.9868,top_oil_120,1.5959,hot_spot_140,1.418,hot_spot_120
+Bear_education_Danna,2016,Bear,Education,1.5453,1.4664,1.7136,1.2673,1.0952,1.4664,top_oil_120,1.2673,hot_spot_140,1.0952,hot_spot_120
+Bear_education_Patricia,2016,Bear,Education,1.3597,1.4472,1.7115,1.2665,1.0947,1.3597,aging,1.2665,hot_spot_140,1.0947,hot_spot_120
+Bear_education_Lila,2016,Bear,Education,1.3675,1.4822,1.7327,1.2815,1.1076,1.3675,aging,1.2815,hot_spot_140,1.1076,hot_spot_120
+Bear_education_Zandra,2016,Bear,Education,1.3514,1.4343,1.6805,1.2517,1.0871,1.3514,aging,1.2517,hot_spot_140,1.0871,hot_spot_120
+Bear_education_Elise,2016,Bear,Education,1.7809,1.6517,1.8385,1.4119,1.2509,1.6517,top_oil_120,1.4119,hot_spot_140,1.2509,hot_spot_120
+Bear_education_Bob,2016,Bear,Education,1.5113,1.6234,1.8231,1.3984,1.2204,1.5113,aging,1.3984,hot_spot_140,1.2204,hot_spot_120
+Bear_education_Sharon,2016,Bear,Education,1.4638,1.5426,1.8075,1.3448,1.1635,1.4638,aging,1.3448,hot_spot_140,1.1635,hot_spot_120
+Bear_education_Yuri,2016,Bear,Education,1.557,1.7271,1.8798,1.4525,1.2919,1.557,aging,1.4525,hot_spot_140,1.2919,hot_spot_120
+Bear_education_Wilton,2016,Bear,Education,1.5034,1.4358,1.6833,1.2469,1.0789,1.4358,top_oil_120,1.2469,hot_spot_140,1.0789,hot_spot_120
+Bear_education_Fannie,2016,Bear,Education,1.3898,1.4701,1.7064,1.2757,1.1107,1.3898,aging,1.2757,hot_spot_140,1.1107,hot_spot_120
+Bear_education_Chad,2016,Bear,Education,1.5292,1.4499,1.7,1.2593,1.0895,1.4499,top_oil_120,1.2593,hot_spot_140,1.0895,hot_spot_120
+Bear_assembly_Genia,2016,Bear,Entertainment/public assembly,1.7506,1.763,1.9219,1.4836,1.3188,1.7506,aging,1.4836,hot_spot_140,1.3188,hot_spot_120
+Bear_education_Derek,2016,Bear,Education,1.495,1.5477,1.7731,1.3454,1.1829,1.495,aging,1.3454,hot_spot_140,1.1829,hot_spot_120
+Bear_education_Pattie,2016,Bear,Education,1.6206,1.4474,1.6919,1.2533,1.0843,1.4474,top_oil_120,1.2533,hot_spot_140,1.0843,hot_spot_120
+Bear_science_Eleanor,2016,Bear,Technology/science,1.6959,1.575,1.8311,1.3623,1.1785,1.575,top_oil_120,1.3623,hot_spot_140,1.1785,hot_spot_120
+Bear_public_Jocelyn,2016,Bear,Public services,1.546,1.48,1.7229,1.276,1.1039,1.48,top_oil_120,1.276,hot_spot_140,1.1039,hot_spot_120
+Bear_assembly_Ruby,2016,Bear,Entertainment/public assembly,1.5979,1.7249,1.894,1.4652,1.304,1.5979,aging,1.4652,hot_spot_140,1.304,hot_spot_120
+Bear_education_Marsha,2016,Bear,Education,1.469,1.6583,1.8864,1.4369,1.2509,1.469,aging,1.4369,hot_spot_140,1.2509,hot_spot_120
+Bear_education_Chun,2016,Bear,Education,1.3746,1.5031,1.7682,1.3098,1.1333,1.3746,aging,1.3098,hot_spot_140,1.1333,hot_spot_120
+Bear_education_Clint,2016,Bear,Education,1.4928,1.6756,1.869,1.4448,1.2639,1.4928,aging,1.4448,hot_spot_140,1.2639,hot_spot_120
+Bear_education_Owen,2016,Bear,Education,1.4281,1.6025,1.8208,1.3967,1.207,1.4281,aging,1.3967,hot_spot_140,1.207,hot_spot_120
+Bear_education_Herman,2016,Bear,Education,2.0331,2.0694,2.1551,1.658,1.4707,2.0331,aging,1.658,hot_spot_140,1.4707,hot_spot_120
+Bear_education_Katy,2016,Bear,Education,1.6537,1.4679,1.711,1.2672,1.0963,1.4679,top_oil_120,1.2672,hot_spot_140,1.0963,hot_spot_120
+Bear_education_Laurette,2016,Bear,Education,1.3707,1.5874,1.8032,1.358,1.1791,1.3707,aging,1.358,hot_spot_140,1.1791,hot_spot_120
+Bear_education_Leonel,2016,Bear,Education,1.6624,1.4844,1.7358,1.2852,1.1104,1.4844,top_oil_120,1.2852,hot_spot_140,1.1104,hot_spot_120
+Bear_education_Val,2016,Bear,Education,1.3623,1.6206,1.8063,1.3863,1.2276,1.3623,aging,1.3623,aging,1.2276,hot_spot_120
+Bear_public_Lowell,2016,Bear,Public services,1.497,1.5189,1.7696,1.3107,1.134,1.497,aging,1.3107,hot_spot_140,1.134,hot_spot_120
+Bear_education_Marie,2016,Bear,Education,1.6487,1.7706,1.9549,1.4949,1.3101,1.6487,aging,1.4949,hot_spot_140,1.3101,hot_spot_120
+Bear_education_Austin,2016,Bear,Education,1.699,1.4812,1.7169,1.2713,1.0997,1.4812,top_oil_120,1.2713,hot_spot_140,1.0997,hot_spot_120
+Bear_education_Bonita,2016,Bear,Education,1.782,1.7951,1.9599,1.5189,1.3519,1.782,aging,1.5189,hot_spot_140,1.3519,hot_spot_120
+Bear_education_Wm,2016,Bear,Education,1.5854,1.7064,1.8746,1.4427,1.2711,1.5854,aging,1.4427,hot_spot_140,1.2711,hot_spot_120
+Bear_education_Shelley,2016,Bear,Education,1.4803,1.5907,1.8549,1.3812,1.195,1.4803,aging,1.3812,hot_spot_140,1.195,hot_spot_120
+Bear_assembly_Roxy,2016,Bear,Entertainment/public assembly,1.6183,1.664,1.8344,1.4098,1.2474,1.6183,aging,1.4098,hot_spot_140,1.2474,hot_spot_120
+Bear_education_Alvaro,2016,Bear,Education,1.3949,1.4235,1.6741,1.2401,1.073,1.3949,aging,1.2401,hot_spot_140,1.073,hot_spot_120
+Bear_utility_Sidney,2016,Bear,Utility,1.3323,1.5624,1.7552,1.3424,1.1864,1.3323,aging,1.3323,aging,1.1864,hot_spot_120
+Bear_parking_Gordon,2016,Bear,Parking,1.2089,1.4447,1.7286,1.2788,1.1054,1.2089,aging,1.2089,aging,1.1054,hot_spot_120
+Bear_public_Valorie,2016,Bear,Public services,1.7842,1.7514,2.0129,1.4995,1.3018,1.7514,top_oil_120,1.4995,hot_spot_140,1.3018,hot_spot_120
+Bear_education_Benita,2016,Bear,Education,1.5087,1.4474,1.6946,1.2553,1.086,1.4474,top_oil_120,1.2553,hot_spot_140,1.086,hot_spot_120
+Bear_assembly_Beatrice,2016,Bear,Entertainment/public assembly,1.5389,1.7408,1.9161,1.4778,1.3128,1.5389,aging,1.4778,hot_spot_140,1.3128,hot_spot_120
+Bear_education_Millie,2016,Bear,Education,1.5155,1.5853,1.7781,1.3673,1.2125,1.5155,aging,1.3673,hot_spot_140,1.2125,hot_spot_120
+Bear_education_Irene,2016,Bear,Education,1.4679,1.5407,1.7763,1.3364,1.1685,1.4679,aging,1.3364,hot_spot_140,1.1685,hot_spot_120
+Bear_education_Wade,2016,Bear,Education,1.7744,1.8568,2.0106,1.542,1.3642,1.7744,aging,1.542,hot_spot_140,1.3642,hot_spot_120
+Bear_education_Babara,2016,Bear,Education,1.3913,1.4836,1.7133,1.2844,1.1181,1.3913,aging,1.2844,hot_spot_140,1.1181,hot_spot_120
+Bear_education_Alfredo,2016,Bear,Education,1.9062,1.8238,1.9704,1.5253,1.3581,1.8238,top_oil_120,1.5253,hot_spot_140,1.3581,hot_spot_120
+Bear_education_Yvette,2016,Bear,Education,2.0136,1.9546,2.1049,1.626,1.4414,1.9546,top_oil_120,1.626,hot_spot_140,1.4414,hot_spot_120
+Bear_education_Lashanda,2016,Bear,Education,1.8601,1.9469,2.0121,1.5575,1.3867,1.8601,aging,1.5575,hot_spot_140,1.3867,hot_spot_120
+Bear_public_Rayna,2016,Bear,Public services,1.398,1.5512,1.8066,1.3459,1.1643,1.398,aging,1.3459,hot_spot_140,1.1643,hot_spot_120
+Lamb_education_Daniel,2016,Lamb,Education,1.8732,1.8964,1.9823,1.5563,1.3975,1.8732,aging,1.5563,hot_spot_140,1.3975,hot_spot_120
+Lamb_education_Gabriel,2016,Lamb,Education,1.7414,1.8663,1.972,1.5404,1.379,1.7414,aging,1.5404,hot_spot_140,1.379,hot_spot_120
+Lamb_education_Domitila,2016,Lamb,Education,1.7778,1.9853,2.1184,1.6408,1.4614,1.7778,aging,1.6408,hot_spot_140,1.4614,hot_spot_120
+Lamb_education_Debby,2016,Lamb,Education,1.897,1.9072,2.0004,1.5617,1.3978,1.897,aging,1.5617,hot_spot_140,1.3978,hot_spot_120
+Lamb_education_Luz,2016,Lamb,Education,1.6561,1.7909,1.9235,1.4897,1.3268,1.6561,aging,1.4897,hot_spot_140,1.3268,hot_spot_120
+Lamb_education_Bert,2016,Lamb,Education,1.8419,1.8967,2.0085,1.5712,1.4079,1.8419,aging,1.5712,hot_spot_140,1.4079,hot_spot_120
+Lamb_health_Ken,2016,Lamb,Healthcare,1.7989,1.8834,2.0112,1.569,1.4037,1.7989,aging,1.569,hot_spot_140,1.4037,hot_spot_120
+Lamb_education_Camille,2016,Lamb,Education,1.7391,1.9085,2.015,1.5818,1.4204,1.7391,aging,1.5818,hot_spot_140,1.4204,hot_spot_120
+Lamb_office_Caitlin,2016,Lamb,Office,1.8266,1.8991,2.0469,1.6101,1.4474,1.8266,aging,1.6101,hot_spot_140,1.4474,hot_spot_120
+Lamb_office_William,2016,Lamb,Office,1.848,1.8669,2.0352,1.5854,1.417,1.848,aging,1.5854,hot_spot_140,1.417,hot_spot_120
+Lamb_office_Peggy,2016,Lamb,Office,1.9099,1.7662,2.0107,1.5039,1.3098,1.7662,top_oil_120,1.5039,hot_spot_140,1.3098,hot_spot_120
+Lamb_education_Darrel,2016,Lamb,Education,1.7945,1.945,2.0623,1.6077,1.4377,1.7945,aging,1.6077,hot_spot_140,1.4377,hot_spot_120
+Lamb_office_Raymond,2016,Lamb,Office,1.9592,1.9132,2.0131,1.5717,1.4068,1.9132,top_oil_120,1.5717,hot_spot_140,1.4068,hot_spot_120
+Lamb_assembly_Queen,2016,Lamb,Entertainment/public assembly,2.37,2.2334,2.3695,1.8544,1.662,2.2334,top_oil_120,1.8544,hot_spot_140,1.662,hot_spot_120
+Lamb_public_Gracie,2016,Lamb,Public services,1.9217,1.8331,2.0223,1.5657,1.3642,1.8331,top_oil_120,1.5657,hot_spot_140,1.3642,hot_spot_120
+Lamb_assembly_Elinor,2016,Lamb,Entertainment/public assembly,1.8406,1.8134,1.975,1.5297,1.3625,1.8134,top_oil_120,1.5297,hot_spot_140,1.3625,hot_spot_120
+Lamb_education_Rodrigo,2016,Lamb,Education,1.6668,1.7837,1.9589,1.509,1.3396,1.6668,aging,1.509,hot_spot_140,1.3396,hot_spot_120
+Lamb_education_Chet,2016,Lamb,Education,1.9084,1.8991,2.0077,1.5713,1.4063,1.8991,top_oil_120,1.5713,hot_spot_140,1.4063,hot_spot_120
+Lamb_education_Emery,2016,Lamb,Education,1.9621,1.9863,2.0978,1.6439,1.4746,1.9621,aging,1.6439,hot_spot_140,1.4746,hot_spot_120
+Lamb_education_Isabelle,2016,Lamb,Education,1.8054,1.9224,2.0664,1.6108,1.4395,1.8054,aging,1.6108,hot_spot_140,1.4395,hot_spot_120
+Lamb_other_Katharina,2016,Lamb,Other,1.9037,1.8715,1.9891,1.5672,1.4103,1.8715,top_oil_120,1.5672,hot_spot_140,1.4103,hot_spot_120
+Lamb_education_Lawrence,2016,Lamb,Education,2.061,2.1571,2.2543,1.7539,1.5666,2.061,aging,1.7539,hot_spot_140,1.5666,hot_spot_120
+Lamb_assembly_Corliss,2016,Lamb,Entertainment/public assembly,1.7427,1.765,1.9278,1.4551,1.275,1.7427,aging,1.4551,hot_spot_140,1.275,hot_spot_120
+Lamb_education_Randal,2016,Lamb,Education,1.6964,1.8374,1.9386,1.5069,1.3451,1.6964,aging,1.5069,hot_spot_140,1.3451,hot_spot_120
+Lamb_industrial_Willard,2016,Lamb,Manufacturing/industrial,1.4375,1.5714,1.7567,1.3489,1.195,1.4375,aging,1.3489,hot_spot_140,1.195,hot_spot_120
+Lamb_education_Faith,2016,Lamb,Education,2.0925,2.017,2.1337,1.6552,1.4757,2.017,top_oil_120,1.6552,hot_spot_140,1.4757,hot_spot_120
+Lamb_education_Robin,2016,Lamb,Education,1.8385,1.8735,1.9783,1.548,1.3873,1.8385,aging,1.548,hot_spot_140,1.3873,hot_spot_120
+Lamb_education_Maritza,2016,Lamb,Education,1.872,2.0189,2.1058,1.6479,1.477,1.872,aging,1.6479,hot_spot_140,1.477,hot_spot_120
+Lamb_education_Hui,2016,Lamb,Education,2.0336,1.9939,2.0804,1.6266,1.4571,1.9939,top_oil_120,1.6266,hot_spot_140,1.4571,hot_spot_120
+Lamb_public_Grace,2016,Lamb,Public services,1.5677,1.7436,1.8896,1.4717,1.3153,1.5677,aging,1.4717,hot_spot_140,1.3153,hot_spot_120
+Lamb_education_Sara,2016,Lamb,Education,1.9463,2.0282,2.1143,1.6509,1.4777,1.9463,aging,1.6509,hot_spot_140,1.4777,hot_spot_120
+Lamb_assembly_Tawana,2016,Lamb,Entertainment/public assembly,2.3987,2.5267,2.3136,1.796,1.6018,2.3136,hot_spot_200,1.796,hot_spot_140,1.6018,hot_spot_120
+Lamb_assembly_Katelyn,2016,Lamb,Entertainment/public assembly,1.9218,1.729,1.888,1.4459,1.2788,1.729,top_oil_120,1.4459,hot_spot_140,1.2788,hot_spot_120
+Lamb_lodging_Harley,2016,Lamb,Lodging/residential,2.0979,2.0363,2.139,1.6563,1.4606,2.0363,top_oil_120,1.6563,hot_spot_140,1.4606,hot_spot_120
+Lamb_education_Maxwell,2016,Lamb,Education,2.1678,2.2016,2.2004,1.7199,1.5404,2.1678,aging,1.7199,hot_spot_140,1.5404,hot_spot_120
+Lamb_assembly_Dillon,2016,Lamb,Entertainment/public assembly,1.7269,1.6373,1.8386,1.3972,1.2297,1.6373,top_oil_120,1.3972,hot_spot_140,1.2297,hot_spot_120
+Lamb_education_Sabrina,2016,Lamb,Education,1.9544,2.0169,2.0556,1.6102,1.4441,1.9544,aging,1.6102,hot_spot_140,1.4441,hot_spot_120
+Lamb_office_Donita,2016,Lamb,Office,2.1155,1.9349,1.991,1.5492,1.3838,1.9349,top_oil_120,1.5492,hot_spot_140,1.3838,hot_spot_120
+Lamb_education_Gabrielle,2016,Lamb,Education,1.9235,1.947,2.0646,1.6095,1.4392,1.9235,aging,1.6095,hot_spot_140,1.4392,hot_spot_120
+Lamb_education_Alina,2016,Lamb,Education,1.9271,1.905,2.0484,1.5903,1.4177,1.905,top_oil_120,1.5903,hot_spot_140,1.4177,hot_spot_120
+Lamb_assembly_Theresa,2016,Lamb,Entertainment/public assembly,1.8947,1.879,2.013,1.5754,1.4105,1.879,top_oil_120,1.5754,hot_spot_140,1.4105,hot_spot_120
+Lamb_education_Mckenzie,2016,Lamb,Education,1.7507,1.9192,2.0154,1.5893,1.4308,1.7507,aging,1.5893,hot_spot_140,1.4308,hot_spot_120
+Lamb_office_Maggie,2016,Lamb,Office,2.1537,2.0693,2.0796,1.6262,1.4569,2.0693,top_oil_120,1.6262,hot_spot_140,1.4569,hot_spot_120
+Lamb_education_Stefan,2016,Lamb,Education,1.8756,1.9234,2.0263,1.5822,1.4162,1.8756,aging,1.5822,hot_spot_140,1.4162,hot_spot_120
+Lamb_assembly_Dorathy,2016,Lamb,Entertainment/public assembly,2.4961,2.585,2.32,1.8032,1.6096,2.32,hot_spot_200,1.8032,hot_spot_140,1.6096,hot_spot_120
+Lamb_education_Lemuel,2016,Lamb,Education,1.9391,1.9901,2.0427,1.6034,1.4397,1.9391,aging,1.6034,hot_spot_140,1.4397,hot_spot_120
+Lamb_education_Sylvester,2016,Lamb,Education,1.7889,1.8368,2.0001,1.5542,1.3857,1.7889,aging,1.5542,hot_spot_140,1.3857,hot_spot_120
+Lamb_education_Philomena,2016,Lamb,Education,1.9177,1.9646,2.0866,1.6327,1.4632,1.9177,aging,1.6327,hot_spot_140,1.4632,hot_spot_120
+Lamb_education_Willetta,2016,Lamb,Education,1.1508,1.4216,1.6641,1.2459,1.0859,1.1508,aging,1.1508,aging,1.0859,hot_spot_120
+Lamb_food_Sylvia,2016,Lamb,Food sales and service,1.5403,1.7463,1.8746,1.4651,1.3121,1.5403,aging,1.4651,hot_spot_140,1.3121,hot_spot_120
+Lamb_office_Stefani,2016,Lamb,Office,1.7333,1.7859,2.0049,1.533,1.3528,1.7333,aging,1.533,hot_spot_140,1.3528,hot_spot_120
+Lamb_assembly_Alden,2016,Lamb,Entertainment/public assembly,2.041,1.8684,1.9491,1.5221,1.3625,1.8684,top_oil_120,1.5221,hot_spot_140,1.3625,hot_spot_120
+Lamb_education_Lucas,2016,Lamb,Education,2.1058,2.1695,2.1778,1.7077,1.5325,2.1058,aging,1.7077,hot_spot_140,1.5325,hot_spot_120
+Lamb_public_Vania,2016,Lamb,Public services,2.3471,2.2881,2.2643,1.7459,1.5507,2.2643,hot_spot_200,1.7459,hot_spot_140,1.5507,hot_spot_120
+Lamb_education_Lazaro,2016,Lamb,Education,1.7985,1.864,2.0048,1.5668,1.4029,1.7985,aging,1.5668,hot_spot_140,1.4029,hot_spot_120
+Lamb_assembly_Isa,2016,Lamb,Entertainment/public assembly,2.1976,2.2455,2.1705,1.6884,1.5078,2.1705,hot_spot_200,1.6884,hot_spot_140,1.5078,hot_spot_120
+Lamb_industrial_Enrique,2016,Lamb,Manufacturing/industrial,1.8386,2.0406,2.1308,1.6492,1.4683,1.8386,aging,1.6492,hot_spot_140,1.4683,hot_spot_120
+Lamb_education_Rick,2016,Lamb,Education,1.9967,2.091,2.1347,1.6724,1.4999,1.9967,aging,1.6724,hot_spot_140,1.4999,hot_spot_120
+Lamb_warehouse_Allan,2016,Lamb,Warehouse/storage,1.7677,1.8325,1.9344,1.5168,1.361,1.7677,aging,1.5168,hot_spot_140,1.361,hot_spot_120
+Lamb_industrial_Carla,2016,Lamb,Manufacturing/industrial,1.7589,1.9984,2.1077,1.6495,1.4759,1.7589,aging,1.6495,hot_spot_140,1.4759,hot_spot_120
+Lamb_assembly_Dorothy,2016,Lamb,Entertainment/public assembly,1.7826,1.8279,1.9349,1.5218,1.3679,1.7826,aging,1.5218,hot_spot_140,1.3679,hot_spot_120
+Lamb_education_Jane,2016,Lamb,Education,1.8562,1.9111,2.0292,1.577,1.4076,1.8562,aging,1.577,hot_spot_140,1.4076,hot_spot_120
+Lamb_education_Norris,2016,Lamb,Education,1.8525,1.8945,1.9664,1.5384,1.3785,1.8525,aging,1.5384,hot_spot_140,1.3785,hot_spot_120
+Lamb_office_Bertha,2016,Lamb,Office,1.8083,1.6124,1.7951,1.3781,1.2207,1.6124,top_oil_120,1.3781,hot_spot_140,1.2207,hot_spot_120
+Lamb_education_Leopoldo,2016,Lamb,Education,1.97,2.0161,2.1391,1.674,1.5004,1.97,aging,1.674,hot_spot_140,1.5004,hot_spot_120
+Lamb_education_Kayla,2016,Lamb,Education,2.1155,1.9313,1.9932,1.5588,1.3967,1.9313,top_oil_120,1.5588,hot_spot_140,1.3967,hot_spot_120
+Lamb_education_Eula,2016,Lamb,Education,1.9914,1.9875,2.053,1.6036,1.4356,1.9875,top_oil_120,1.6036,hot_spot_140,1.4356,hot_spot_120
+Lamb_education_Williams,2016,Lamb,Education,1.8861,1.9171,2.0458,1.5975,1.4299,1.8861,aging,1.5975,hot_spot_140,1.4299,hot_spot_120
+Lamb_education_Patsy,2016,Lamb,Education,1.9465,2.0629,2.0748,1.6278,1.4612,1.9465,aging,1.6278,hot_spot_140,1.4612,hot_spot_120
+Lamb_assembly_Cesar,2016,Lamb,Entertainment/public assembly,1.8912,1.9701,2.0535,1.6011,1.4301,1.8912,aging,1.6011,hot_spot_140,1.4301,hot_spot_120
+Lamb_education_Princess,2016,Lamb,Education,1.8069,1.9211,2.0437,1.5881,1.4174,1.8069,aging,1.5881,hot_spot_140,1.4174,hot_spot_120
+Lamb_education_Kasha,2016,Lamb,Education,1.8409,1.9325,1.9948,1.5653,1.4053,1.8409,aging,1.5653,hot_spot_140,1.4053,hot_spot_120
+Lamb_education_Bettye,2016,Lamb,Education,1.9039,2.0009,2.0297,1.5849,1.4187,1.9039,aging,1.5849,hot_spot_140,1.4187,hot_spot_120
+Lamb_assembly_Cherie,2016,Lamb,Entertainment/public assembly,1.5304,1.5339,1.7621,1.325,1.158,1.5304,aging,1.325,hot_spot_140,1.158,hot_spot_120
+Lamb_public_Nyla,2016,Lamb,Public services,1.7117,1.933,2.0861,1.6145,1.4355,1.7117,aging,1.6145,hot_spot_140,1.4355,hot_spot_120
+Lamb_education_Manuel,2016,Lamb,Education,1.849,1.9176,2.0331,1.5909,1.4258,1.849,aging,1.5909,hot_spot_140,1.4258,hot_spot_120
+Lamb_education_Heidi,2016,Lamb,Education,1.86,1.9208,2.0317,1.5788,1.4091,1.86,aging,1.5788,hot_spot_140,1.4091,hot_spot_120
+Lamb_education_Nathan,2016,Lamb,Education,2.0952,1.9882,2.0938,1.6292,1.4553,1.9882,top_oil_120,1.6292,hot_spot_140,1.4553,hot_spot_120
+Lamb_office_Gerardo,2016,Lamb,Office,1.9951,1.8753,1.9932,1.5594,1.3974,1.8753,top_oil_120,1.5594,hot_spot_140,1.3974,hot_spot_120
+Lamb_education_Dwayne,2016,Lamb,Education,1.9632,1.9845,2.0196,1.5826,1.4195,1.9632,aging,1.5826,hot_spot_140,1.4195,hot_spot_120
+Lamb_education_Augustine,2016,Lamb,Education,1.9148,1.9559,2.0647,1.612,1.4428,1.9148,aging,1.612,hot_spot_140,1.4428,hot_spot_120
+Lamb_education_Dolly,2016,Lamb,Education,1.9258,1.8531,1.952,1.5111,1.3455,1.8531,top_oil_120,1.5111,hot_spot_140,1.3455,hot_spot_120
+Lamb_education_Phil,2016,Lamb,Education,1.8261,2.0026,2.0773,1.6165,1.444,1.8261,aging,1.6165,hot_spot_140,1.444,hot_spot_120
+Lamb_assembly_Bertie,2016,Lamb,Entertainment/public assembly,1.7458,1.5688,1.7665,1.334,1.1693,1.5688,top_oil_120,1.334,hot_spot_140,1.1693,hot_spot_120
+Lamb_education_Felicia,2016,Lamb,Education,2.0678,1.9852,2.0535,1.6197,1.4583,1.9852,top_oil_120,1.6197,hot_spot_140,1.4583,hot_spot_120
+Lamb_education_Mae,2016,Lamb,Education,1.7707,1.9314,2.0422,1.6029,1.4391,1.7707,aging,1.6029,hot_spot_140,1.4391,hot_spot_120
+Lamb_education_Junior,2016,Lamb,Education,1.8003,1.8947,1.9804,1.5547,1.3961,1.8003,aging,1.5547,hot_spot_140,1.3961,hot_spot_120
+Lamb_education_Ruben,2016,Lamb,Education,1.9133,1.9115,2.0184,1.5766,1.4116,1.9115,top_oil_120,1.5766,hot_spot_140,1.4116,hot_spot_120
+Lamb_education_Armando,2016,Lamb,Education,1.8054,1.9305,2.0666,1.6192,1.4523,1.8054,aging,1.6192,hot_spot_140,1.4523,hot_spot_120
+Lamb_education_Hilary,2016,Lamb,Education,1.8939,1.9166,2.0478,1.5986,1.4307,1.8939,aging,1.5986,hot_spot_140,1.4307,hot_spot_120
+Lamb_assembly_Eugenia,2016,Lamb,Entertainment/public assembly,1.9676,1.9497,2.0349,1.5869,1.4193,1.9497,top_oil_120,1.5869,hot_spot_140,1.4193,hot_spot_120
+Lamb_education_Marc,2016,Lamb,Education,2.1018,2.0603,2.1352,1.6804,1.5112,2.0603,top_oil_120,1.6804,hot_spot_140,1.5112,hot_spot_120
+Lamb_education_Marty,2016,Lamb,Education,1.8847,1.8938,2.0202,1.5432,1.3627,1.8847,aging,1.5432,hot_spot_140,1.3627,hot_spot_120
+Lamb_assembly_Dudley,2016,Lamb,Entertainment/public assembly,2.0047,1.8733,2.019,1.564,1.3932,1.8733,top_oil_120,1.564,hot_spot_140,1.3932,hot_spot_120
+Lamb_education_Larissa,2016,Lamb,Education,1.9543,2.0887,2.1337,1.6765,1.5062,1.9543,aging,1.6765,hot_spot_140,1.5062,hot_spot_120
+Lamb_education_Carlton,2016,Lamb,Education,1.9237,1.985,2.0602,1.6167,1.4514,1.9237,aging,1.6167,hot_spot_140,1.4514,hot_spot_120
+Lamb_public_Bradly,2016,Lamb,Public services,1.6839,1.6404,1.8151,1.3705,1.2012,1.6404,top_oil_120,1.3705,hot_spot_140,1.2012,hot_spot_120
+Lamb_education_Wilbert,2016,Lamb,Education,1.9096,1.9464,2.041,1.6045,1.442,1.9096,aging,1.6045,hot_spot_140,1.442,hot_spot_120
+Lamb_education_Sunny,2016,Lamb,Education,1.9463,2.023,2.0426,1.5947,1.4273,1.9463,aging,1.5947,hot_spot_140,1.4273,hot_spot_120
+Lamb_office_Vasiliki,2016,Lamb,Office,1.8774,1.8701,1.9863,1.5593,1.4001,1.8701,top_oil_120,1.5593,hot_spot_140,1.4001,hot_spot_120
+Lamb_assembly_Librada,2016,Lamb,Entertainment/public assembly,2.1839,2.1711,2.2252,1.7417,1.5612,2.1711,top_oil_120,1.7417,hot_spot_140,1.5612,hot_spot_120
+Lamb_assembly_Delilah,2016,Lamb,Entertainment/public assembly,1.7757,1.7459,1.8968,1.432,1.2549,1.7459,top_oil_120,1.432,hot_spot_140,1.2549,hot_spot_120
+Lamb_office_Callie,2016,Lamb,Office,1.9028,2.0413,2.1021,1.6339,1.4526,1.9028,aging,1.6339,hot_spot_140,1.4526,hot_spot_120
+Lamb_education_Salvador,2016,Lamb,Education,1.985,2.0446,2.0551,1.6019,1.4323,1.985,aging,1.6019,hot_spot_140,1.4323,hot_spot_120
+Lamb_assembly_Steven,2016,Lamb,Entertainment/public assembly,2.0943,2.3413,2.3156,1.7781,1.5754,2.0943,aging,1.7781,hot_spot_140,1.5754,hot_spot_120
+Lamb_industrial_Venessa,2016,Lamb,Manufacturing/industrial,1.7421,1.7794,1.9411,1.4958,1.3281,1.7421,aging,1.4958,hot_spot_140,1.3281,hot_spot_120
+Lamb_lodging_Burt,2016,Lamb,Lodging/residential,1.9668,1.8439,1.9334,1.5104,1.3523,1.8439,top_oil_120,1.5104,hot_spot_140,1.3523,hot_spot_120
+Lamb_education_Fred,2016,Lamb,Education,2.0179,2.0716,2.0704,1.6164,1.4468,2.0179,aging,1.6164,hot_spot_140,1.4468,hot_spot_120
+Lamb_education_Moses,2016,Lamb,Education,1.9543,2.1121,2.1583,1.6937,1.5205,1.9543,aging,1.6937,hot_spot_140,1.5205,hot_spot_120
+Lamb_education_Terina,2016,Lamb,Education,1.7689,1.9283,2.0373,1.5996,1.4364,1.7689,aging,1.5996,hot_spot_140,1.4364,hot_spot_120
+Lamb_education_Emilie,2016,Lamb,Education,1.7852,1.9253,2.0006,1.5629,1.3993,1.7852,aging,1.5629,hot_spot_140,1.3993,hot_spot_120
+Lamb_education_Garry,2016,Lamb,Education,1.7356,1.8517,2.0006,1.5548,1.3878,1.7356,aging,1.5548,hot_spot_140,1.3878,hot_spot_120
+Lamb_assembly_Walter,2016,Lamb,Entertainment/public assembly,1.8966,1.8967,1.9936,1.5604,1.3987,1.8966,aging,1.5604,hot_spot_140,1.3987,hot_spot_120
+Lamb_education_Freddy,2016,Lamb,Education,1.9113,1.9451,2.0199,1.58,1.4157,1.9113,aging,1.58,hot_spot_140,1.4157,hot_spot_120
+Lamb_education_Vaughn,2016,Lamb,Education,2.1496,2.1165,2.1032,1.6495,1.4804,2.1032,hot_spot_200,1.6495,hot_spot_140,1.4804,hot_spot_120
+Lamb_education_Wanda,2016,Lamb,Education,1.9888,1.9622,2.0175,1.5805,1.4175,1.9622,top_oil_120,1.5805,hot_spot_140,1.4175,hot_spot_120
+Lamb_education_Hellen,2016,Lamb,Education,2.1213,2.1656,2.2409,1.7552,1.574,2.1213,aging,1.7552,hot_spot_140,1.574,hot_spot_120
+Lamb_assembly_Tasha,2016,Lamb,Entertainment/public assembly,1.4261,1.5736,1.7779,1.3612,1.1983,1.4261,aging,1.3612,hot_spot_140,1.1983,hot_spot_120
+Lamb_education_Ellen,2016,Lamb,Education,1.8965,2.022,2.1239,1.6498,1.4722,1.8965,aging,1.6498,hot_spot_140,1.4722,hot_spot_120
+Lamb_education_Antonio,2016,Lamb,Education,1.8385,1.8141,1.9273,1.5134,1.3592,1.8141,top_oil_120,1.5134,hot_spot_140,1.3592,hot_spot_120
+Lamb_other_Minerva,2016,Lamb,Other,1.9645,1.9856,2.1088,1.6469,1.4742,1.9645,aging,1.6469,hot_spot_140,1.4742,hot_spot_120
+Lamb_assembly_Louis,2016,Lamb,Entertainment/public assembly,1.9597,1.8427,1.9651,1.5303,1.3675,1.8427,top_oil_120,1.5303,hot_spot_140,1.3675,hot_spot_120
+Lamb_assembly_Ossie,2016,Lamb,Entertainment/public assembly,1.8865,1.9278,2.0015,1.5526,1.3842,1.8865,aging,1.5526,hot_spot_140,1.3842,hot_spot_120
+Lamb_assembly_Rosa,2016,Lamb,Entertainment/public assembly,1.9118,1.912,2.0297,1.577,1.4075,1.9118,aging,1.577,hot_spot_140,1.4075,hot_spot_120
+Lamb_education_Hubert,2016,Lamb,Education,1.9862,1.9878,2.0341,1.5968,1.4338,1.9862,aging,1.5968,hot_spot_140,1.4338,hot_spot_120
+Lamb_office_Velma,2016,Lamb,Office,1.8333,1.9143,2.0562,1.6118,1.446,1.8333,aging,1.6118,hot_spot_140,1.446,hot_spot_120
+Moose_education_Maria,2016,Moose,Education,1.5243,1.4639,1.6969,1.2697,1.1059,1.4639,top_oil_120,1.2697,hot_spot_140,1.1059,hot_spot_120
+Moose_education_Marlon,2016,Moose,Education,1.6324,1.7106,1.9059,1.4754,1.2949,1.6324,aging,1.4754,hot_spot_140,1.2949,hot_spot_120
+Moose_education_Marina,2016,Moose,Education,1.5959,1.6582,1.9278,1.4399,1.2513,1.5959,aging,1.4399,hot_spot_140,1.2513,hot_spot_120
+Moose_education_Rene,2016,Moose,Education,2.2079,2.2357,2.1549,1.6543,1.4653,2.1549,hot_spot_200,1.6543,hot_spot_140,1.4653,hot_spot_120
+Moose_education_Lori,2016,Moose,Education,1.7129,1.9167,2.0002,1.6073,1.4627,1.7129,aging,1.6073,hot_spot_140,1.4627,hot_spot_120
+Moose_education_Clark,2016,Moose,Education,1.4195,1.4642,1.6941,1.2713,1.1067,1.4195,aging,1.2713,hot_spot_140,1.1067,hot_spot_120
+Moose_education_Abbie,2016,Moose,Education,1.5107,1.6826,1.9217,1.4632,1.2763,1.5107,aging,1.4632,hot_spot_140,1.2763,hot_spot_120
+Moose_education_Gladys,2016,Moose,Education,1.3826,1.514,1.767,1.3195,1.1477,1.3826,aging,1.3195,hot_spot_140,1.1477,hot_spot_120
+Moose_education_Sasha,2016,Moose,Education,1.7615,1.6595,1.8453,1.4182,1.2454,1.6595,top_oil_120,1.4182,hot_spot_140,1.2454,hot_spot_120
+Moose_education_Ricardo,2016,Moose,Education,1.5268,1.7459,1.9509,1.5161,1.3174,1.5268,aging,1.5161,hot_spot_140,1.3174,hot_spot_120
+Bull_office_Anne,2016,Bull,Office,2.2122,2.2057,2.1393,1.6358,1.4453,2.1393,hot_spot_200,1.6358,hot_spot_140,1.4453,hot_spot_120
+Bull_education_Magaret,2016,Bull,Education,2.4496,2.3448,2.3909,1.813,1.5935,2.3448,top_oil_120,1.813,hot_spot_140,1.5935,hot_spot_120
+Bull_office_Myron,2016,Bull,Office,2.566,2.6853,2.3949,1.8529,1.6494,2.3949,hot_spot_200,1.8529,hot_spot_140,1.6494,hot_spot_120
+Bull_education_Bryon,2016,Bull,Education,2.3026,2.17,2.1203,1.608,1.4133,2.1203,hot_spot_200,1.608,hot_spot_140,1.4133,hot_spot_120
+Bull_lodging_Charlotte,2016,Bull,Lodging/residential,2.7841,2.9631,2.6056,2.0295,1.8143,2.6056,hot_spot_200,2.0295,hot_spot_140,1.8143,hot_spot_120
+Bull_education_Clarice,2016,Bull,Education,2.3098,2.2167,2.143,1.6248,1.4279,2.143,hot_spot_200,1.6248,hot_spot_140,1.4279,hot_spot_120
+Bull_assembly_Lesa,2016,Bull,Entertainment/public assembly,2.0459,2.047,2.248,1.741,1.5161,2.0459,aging,1.741,hot_spot_140,1.5161,hot_spot_120
+Bull_lodging_Allen,2016,Bull,Lodging/residential,2.4382,2.3859,2.2951,1.7398,1.5289,2.2951,hot_spot_200,1.7398,hot_spot_140,1.5289,hot_spot_120
+Bull_lodging_Lettie,2016,Bull,Lodging/residential,2.554,2.718,2.3703,1.8345,1.6333,2.3703,hot_spot_200,1.8345,hot_spot_140,1.6333,hot_spot_120
+Bull_public_Jefferson,2016,Bull,Public services,2.2867,2.3013,2.1852,1.6699,1.475,2.1852,hot_spot_200,1.6699,hot_spot_140,1.475,hot_spot_120
+Bull_lodging_Leonard,2016,Bull,Lodging/residential,2.5725,2.7451,2.3806,1.8422,1.6401,2.3806,hot_spot_200,1.8422,hot_spot_140,1.6401,hot_spot_120
+Bull_education_Dania,2016,Bull,Education,2.2902,2.2463,2.1591,1.6506,1.4582,2.1591,hot_spot_200,1.6506,hot_spot_140,1.4582,hot_spot_120
+Bull_education_Reynaldo,2016,Bull,Education,2.2615,2.2082,2.1491,1.6296,1.4323,2.1491,hot_spot_200,1.6296,hot_spot_140,1.4323,hot_spot_120
+Bull_education_Genie,2016,Bull,Education,2.561,2.608,2.4015,1.8579,1.6538,2.4015,hot_spot_200,1.8579,hot_spot_140,1.6538,hot_spot_120
+Bull_education_Mario,2016,Bull,Education,2.4356,2.366,2.2974,1.742,1.5311,2.2974,hot_spot_200,1.742,hot_spot_140,1.5311,hot_spot_120
+Bull_assembly_Brandon,2016,Bull,Entertainment/public assembly,2.316,2.1701,2.1184,1.5837,1.3791,2.1184,hot_spot_200,1.5837,hot_spot_140,1.3791,hot_spot_120
+Bull_assembly_Dorethea,2016,Bull,Entertainment/public assembly,2.08,2.2425,2.1553,1.6338,1.4357,2.08,aging,1.6338,hot_spot_140,1.4357,hot_spot_120
+Bull_education_Miranda,2016,Bull,Education,2.3311,2.2212,2.1451,1.6264,1.4293,2.1451,hot_spot_200,1.6264,hot_spot_140,1.4293,hot_spot_120
+Bull_lodging_Carie,2016,Bull,Lodging/residential,2.3587,2.2582,2.1626,1.6392,1.4404,2.1626,hot_spot_200,1.6392,hot_spot_140,1.4404,hot_spot_120
+Bull_lodging_Graciela,2016,Bull,Lodging/residential,2.3879,2.4309,2.372,1.8357,1.6343,2.372,hot_spot_200,1.8357,hot_spot_140,1.6343,hot_spot_120
+Bull_education_Geneva,2016,Bull,Education,2.5797,2.4373,2.4772,1.9143,1.703,2.4373,top_oil_120,1.9143,hot_spot_140,1.703,hot_spot_120
+Bull_assembly_Goldie,2016,Bull,Entertainment/public assembly,2.5943,2.7771,2.3925,1.8511,1.6479,2.3925,hot_spot_200,1.8511,hot_spot_140,1.6479,hot_spot_120
+Bull_education_Patrina,2016,Bull,Education,2.3069,2.1753,2.1229,1.6099,1.415,2.1229,hot_spot_200,1.6099,hot_spot_140,1.415,hot_spot_120
+Bull_education_Lyn,2016,Bull,Education,2.3499,2.2654,2.166,1.6418,1.4427,2.166,hot_spot_200,1.6418,hot_spot_140,1.4427,hot_spot_120
+Bull_lodging_Abby,2016,Bull,Lodging/residential,2.0604,2.1182,2.1356,1.589,1.379,2.0604,aging,1.589,hot_spot_140,1.379,hot_spot_120
+Bull_office_Mai,2016,Bull,Office,1.7119,1.5529,1.7656,1.333,1.1682,1.5529,top_oil_120,1.333,hot_spot_140,1.1682,hot_spot_120
+Bull_services_Rachelle,2016,Bull,Services,2.3185,2.2073,2.1385,1.6215,1.4251,2.1385,hot_spot_200,1.6215,hot_spot_140,1.4251,hot_spot_120
+Bull_education_Pablo,2016,Bull,Education,2.2629,2.2255,2.1641,1.641,1.4423,2.1641,hot_spot_200,1.641,hot_spot_140,1.4423,hot_spot_120
+Bull_office_Debbie,2016,Bull,Office,2.3214,2.2861,2.178,1.6645,1.4703,2.178,hot_spot_200,1.6645,hot_spot_140,1.4703,hot_spot_120
+Bull_education_Venita,2016,Bull,Education,2.5661,2.7898,2.3972,1.8546,1.651,2.3972,hot_spot_200,1.8546,hot_spot_140,1.651,hot_spot_120
+Bull_education_Sebastian,2016,Bull,Education,2.2613,2.1894,2.1298,1.615,1.4195,2.1298,hot_spot_200,1.615,hot_spot_140,1.4195,hot_spot_120
+Bull_education_Elva,2016,Bull,Education,2.5278,2.6516,2.4021,1.8584,1.6542,2.4021,hot_spot_200,1.8584,hot_spot_140,1.6542,hot_spot_120
+Bull_education_Violeta,2016,Bull,Education,1.9679,1.9054,2.1961,1.6565,1.4508,1.9054,top_oil_120,1.6565,hot_spot_140,1.4508,hot_spot_120
+Bull_lodging_Elena,2016,Bull,Lodging/residential,2.04,2.0982,2.188,1.6956,1.4954,2.04,aging,1.6956,hot_spot_140,1.4954,hot_spot_120
+Bull_education_Brady,2016,Bull,Education,2.3061,2.2591,2.1652,1.6549,1.4619,2.1652,hot_spot_200,1.6549,hot_spot_140,1.4619,hot_spot_120
+Bull_education_Nolan,2016,Bull,Education,2.323,2.2067,2.1382,1.6212,1.4249,2.1382,hot_spot_200,1.6212,hot_spot_140,1.4249,hot_spot_120
+Bull_education_Lenny,2016,Bull,Education,2.325,2.248,2.1579,1.6358,1.4375,2.1579,hot_spot_200,1.6358,hot_spot_140,1.4375,hot_spot_120
+Bull_assembly_Vanessa,2016,Bull,Entertainment/public assembly,2.5817,2.7398,2.3945,1.8526,1.6492,2.3945,hot_spot_200,1.8526,hot_spot_140,1.6492,hot_spot_120
+Bull_assembly_Daryl,2016,Bull,Entertainment/public assembly,1.7081,1.4779,1.7064,1.2806,1.1178,1.4779,top_oil_120,1.2806,hot_spot_140,1.1178,hot_spot_120
+Bull_education_Gregory,2016,Bull,Education,2.5665,2.7959,2.3994,1.8563,1.6524,2.3994,hot_spot_200,1.8563,hot_spot_140,1.6524,hot_spot_120
+Bull_office_Ivette,2016,Bull,Office,2.2789,2.3046,2.2725,1.7237,1.5152,2.2725,hot_spot_200,1.7237,hot_spot_140,1.5152,hot_spot_120
+Bull_office_Nicolas,2016,Bull,Office,2.5198,2.6954,2.3615,1.8278,1.6275,2.3615,hot_spot_200,1.8278,hot_spot_140,1.6275,hot_spot_120
+Bull_education_Brandi,2016,Bull,Education,1.9607,1.7477,1.929,1.4452,1.2601,1.7477,top_oil_120,1.4452,hot_spot_140,1.2601,hot_spot_120
+Bull_education_Brenda,2016,Bull,Education,2.5665,2.7257,2.3914,1.8503,1.6471,2.3914,hot_spot_200,1.8503,hot_spot_140,1.6471,hot_spot_120
+Bull_office_Hilton,2016,Bull,Office,2.2405,2.4128,2.3042,1.7692,1.5675,2.2405,aging,1.7692,hot_spot_140,1.5675,hot_spot_120
+Crow_education_Omer,2016,Crow,Education,2.1666,2.1246,2.4274,1.8383,1.6092,2.1246,top_oil_120,1.8383,hot_spot_140,1.6092,hot_spot_120
+Crow_education_Keisha,2016,Crow,Education,1.6113,1.8026,2.0297,1.5532,1.3612,1.6113,aging,1.5532,hot_spot_140,1.3612,hot_spot_120
+Crow_education_Kate,2016,Crow,Education,1.4487,1.4982,1.737,1.2981,1.13,1.4487,aging,1.2981,hot_spot_140,1.13,hot_spot_120
+Crow_education_Winston,2016,Crow,Education,1.4559,1.4976,1.7535,1.3113,1.1377,1.4559,aging,1.3113,hot_spot_140,1.1377,hot_spot_120
+Crow_education_Marlin,2016,Crow,Education,1.6055,1.6023,1.8426,1.3887,1.2157,1.6023,top_oil_120,1.3887,hot_spot_140,1.2157,hot_spot_120
+Shrew_office_Sherill,2016,Shrew,Office,1.5479,1.534,1.7898,1.3306,1.1542,1.534,top_oil_120,1.3306,hot_spot_140,1.1542,hot_spot_120
+Shrew_office_Rose,2016,Shrew,Office,2.0511,1.8931,1.9645,1.5349,1.3743,1.8931,top_oil_120,1.5349,hot_spot_140,1.3743,hot_spot_120
+Shrew_office_Nora,2016,Shrew,Office,1.6271,1.4691,1.7154,1.2765,1.1079,1.4691,top_oil_120,1.2765,hot_spot_140,1.1079,hot_spot_120
+Shrew_office_Katherine,2016,Shrew,Office,1.815,1.8933,2.0462,1.5937,1.4218,1.815,aging,1.5937,hot_spot_140,1.4218,hot_spot_120
+Shrew_office_Ila,2016,Shrew,Office,1.7225,1.8137,1.9349,1.5154,1.3588,1.7225,aging,1.5154,hot_spot_140,1.3588,hot_spot_120
+Shrew_office_Doug,2016,Shrew,Office,1.5077,1.6469,1.8493,1.4117,1.2461,1.5077,aging,1.4117,hot_spot_140,1.2461,hot_spot_120
+Shrew_office_Doris,2016,Shrew,Office,1.6252,1.5643,1.8155,1.3496,1.1705,1.5643,top_oil_120,1.3496,hot_spot_140,1.1705,hot_spot_120
+Shrew_office_Lin,2016,Shrew,Office,1.5982,1.4984,1.7428,1.2954,1.1235,1.4984,top_oil_120,1.2954,hot_spot_140,1.1235,hot_spot_120
+Shrew_office_Kenneth,2016,Shrew,Office,1.8573,1.8165,1.9364,1.5225,1.3684,1.8165,top_oil_120,1.5225,hot_spot_140,1.3684,hot_spot_120
+Wolf_assembly_Sallie,2016,Wolf,Entertainment/public assembly,1.5501,1.6017,1.808,1.3778,1.2148,1.5501,aging,1.3778,hot_spot_140,1.2148,hot_spot_120
+Wolf_education_Cody,2016,Wolf,Education,1.8709,1.7671,1.9856,1.5144,1.3336,1.7671,top_oil_120,1.5144,hot_spot_140,1.3336,hot_spot_120
+Wolf_office_Darleen,2016,Wolf,Office,1.537,1.6875,1.8645,1.4301,1.2661,1.537,aging,1.4301,hot_spot_140,1.2661,hot_spot_120
+Wolf_education_Roderick,2016,Wolf,Education,2.0192,2.0486,2.0986,1.6448,1.4756,2.0192,aging,1.6448,hot_spot_140,1.4756,hot_spot_120
+Wolf_education_Dolores,2016,Wolf,Education,1.6896,1.74,1.9261,1.4791,1.3105,1.6896,aging,1.4791,hot_spot_140,1.3105,hot_spot_120
+Wolf_retail_Toshia,2016,Wolf,Retail,1.7297,1.7607,1.8887,1.4493,1.2835,1.7297,aging,1.4493,hot_spot_140,1.2835,hot_spot_120
+Wolf_education_Katie,2016,Wolf,Education,1.7158,1.7307,1.9269,1.4781,1.3087,1.7158,aging,1.4781,hot_spot_140,1.3087,hot_spot_120
+Wolf_public_Norma,2016,Wolf,Public services,1.5723,1.6811,1.8605,1.4304,1.2682,1.5723,aging,1.4304,hot_spot_140,1.2682,hot_spot_120
+Wolf_education_Miguel,2016,Wolf,Education,1.9564,1.8819,2.0216,1.5736,1.4058,1.8819,top_oil_120,1.5736,hot_spot_140,1.4058,hot_spot_120
+Wolf_education_Tammie,2016,Wolf,Education,1.5377,1.6797,1.8409,1.4132,1.2517,1.5377,aging,1.4132,hot_spot_140,1.2517,hot_spot_120
+Wolf_office_Rochelle,2016,Wolf,Office,1.7397,1.7175,1.8585,1.4253,1.2617,1.7175,top_oil_120,1.4253,hot_spot_140,1.2617,hot_spot_120
+Wolf_education_Laurinda,2016,Wolf,Education,1.5629,1.6889,1.8811,1.4407,1.2743,1.5629,aging,1.4407,hot_spot_140,1.2743,hot_spot_120
+Wolf_education_Vivian,2016,Wolf,Education,1.6185,1.6733,1.8801,1.4407,1.2748,1.6185,aging,1.4407,hot_spot_140,1.2748,hot_spot_120
+Wolf_office_Cary,2016,Wolf,Office,1.4622,1.5816,1.8077,1.3669,1.1991,1.4622,aging,1.3669,hot_spot_140,1.1991,hot_spot_120
+Wolf_office_Joana,2016,Wolf,Office,1.707,1.8056,1.9182,1.4779,1.3121,1.707,aging,1.4779,hot_spot_140,1.3121,hot_spot_120
+Wolf_office_Emanuel,2016,Wolf,Office,1.9632,1.8695,2.0619,1.5808,1.3992,1.8695,top_oil_120,1.5808,hot_spot_140,1.3992,hot_spot_120
+Wolf_education_Dorris,2016,Wolf,Education,1.6113,1.6847,1.8359,1.4099,1.2491,1.6113,aging,1.4099,hot_spot_140,1.2491,hot_spot_120
+Wolf_office_Bobbie,2016,Wolf,Office,1.5699,1.7139,1.8772,1.4469,1.2849,1.5699,aging,1.4469,hot_spot_140,1.2849,hot_spot_120
+Wolf_education_Cheryl,2016,Wolf,Education,1.7788,1.7623,1.9214,1.4929,1.3236,1.7623,top_oil_120,1.4929,hot_spot_140,1.3236,hot_spot_120
+Wolf_education_Arnulfo,2016,Wolf,Education,1.76,1.6977,1.8812,1.4418,1.2746,1.6977,top_oil_120,1.4418,hot_spot_140,1.2746,hot_spot_120
+Wolf_education_Clarissa,2016,Wolf,Education,1.6604,1.7722,1.912,1.4951,1.3376,1.6604,aging,1.4951,hot_spot_140,1.3376,hot_spot_120
+Wolf_office_Nadia,2016,Wolf,Office,1.7234,1.6125,1.8322,1.3896,1.2209,1.6125,top_oil_120,1.3896,hot_spot_140,1.2209,hot_spot_120
+Wolf_education_Loren,2016,Wolf,Education,1.5521,1.6886,1.8511,1.4258,1.2657,1.5521,aging,1.4258,hot_spot_140,1.2657,hot_spot_120
+Wolf_science_Alfreda,2016,Wolf,Technology/science,1.5104,1.5991,1.7777,1.3665,1.2114,1.5104,aging,1.3665,hot_spot_140,1.2114,hot_spot_120
+Wolf_office_Elisabeth,2016,Wolf,Office,1.3998,1.5311,1.7542,1.331,1.1699,1.3998,aging,1.331,hot_spot_140,1.1699,hot_spot_120
+Wolf_education_Joaquin,2016,Wolf,Education,1.4942,1.6325,1.8209,1.3989,1.2397,1.4942,aging,1.3989,hot_spot_140,1.2397,hot_spot_120
+Wolf_education_Tori,2016,Wolf,Education,1.7059,1.6829,1.8672,1.4207,1.2514,1.6829,top_oil_120,1.4207,hot_spot_140,1.2514,hot_spot_120
+Wolf_assembly_Elaine,2016,Wolf,Entertainment/public assembly,1.9143,1.8228,1.9253,1.4836,1.3173,1.8228,top_oil_120,1.4836,hot_spot_140,1.3173,hot_spot_120
+Wolf_education_Ursula,2016,Wolf,Education,1.612,1.6364,1.8243,1.3948,1.2323,1.612,aging,1.3948,hot_spot_140,1.2323,hot_spot_120
+Wolf_education_Bobby,2016,Wolf,Education,1.6325,1.7231,1.9139,1.4699,1.3024,1.6325,aging,1.4699,hot_spot_140,1.3024,hot_spot_120
+Wolf_retail_Marcella,2016,Wolf,Retail,1.7939,1.6732,1.8274,1.4165,1.2623,1.6732,top_oil_120,1.4165,hot_spot_140,1.2623,hot_spot_120
+Wolf_education_Josefa,2016,Wolf,Education,1.9951,2.128,2.2189,1.7174,1.5291,1.9951,aging,1.7174,hot_spot_140,1.5291,hot_spot_120
+Wolf_retail_Harriett,2016,Wolf,Retail,1.8807,1.8644,1.9443,1.5307,1.3767,1.8644,top_oil_120,1.5307,hot_spot_140,1.3767,hot_spot_120
+Wolf_education_Eulalia,2016,Wolf,Education,2.123,1.8662,2.1054,1.5968,1.4035,1.8662,top_oil_120,1.5968,hot_spot_140,1.4035,hot_spot_120
+Wolf_office_Haydee,2016,Wolf,Office,1.9345,1.8961,2.065,1.6091,1.4293,1.8961,top_oil_120,1.6091,hot_spot_140,1.4293,hot_spot_120
+Hog_education_Hallie,2016,Hog,Education,1.4732,1.6634,1.896,1.4427,1.2528,1.4732,aging,1.4427,hot_spot_140,1.2528,hot_spot_120
+Hog_education_Wayne,2016,Hog,Education,1.67,1.6882,1.9491,1.459,1.2714,1.67,aging,1.459,hot_spot_140,1.2714,hot_spot_120
+Hog_other_Noma,2016,Hog,Other,1.6973,1.855,2.1402,1.6022,1.3963,1.6973,aging,1.6022,hot_spot_140,1.3963,hot_spot_120
+Hog_office_Mari,2016,Hog,Office,1.8388,1.6728,1.8556,1.4054,1.2343,1.6728,top_oil_120,1.4054,hot_spot_140,1.2343,hot_spot_120
+Hog_services_Adrianna,2016,Hog,Services,1.8463,1.8571,1.9354,1.55,1.4079,1.8463,aging,1.55,hot_spot_140,1.4079,hot_spot_120
+Hog_office_Carri,2016,Hog,Office,1.5568,1.4812,1.7164,1.2781,1.1098,1.4812,top_oil_120,1.2781,hot_spot_140,1.1098,hot_spot_120
+Hog_lodging_Shanti,2016,Hog,Lodging/residential,1.7493,1.5501,1.7857,1.3329,1.1592,1.5501,top_oil_120,1.3329,hot_spot_140,1.1592,hot_spot_120
+Hog_education_Jordan,2016,Hog,Education,1.518,1.4805,1.7301,1.2828,1.1106,1.4805,top_oil_120,1.2828,hot_spot_140,1.1106,hot_spot_120
+Hog_warehouse_Louise,2016,Hog,Warehouse/storage,1.9586,1.9969,2.0505,1.6054,1.4381,1.9586,aging,1.6054,hot_spot_140,1.4381,hot_spot_120
+Hog_other_Tobias,2016,Hog,Other,1.7116,1.8508,1.9702,1.5274,1.353,1.7116,aging,1.5274,hot_spot_140,1.353,hot_spot_120
+Hog_parking_Antoinette,2016,Hog,Parking,1.7158,1.5605,1.7647,1.3227,1.1536,1.5605,top_oil_120,1.3227,hot_spot_140,1.1536,hot_spot_120
+Hog_office_Lavon,2016,Hog,Office,1.5486,1.4762,1.7134,1.2837,1.1126,1.4762,top_oil_120,1.2837,hot_spot_140,1.1126,hot_spot_120
+Hog_office_Almeda,2016,Hog,Office,1.7222,1.7993,1.9654,1.4754,1.2881,1.7222,aging,1.4754,hot_spot_140,1.2881,hot_spot_120
+Hog_office_Cornell,2016,Hog,Office,2.0827,1.9109,2.2484,1.6677,1.4437,1.9109,top_oil_120,1.6677,hot_spot_140,1.4437,hot_spot_120
+Hog_office_Sonny,2016,Hog,Office,1.4473,1.4396,1.6928,1.2546,1.0843,1.4396,top_oil_120,1.2546,hot_spot_140,1.0843,hot_spot_120
+Hog_office_Roger,2016,Hog,Office,1.382,1.4559,1.7018,1.2677,1.0977,1.382,aging,1.2677,hot_spot_140,1.0977,hot_spot_120
+Hog_office_Merilyn,2016,Hog,Office,1.6068,1.6337,1.8738,1.3971,1.2141,1.6068,aging,1.3971,hot_spot_140,1.2141,hot_spot_120
+Hog_office_Elizbeth,2016,Hog,Office,1.657,1.7812,2.0467,1.5453,1.3442,1.657,aging,1.5453,hot_spot_140,1.3442,hot_spot_120
+Hog_office_Marlena,2016,Hog,Office,1.9425,1.7361,1.98,1.4933,1.3076,1.7361,top_oil_120,1.4933,hot_spot_140,1.3076,hot_spot_120
+Hog_education_Donnie,2016,Hog,Education,1.5528,1.5268,1.788,1.3294,1.1522,1.5268,top_oil_120,1.3294,hot_spot_140,1.1522,hot_spot_120
+Hog_office_Shawnna,2016,Hog,Office,1.6351,1.6286,1.8558,1.379,1.1958,1.6286,top_oil_120,1.379,hot_spot_140,1.1958,hot_spot_120
+Hog_office_Valda,2016,Hog,Office,1.7029,1.5465,1.7594,1.3098,1.1371,1.5465,top_oil_120,1.3098,hot_spot_140,1.1371,hot_spot_120
+Hog_office_Candi,2016,Hog,Office,1.4195,1.5253,1.7646,1.3229,1.154,1.4195,aging,1.3229,hot_spot_140,1.154,hot_spot_120
+Hog_office_Corey,2016,Hog,Office,2.5161,2.7827,2.4093,1.8325,1.6139,2.4093,hot_spot_200,1.8325,hot_spot_140,1.6139,hot_spot_120
+Hog_office_Cordelia,2016,Hog,Office,1.6259,1.5539,1.7847,1.3284,1.1532,1.5539,top_oil_120,1.3284,hot_spot_140,1.1532,hot_spot_120
+Hog_office_Thomas,2016,Hog,Office,1.9231,1.8685,1.9627,1.5216,1.3561,1.8685,top_oil_120,1.5216,hot_spot_140,1.3561,hot_spot_120
+Hog_office_Sung,2016,Hog,Office,1.4618,1.4765,1.7239,1.2893,1.1131,1.4618,aging,1.2893,hot_spot_140,1.1131,hot_spot_120
+Hog_public_Kevin,2016,Hog,Public services,1.6689,1.489,1.7217,1.2906,1.1257,1.489,top_oil_120,1.2906,hot_spot_140,1.1257,hot_spot_120
+Hog_lodging_Shonda,2016,Hog,Lodging/residential,1.8455,1.8141,2.0087,1.5362,1.3575,1.8141,top_oil_120,1.5362,hot_spot_140,1.3575,hot_spot_120
+Hog_office_Marlene,2016,Hog,Office,1.627,1.5115,1.7467,1.3021,1.1315,1.5115,top_oil_120,1.3021,hot_spot_140,1.1315,hot_spot_120
+Hog_education_Casandra,2016,Hog,Education,1.3624,1.4709,1.7154,1.2907,1.1157,1.3624,aging,1.2907,hot_spot_140,1.1157,hot_spot_120
+Hog_services_Marshall,2016,Hog,Services,1.4763,1.4131,1.6687,1.2325,1.0641,1.4131,top_oil_120,1.2325,hot_spot_140,1.0641,hot_spot_120
+Hog_assembly_Letha,2016,Hog,Entertainment/public assembly,1.6727,1.6646,1.8648,1.4273,1.2572,1.6646,top_oil_120,1.4273,hot_spot_140,1.2572,hot_spot_120
+Hog_office_Sarah,2016,Hog,Office,1.4647,1.6083,1.816,1.3887,1.2139,1.4647,aging,1.3887,hot_spot_140,1.2139,hot_spot_120
+Hog_other_Lynette,2016,Hog,Other,2.2749,2.4705,2.2701,1.7641,1.5745,2.2701,hot_spot_200,1.7641,hot_spot_140,1.5745,hot_spot_120
+Hog_office_Sydney,2016,Hog,Office,1.5514,1.6277,1.8755,1.406,1.2264,1.5514,aging,1.406,hot_spot_140,1.2264,hot_spot_120
+Hog_office_Mack,2016,Hog,Office,2.196,2.176,2.2618,1.7216,1.5168,2.176,top_oil_120,1.7216,hot_spot_140,1.5168,hot_spot_120
+Hog_office_Terry,2016,Hog,Office,1.5095,1.4833,1.7386,1.2936,1.1202,1.4833,top_oil_120,1.2936,hot_spot_140,1.1202,hot_spot_120
+Hog_office_Buford,2016,Hog,Office,1.7242,1.6127,1.8159,1.3713,1.2019,1.6127,top_oil_120,1.3713,hot_spot_140,1.2019,hot_spot_120
+Hog_office_Patrick,2016,Hog,Office,1.5429,1.4733,1.7149,1.2787,1.111,1.4733,top_oil_120,1.2787,hot_spot_140,1.111,hot_spot_120
+Hog_office_Shawna,2016,Hog,Office,1.6183,1.7194,1.9025,1.4416,1.2663,1.6183,aging,1.4416,hot_spot_140,1.2663,hot_spot_120
+Hog_warehouse_Porsha,2016,Hog,Warehouse/storage,2.4229,2.521,2.2922,1.7806,1.5889,2.2922,hot_spot_200,1.7806,hot_spot_140,1.5889,hot_spot_120
+Hog_education_Janell,2016,Hog,Education,1.4814,1.4535,1.6958,1.2596,1.0918,1.4535,top_oil_120,1.2596,hot_spot_140,1.0918,hot_spot_120
+Hog_lodging_Mauricio,2016,Hog,Lodging/residential,1.4133,1.4914,1.749,1.2992,1.1262,1.4133,aging,1.2992,hot_spot_140,1.1262,hot_spot_120
+Hog_office_Miriam,2016,Hog,Office,1.5308,1.5414,1.7644,1.3224,1.1533,1.5308,aging,1.3224,hot_spot_140,1.1533,hot_spot_120
+Hog_health_Kesha,2016,Hog,Healthcare,1.8177,1.99,2.1535,1.6452,1.4529,1.8177,aging,1.6452,hot_spot_140,1.4529,hot_spot_120
+Hog_office_Guadalupe,2016,Hog,Office,1.7936,1.7881,1.923,1.47,1.2987,1.7881,top_oil_120,1.47,hot_spot_140,1.2987,hot_spot_120
+Hog_warehouse_Rosanna,2016,Hog,Warehouse/storage,1.6014,1.761,1.9186,1.4535,1.2767,1.6014,aging,1.4535,hot_spot_140,1.2767,hot_spot_120
+Hog_education_Madge,2016,Hog,Education,1.5569,1.6144,1.7953,1.3604,1.195,1.5569,aging,1.3604,hot_spot_140,1.195,hot_spot_120
+Hog_office_Migdalia,2016,Hog,Office,1.6958,1.5359,1.7588,1.3265,1.1617,1.5359,top_oil_120,1.3265,hot_spot_140,1.1617,hot_spot_120
+Hog_food_Morgan,2016,Hog,Food sales and service,1.6651,1.6112,1.8116,1.3712,1.2036,1.6112,top_oil_120,1.3712,hot_spot_140,1.2036,hot_spot_120
+Hog_services_Joe,2016,Hog,Services,1.6335,1.5743,1.8333,1.3576,1.1744,1.5743,top_oil_120,1.3576,hot_spot_140,1.1744,hot_spot_120
+Hog_industrial_Quentin,2016,Hog,Manufacturing/industrial,1.4359,1.4637,1.722,1.2738,1.1008,1.4359,aging,1.2738,hot_spot_140,1.1008,hot_spot_120
+Hog_office_Elsy,2016,Hog,Office,1.544,1.4852,1.722,1.2858,1.1183,1.4852,top_oil_120,1.2858,hot_spot_140,1.1183,hot_spot_120
+Hog_education_Rachael,2016,Hog,Education,1.5359,1.5346,1.774,1.3208,1.1468,1.5346,top_oil_120,1.3208,hot_spot_140,1.1468,hot_spot_120
+Hog_office_Joey,2016,Hog,Office,1.4993,1.5577,1.8007,1.3386,1.161,1.4993,aging,1.3386,hot_spot_140,1.161,hot_spot_120
+Hog_assembly_Colette,2016,Hog,Entertainment/public assembly,1.9343,1.7914,2.0773,1.5459,1.3419,1.7914,top_oil_120,1.5459,hot_spot_140,1.3419,hot_spot_120
+Hog_education_Josh,2016,Hog,Education,1.9921,1.9839,2.0343,1.6241,1.4725,1.9839,top_oil_120,1.6241,hot_spot_140,1.4725,hot_spot_120
+Hog_office_Napoleon,2016,Hog,Office,1.7625,1.7471,1.8933,1.4569,1.2924,1.7471,top_oil_120,1.4569,hot_spot_140,1.2924,hot_spot_120
+Hog_office_Lanell,2016,Hog,Office,1.6053,1.5906,1.8249,1.3694,1.1953,1.5906,top_oil_120,1.3694,hot_spot_140,1.1953,hot_spot_120
+Hog_education_Beth,2016,Hog,Education,1.77,1.6552,1.8386,1.393,1.2237,1.6552,top_oil_120,1.393,hot_spot_140,1.2237,hot_spot_120
+Hog_office_Bessie,2016,Hog,Office,1.639,1.5779,1.8495,1.3717,1.1878,1.5779,top_oil_120,1.3717,hot_spot_140,1.1878,hot_spot_120
+Hog_office_Randi,2016,Hog,Office,1.6388,1.6022,1.8691,1.3934,1.2109,1.6022,top_oil_120,1.3934,hot_spot_140,1.2109,hot_spot_120
+Hog_office_Marilyn,2016,Hog,Office,1.5669,1.5674,1.8088,1.3469,1.1695,1.5669,aging,1.3469,hot_spot_140,1.1695,hot_spot_120
+Hog_office_Catharine,2016,Hog,Office,1.4863,1.4745,1.7108,1.2841,1.121,1.4745,top_oil_120,1.2841,hot_spot_140,1.121,hot_spot_120
+Hog_office_Gustavo,2016,Hog,Office,1.6187,1.6329,1.8382,1.3946,1.2261,1.6187,aging,1.3946,hot_spot_140,1.2261,hot_spot_120
+Hog_office_Darline,2016,Hog,Office,2.1451,2.3802,2.251,1.7494,1.5614,2.1451,aging,1.7494,hot_spot_140,1.5614,hot_spot_120
+Hog_education_Sonia,2016,Hog,Education,1.4265,1.4324,1.6786,1.2468,1.0808,1.4265,aging,1.2468,hot_spot_140,1.0808,hot_spot_120
+Hog_office_Rolando,2016,Hog,Office,2.3053,2.4235,2.2488,1.7478,1.56,2.2488,hot_spot_200,1.7478,hot_spot_140,1.56,hot_spot_120
+Hog_office_Bill,2016,Hog,Office,1.5282,1.5565,1.837,1.3616,1.1782,1.5282,aging,1.3616,hot_spot_140,1.1782,hot_spot_120
+Hog_office_Man,2016,Hog,Office,1.4837,1.5032,1.7511,1.3058,1.1349,1.4837,aging,1.3058,hot_spot_140,1.1349,hot_spot_120
+Hog_office_Mike,2016,Hog,Office,1.6813,1.5857,1.8411,1.3634,1.1793,1.5857,top_oil_120,1.3634,hot_spot_140,1.1793,hot_spot_120
+Hog_office_Charla,2016,Hog,Office,1.4951,1.5589,1.7671,1.3394,1.1768,1.4951,aging,1.3394,hot_spot_140,1.1768,hot_spot_120
+Hog_office_Simon,2016,Hog,Office,1.7359,1.695,1.8703,1.4132,1.2392,1.695,top_oil_120,1.4132,hot_spot_140,1.2392,hot_spot_120
+Hog_office_Betsy,2016,Hog,Office,1.5024,1.4551,1.698,1.2661,1.1004,1.4551,top_oil_120,1.2661,hot_spot_140,1.1004,hot_spot_120
+Hog_lodging_Ora,2016,Hog,Lodging/residential,1.4778,1.5528,1.7499,1.3325,1.1742,1.4778,aging,1.3325,hot_spot_140,1.1742,hot_spot_120
+Hog_industrial_Mariah,2016,Hog,Manufacturing/industrial,1.6574,1.7421,1.9349,1.5088,1.3149,1.6574,aging,1.5088,hot_spot_140,1.3149,hot_spot_120
+Hog_office_Elnora,2016,Hog,Office,1.4233,1.6019,1.8188,1.3747,1.1975,1.4233,aging,1.3747,hot_spot_140,1.1975,hot_spot_120
+Hog_office_Elke,2016,Hog,Office,1.4862,1.5437,1.7912,1.3337,1.158,1.4862,aging,1.3337,hot_spot_140,1.158,hot_spot_120
+Hog_education_Luvenia,2016,Hog,Education,1.6384,1.6722,1.9261,1.4492,1.2671,1.6384,aging,1.4492,hot_spot_140,1.2671,hot_spot_120
+Hog_office_Mary,2016,Hog,Office,1.7266,1.6517,1.8374,1.3988,1.2307,1.6517,top_oil_120,1.3988,hot_spot_140,1.2307,hot_spot_120
+Hog_office_Alexis,2016,Hog,Office,1.6247,1.5286,1.7817,1.3283,1.1543,1.5286,top_oil_120,1.3283,hot_spot_140,1.1543,hot_spot_120
+Hog_health_Hisako,2016,Hog,Healthcare,1.4866,1.5819,1.8463,1.3751,1.1942,1.4866,aging,1.3751,hot_spot_140,1.1942,hot_spot_120
+Hog_parking_Marcus,2016,Hog,Parking,2.1302,2.2595,2.3553,1.8822,1.6554,2.1302,aging,1.8822,hot_spot_140,1.6554,hot_spot_120
+Hog_parking_Bernardo,2016,Hog,Parking,1.4759,1.5002,1.7507,1.305,1.1333,1.4759,aging,1.305,hot_spot_140,1.1333,hot_spot_120
+Hog_office_Leanne,2016,Hog,Office,1.4753,1.6321,1.8899,1.4205,1.2264,1.4753,aging,1.4205,hot_spot_140,1.2264,hot_spot_120
+Hog_office_Josefina,2016,Hog,Office,1.5514,1.7357,1.9468,1.4888,1.3068,1.5514,aging,1.4888,hot_spot_140,1.3068,hot_spot_120
+Hog_office_Nancie,2016,Hog,Office,1.6751,1.7272,1.9247,1.4683,1.2955,1.6751,aging,1.4683,hot_spot_140,1.2955,hot_spot_120
+Hog_education_Jared,2016,Hog,Education,1.9993,1.9027,1.9755,1.5097,1.3336,1.9027,top_oil_120,1.5097,hot_spot_140,1.3336,hot_spot_120
+Hog_health_Jenny,2016,Hog,Healthcare,1.7763,1.8607,2.0576,1.572,1.3882,1.7763,aging,1.572,hot_spot_140,1.3882,hot_spot_120
+Hog_office_Leon,2016,Hog,Office,1.8748,1.7628,1.9776,1.4855,1.2975,1.7628,top_oil_120,1.4855,hot_spot_140,1.2975,hot_spot_120
+Hog_office_Shon,2016,Hog,Office,1.6427,1.7437,1.9321,1.4624,1.2825,1.6427,aging,1.4624,hot_spot_140,1.2825,hot_spot_120
+Hog_office_Corie,2016,Hog,Office,1.7693,1.7271,1.9199,1.4733,1.2941,1.7271,top_oil_120,1.4733,hot_spot_140,1.2941,hot_spot_120
+Hog_education_Bruno,2016,Hog,Education,1.8492,2.0329,2.2511,1.7495,1.5448,1.8492,aging,1.7495,hot_spot_140,1.5448,hot_spot_120
+Hog_parking_Jean,2016,Hog,Parking,1.7909,1.8911,1.9657,1.5791,1.4368,1.7909,aging,1.5791,hot_spot_140,1.4368,hot_spot_120
+Hog_industrial_Jeremy,2016,Hog,Manufacturing/industrial,1.6028,1.7309,1.8852,1.46,1.2907,1.6028,aging,1.46,hot_spot_140,1.2907,hot_spot_120
+Hog_lodging_Nikki,2016,Hog,Lodging/residential,1.5426,1.5158,1.7374,1.3039,1.1338,1.5158,top_oil_120,1.3039,hot_spot_140,1.1338,hot_spot_120
+Hog_office_Catalina,2016,Hog,Office,2.2746,2.0586,2.2318,1.7036,1.5039,2.0586,top_oil_120,1.7036,hot_spot_140,1.5039,hot_spot_120
+Hog_lodging_Celeste,2016,Hog,Lodging/residential,1.6213,1.5862,1.778,1.3459,1.1815,1.5862,top_oil_120,1.3459,hot_spot_140,1.1815,hot_spot_120
+Hog_services_Kerrie,2016,Hog,Services,1.704,1.6095,1.8155,1.3675,1.1967,1.6095,top_oil_120,1.3675,hot_spot_140,1.1967,hot_spot_120
+Hog_education_Caridad,2016,Hog,Education,1.8379,1.7624,2.0739,1.5386,1.3324,1.7624,top_oil_120,1.5386,hot_spot_140,1.3324,hot_spot_120
+Hog_education_Roberto,2016,Hog,Education,1.5598,1.6763,1.8483,1.3969,1.225,1.5598,aging,1.3969,hot_spot_140,1.225,hot_spot_120
+Hog_lodging_Retha,2016,Hog,Lodging/residential,1.7097,1.6533,1.8956,1.4449,1.2513,1.6533,top_oil_120,1.4449,hot_spot_140,1.2513,hot_spot_120
+Hog_education_George,2016,Hog,Education,1.5714,1.6675,1.967,1.4571,1.2608,1.5714,aging,1.4571,hot_spot_140,1.2608,hot_spot_120
+Hog_public_Octavia,2016,Hog,Public services,1.5932,1.6568,1.8445,1.4075,1.242,1.5932,aging,1.4075,hot_spot_140,1.242,hot_spot_120
+Hog_office_Lizzie,2016,Hog,Office,1.4892,1.5913,1.7978,1.3587,1.1915,1.4892,aging,1.3587,hot_spot_140,1.1915,hot_spot_120
+Hog_assembly_Maribel,2016,Hog,Entertainment/public assembly,1.5033,1.5021,1.7501,1.3084,1.137,1.5021,top_oil_120,1.3084,hot_spot_140,1.137,hot_spot_120
+Hog_parking_Cliff,2016,Hog,Parking,1.5263,1.4635,1.705,1.2703,1.1011,1.4635,top_oil_120,1.2703,hot_spot_140,1.1011,hot_spot_120
+Hog_industrial_Jay,2016,Hog,Manufacturing/industrial,1.5141,1.6464,1.8252,1.3965,1.2323,1.5141,aging,1.3965,hot_spot_140,1.2323,hot_spot_120
+Hog_office_Myles,2016,Hog,Office,1.578,1.5234,1.7784,1.3168,1.1389,1.5234,top_oil_120,1.3168,hot_spot_140,1.1389,hot_spot_120
+Hog_education_Jewel,2016,Hog,Education,1.5847,1.4685,1.7162,1.2762,1.1071,1.4685,top_oil_120,1.2762,hot_spot_140,1.1071,hot_spot_120
+Hog_parking_Jeana,2016,Hog,Parking,2.2647,2.2798,2.3759,1.8822,1.6603,2.2647,aging,1.8822,hot_spot_140,1.6603,hot_spot_120
+Hog_lodging_Francisco,2016,Hog,Lodging/residential,1.5767,1.5648,1.7605,1.3343,1.1723,1.5648,top_oil_120,1.3343,hot_spot_140,1.1723,hot_spot_120
+Hog_education_Leandro,2016,Hog,Education,1.4313,1.4613,1.7023,1.2678,1.101,1.4313,aging,1.2678,hot_spot_140,1.101,hot_spot_120
+Hog_assembly_Dona,2016,Hog,Entertainment/public assembly,1.7177,1.6609,1.912,1.427,1.2391,1.6609,top_oil_120,1.427,hot_spot_140,1.2391,hot_spot_120
+Hog_industrial_Joanne,2016,Hog,Manufacturing/industrial,1.671,1.7083,1.8897,1.443,1.2625,1.671,aging,1.443,hot_spot_140,1.2625,hot_spot_120
+Hog_lodging_Brian,2016,Hog,Lodging/residential,1.9251,2.0694,2.203,1.7125,1.5287,1.9251,aging,1.7125,hot_spot_140,1.5287,hot_spot_120
+Hog_parking_Shannon,2016,Hog,Parking,1.8591,1.7965,1.908,1.5165,1.3715,1.7965,top_oil_120,1.5165,hot_spot_140,1.3715,hot_spot_120
+Hog_office_Eloise,2016,Hog,Office,1.3741,1.5034,1.7808,1.3193,1.1415,1.3741,aging,1.3193,hot_spot_140,1.1415,hot_spot_120
+Hog_office_Byron,2016,Hog,Office,1.4999,1.5557,1.8364,1.362,1.1795,1.4999,aging,1.362,hot_spot_140,1.1795,hot_spot_120
+Hog_public_Gerard,2016,Hog,Public services,1.5085,1.6451,1.8589,1.407,1.2351,1.5085,aging,1.407,hot_spot_140,1.2351,hot_spot_120
+Hog_assembly_Pedro,2016,Hog,Entertainment/public assembly,1.906,1.8978,1.9833,1.5695,1.416,1.8978,top_oil_120,1.5695,hot_spot_140,1.416,hot_spot_120
+Hog_office_Sherrie,2016,Hog,Office,1.6121,1.5321,1.7772,1.3256,1.152,1.5321,top_oil_120,1.3256,hot_spot_140,1.152,hot_spot_120
+Hog_education_Odell,2016,Hog,Education,1.3671,1.4186,1.6751,1.2412,1.074,1.3671,aging,1.2412,hot_spot_140,1.074,hot_spot_120
+Hog_education_Robert,2016,Hog,Education,1.6813,1.6274,1.8468,1.3983,1.2255,1.6274,top_oil_120,1.3983,hot_spot_140,1.2255,hot_spot_120
+Hog_lodging_Edgar,2016,Hog,Lodging/residential,1.6465,1.677,1.8991,1.4443,1.2717,1.6465,aging,1.4443,hot_spot_140,1.2717,hot_spot_120
+Hog_public_Brad,2016,Hog,Public services,1.4214,1.6367,1.88,1.43,1.2463,1.4214,aging,1.4214,aging,1.2463,hot_spot_120
+Hog_office_Emmanuel,2016,Hog,Office,1.878,1.7404,1.9789,1.5016,1.3153,1.7404,top_oil_120,1.5016,hot_spot_140,1.3153,hot_spot_120
+Hog_education_Haywood,2016,Hog,Education,2.4562,2.4972,2.2695,1.7273,1.5218,2.2695,hot_spot_200,1.7273,hot_spot_140,1.5218,hot_spot_120
+Hog_public_Crystal,2016,Hog,Public services,1.5968,1.474,1.7045,1.2743,1.1095,1.474,top_oil_120,1.2743,hot_spot_140,1.1095,hot_spot_120
+Hog_office_Cortney,2016,Hog,Office,1.6084,1.7511,1.9708,1.4894,1.3062,1.6084,aging,1.4894,hot_spot_140,1.3062,hot_spot_120
+Hog_office_Vera,2016,Hog,Office,2.3613,2.3591,2.2116,1.6895,1.492,2.2116,hot_spot_200,1.6895,hot_spot_140,1.492,hot_spot_120
+Hog_office_Richelle,2016,Hog,Office,1.4841,1.5745,1.833,1.3613,1.1799,1.4841,aging,1.3613,hot_spot_140,1.1799,hot_spot_120
+Hog_lodging_Hal,2016,Hog,Lodging/residential,1.5726,1.5772,1.7999,1.3621,1.1947,1.5726,aging,1.3621,hot_spot_140,1.1947,hot_spot_120
+Hog_assembly_Jasmine,2016,Hog,Entertainment/public assembly,1.439,1.4706,1.715,1.2719,1.1014,1.439,aging,1.2719,hot_spot_140,1.1014,hot_spot_120
+Hog_office_Garrett,2016,Hog,Office,1.7173,1.6551,1.8667,1.4092,1.2349,1.6551,top_oil_120,1.4092,hot_spot_140,1.2349,hot_spot_120
+Hog_office_Denita,2016,Hog,Office,1.643,1.6596,1.8425,1.3957,1.2259,1.643,aging,1.3957,hot_spot_140,1.2259,hot_spot_120
+Mouse_health_Modesto,2016,Mouse,Healthcare,1.5643,1.6155,1.8074,1.3752,1.2113,1.5643,aging,1.3752,hot_spot_140,1.2113,hot_spot_120
+Mouse_lodging_Vicente,2016,Mouse,Lodging/residential,1.6417,1.5133,1.7323,1.2963,1.1255,1.5133,top_oil_120,1.2963,hot_spot_140,1.1255,hot_spot_120
+Mouse_health_Justin,2016,Mouse,Healthcare,1.6114,1.61,1.8676,1.3979,1.218,1.61,top_oil_120,1.3979,hot_spot_140,1.218,hot_spot_120
+Mouse_health_Ileana,2016,Mouse,Healthcare,1.683,1.7615,1.9027,1.4843,1.3278,1.683,aging,1.4843,hot_spot_140,1.3278,hot_spot_120
+Mouse_health_Estela,2016,Mouse,Healthcare,1.5184,1.4986,1.7244,1.2856,1.1173,1.4986,top_oil_120,1.2856,hot_spot_140,1.1173,hot_spot_120
+Panther_parking_Lorriane,2017,Panther,Parking,1.9072,1.907,2.0561,1.5576,1.368,1.907,top_oil_120,1.5576,hot_spot_140,1.368,hot_spot_120
+Panther_lodging_Cora,2017,Panther,Lodging/residential,1.6687,1.7644,1.8926,1.4851,1.3331,1.6687,aging,1.4851,hot_spot_140,1.3331,hot_spot_120
+Panther_office_Hannah,2017,Panther,Office,2.1951,2.0303,2.1371,1.6384,1.4503,2.0303,top_oil_120,1.6384,hot_spot_140,1.4503,hot_spot_120
+Panther_lodging_Hattie,2017,Panther,Lodging/residential,1.3197,1.4714,1.7129,1.2756,1.1067,1.3197,aging,1.2756,hot_spot_140,1.1067,hot_spot_120
+Panther_education_Teofila,2017,Panther,Education,1.9676,1.9892,2.1134,1.6336,1.4533,1.9676,aging,1.6336,hot_spot_140,1.4533,hot_spot_120
+Panther_education_Jerome,2017,Panther,Education,1.2503,1.4748,1.7267,1.286,1.1168,1.2503,aging,1.2503,aging,1.1168,hot_spot_120
+Panther_retail_Felix,2017,Panther,Retail,1.4394,1.5735,1.8128,1.3532,1.177,1.4394,aging,1.3532,hot_spot_140,1.177,hot_spot_120
+Panther_parking_Asia,2017,Panther,Parking,1.2803,1.5601,1.778,1.3491,1.1862,1.2803,aging,1.2803,aging,1.1862,hot_spot_120
+Panther_education_Misty,2017,Panther,Education,1.6357,1.5866,1.8166,1.3735,1.2048,1.5866,top_oil_120,1.3735,hot_spot_140,1.2048,hot_spot_120
+Panther_retail_Gilbert,2017,Panther,Retail,1.322,1.5163,1.7359,1.3141,1.1535,1.322,aging,1.3141,hot_spot_140,1.1535,hot_spot_120
+Panther_office_Catherine,2017,Panther,Office,2.0378,1.9844,2.1415,1.6747,1.5005,1.9844,top_oil_120,1.6747,hot_spot_140,1.5005,hot_spot_120
+Panther_education_Tina,2017,Panther,Education,1.5968,1.5635,1.7704,1.3196,1.1466,1.5635,top_oil_120,1.3196,hot_spot_140,1.1466,hot_spot_120
+Panther_office_Patti,2017,Panther,Office,1.3912,1.5046,1.7487,1.3043,1.1327,1.3912,aging,1.3043,hot_spot_140,1.1327,hot_spot_120
+Panther_retail_Romeo,2017,Panther,Retail,1.3331,1.5149,1.7556,1.3162,1.1452,1.3331,aging,1.3162,hot_spot_140,1.1452,hot_spot_120
+Panther_office_Lauretta,2017,Panther,Office,1.4277,1.5908,1.8746,1.3904,1.2041,1.4277,aging,1.3904,hot_spot_140,1.2041,hot_spot_120
+Panther_parking_Alaina,2017,Panther,Parking,1.3294,1.6025,1.8315,1.3847,1.2146,1.3294,aging,1.3294,aging,1.2146,hot_spot_120
+Panther_office_Valarie,2017,Panther,Office,1.7699,1.7698,1.9376,1.5176,1.3509,1.7698,top_oil_120,1.5176,hot_spot_140,1.3509,hot_spot_120
+Panther_lodging_Blaine,2017,Panther,Lodging/residential,1.5605,1.6661,1.8714,1.3909,1.2061,1.5605,aging,1.3909,hot_spot_140,1.2061,hot_spot_120
+Panther_office_Karla,2017,Panther,Office,1.8436,1.8096,2.0152,1.5468,1.3701,1.8096,top_oil_120,1.5468,hot_spot_140,1.3701,hot_spot_120
+Panther_education_Quintin,2017,Panther,Education,2.113,2.1105,2.1716,1.6996,1.5233,2.1105,top_oil_120,1.6996,hot_spot_140,1.5233,hot_spot_120
+Panther_assembly_Pamella,2017,Panther,Entertainment/public assembly,1.5532,1.5023,1.7522,1.3014,1.128,1.5023,top_oil_120,1.3014,hot_spot_140,1.128,hot_spot_120
+Panther_office_Graham,2017,Panther,Office,1.4053,1.5076,1.7712,1.3171,1.1426,1.4053,aging,1.3171,hot_spot_140,1.1426,hot_spot_120
+Panther_office_Larry,2017,Panther,Office,1.519,1.6135,1.8654,1.3956,1.2086,1.519,aging,1.3956,hot_spot_140,1.2086,hot_spot_120
+Panther_lodging_Jorge,2017,Panther,Lodging/residential,1.4767,1.5206,1.738,1.3093,1.1458,1.4767,aging,1.3093,hot_spot_140,1.1458,hot_spot_120
+Panther_education_Violet,2017,Panther,Education,1.4054,1.4702,1.7103,1.2786,1.1133,1.4054,aging,1.2786,hot_spot_140,1.1133,hot_spot_120
+Panther_lodging_Edison,2017,Panther,Lodging/residential,1.3967,1.5021,1.7335,1.2987,1.1307,1.3967,aging,1.2987,hot_spot_140,1.1307,hot_spot_120
+Panther_office_Ruthie,2017,Panther,Office,1.395,1.595,1.8384,1.3851,1.2044,1.395,aging,1.3851,hot_spot_140,1.2044,hot_spot_120
+Panther_lodging_Awilda,2017,Panther,Lodging/residential,1.7374,1.778,1.9039,1.4938,1.3409,1.7374,aging,1.4938,hot_spot_140,1.3409,hot_spot_120
+Panther_lodging_Gale,2017,Panther,Lodging/residential,1.4764,1.6097,1.8161,1.4074,1.2298,1.4764,aging,1.4074,hot_spot_140,1.2298,hot_spot_120
+Panther_education_Edna,2017,Panther,Education,1.4272,1.5593,1.784,1.3422,1.1736,1.4272,aging,1.3422,hot_spot_140,1.1736,hot_spot_120
+Panther_lodging_Kara,2017,Panther,Lodging/residential,1.6529,1.7612,1.8862,1.4815,1.3306,1.6529,aging,1.4815,hot_spot_140,1.3306,hot_spot_120
+Panther_office_Garth,2017,Panther,Office,1.6489,1.7902,1.9295,1.5011,1.3406,1.6489,aging,1.5011,hot_spot_140,1.3406,hot_spot_120
+Panther_parking_Mellissa,2017,Panther,Parking,1.7597,1.9123,2.1025,1.6199,1.4348,1.7597,aging,1.6199,hot_spot_140,1.4348,hot_spot_120
+Panther_assembly_Carrol,2017,Panther,Entertainment/public assembly,1.8533,1.7656,1.9581,1.4792,1.2969,1.7656,top_oil_120,1.4792,hot_spot_140,1.2969,hot_spot_120
+Panther_lodging_Jana,2017,Panther,Lodging/residential,1.5132,1.6226,1.8233,1.3764,1.2043,1.5132,aging,1.3764,hot_spot_140,1.2043,hot_spot_120
+Panther_lodging_Myrtle,2017,Panther,Lodging/residential,1.5213,1.6491,1.8327,1.4028,1.2344,1.5213,aging,1.4028,hot_spot_140,1.2344,hot_spot_120
+Panther_education_Sophia,2017,Panther,Education,1.2956,1.5265,1.7606,1.3247,1.1534,1.2956,aging,1.2956,aging,1.1534,hot_spot_120
+Panther_office_Shauna,2017,Panther,Office,2.3591,2.297,2.237,1.7486,1.5662,2.237,hot_spot_200,1.7486,hot_spot_140,1.5662,hot_spot_120
+Panther_other_Bethel,2017,Panther,Other,1.6598,1.6421,1.8013,1.4018,1.2522,1.6421,top_oil_120,1.4018,hot_spot_140,1.2522,hot_spot_120
+Panther_lodging_Cornelia,2017,Panther,Lodging/residential,2.0237,1.8684,1.9876,1.4829,1.2895,1.8684,top_oil_120,1.4829,hot_spot_140,1.2895,hot_spot_120
+Panther_education_Hugh,2017,Panther,Education,1.189,1.4524,1.7024,1.2755,1.1046,1.189,aging,1.189,aging,1.1046,hot_spot_120
+Panther_lodging_Marisol,2017,Panther,Lodging/residential,1.7623,1.8025,1.908,1.497,1.3438,1.7623,aging,1.497,hot_spot_140,1.3438,hot_spot_120
+Panther_other_Bettie,2017,Panther,Other,1.4942,1.6122,1.799,1.3617,1.1953,1.4942,aging,1.3617,hot_spot_140,1.1953,hot_spot_120
+Panther_office_Jesus,2017,Panther,Office,1.4035,1.4645,1.7134,1.2726,1.1032,1.4035,aging,1.2726,hot_spot_140,1.1032,hot_spot_120
+Panther_office_Taryn,2017,Panther,Office,1.324,1.4877,1.7535,1.2989,1.1238,1.324,aging,1.2989,hot_spot_140,1.1238,hot_spot_120
+Panther_education_Annetta,2017,Panther,Education,2.0288,2.1024,2.1309,1.6673,1.4942,2.0288,aging,1.6673,hot_spot_140,1.4942,hot_spot_120
+Panther_office_Otto,2017,Panther,Office,1.5733,1.6736,1.9071,1.4489,1.275,1.5733,aging,1.4489,hot_spot_140,1.275,hot_spot_120
+Panther_lodging_Janice,2017,Panther,Lodging/residential,1.533,1.6143,1.8267,1.4075,1.2407,1.533,aging,1.4075,hot_spot_140,1.2407,hot_spot_120
+Panther_education_Ivan,2017,Panther,Education,2.0283,2.0518,2.186,1.7025,1.5146,2.0283,aging,1.7025,hot_spot_140,1.5146,hot_spot_120
+Panther_education_Alecia,2017,Panther,Education,1.8119,1.7586,1.9666,1.5068,1.3331,1.7586,top_oil_120,1.5068,hot_spot_140,1.3331,hot_spot_120
+Panther_office_Christian,2017,Panther,Office,1.5671,1.6646,1.9098,1.4476,1.2694,1.5671,aging,1.4476,hot_spot_140,1.2694,hot_spot_120
+Panther_education_Rosalie,2017,Panther,Education,1.3704,1.5201,1.7317,1.3061,1.1432,1.3704,aging,1.3061,hot_spot_140,1.1432,hot_spot_120
+Panther_lodging_Else,2017,Panther,Lodging/residential,1.7316,1.6358,1.8219,1.4111,1.2569,1.6358,top_oil_120,1.4111,hot_spot_140,1.2569,hot_spot_120
+Panther_lodging_Dianna,2017,Panther,Lodging/residential,1.6563,1.6859,1.8508,1.429,1.2703,1.6563,aging,1.429,hot_spot_140,1.2703,hot_spot_120
+Panther_office_Clementine,2017,Panther,Office,1.6434,1.6703,1.8244,1.4056,1.2479,1.6434,aging,1.4056,hot_spot_140,1.2479,hot_spot_120
+Panther_education_Neal,2017,Panther,Education,1.7012,1.7397,1.9488,1.4835,1.3071,1.7012,aging,1.4835,hot_spot_140,1.3071,hot_spot_120
+Panther_office_Danica,2017,Panther,Office,1.7565,1.676,1.8825,1.3988,1.2129,1.676,top_oil_120,1.3988,hot_spot_140,1.2129,hot_spot_120
+Panther_education_Mohammad,2017,Panther,Education,1.5012,1.5261,1.7757,1.3241,1.1508,1.5012,aging,1.3241,hot_spot_140,1.1508,hot_spot_120
+Panther_other_Lucina,2017,Panther,Other,1.2606,1.4955,1.7571,1.3121,1.1363,1.2606,aging,1.2606,aging,1.1363,hot_spot_120
+Panther_parking_Charlene,2017,Panther,Parking,1.4784,1.6657,1.8589,1.4097,1.2391,1.4784,aging,1.4097,hot_spot_140,1.2391,hot_spot_120
+Panther_lodging_Russell,2017,Panther,Lodging/residential,1.5412,1.5376,1.7598,1.3415,1.1813,1.5376,top_oil_120,1.3415,hot_spot_140,1.1813,hot_spot_120
+Panther_education_Enriqueta,2017,Panther,Education,2.2371,2.2903,2.2483,1.7708,1.5932,2.2371,aging,1.7708,hot_spot_140,1.5932,hot_spot_120
+Panther_assembly_David,2017,Panther,Entertainment/public assembly,1.7333,1.703,1.8604,1.412,1.2418,1.703,top_oil_120,1.412,hot_spot_140,1.2418,hot_spot_120
+Panther_education_Shelton,2017,Panther,Education,1.7903,1.8147,1.9631,1.5376,1.3787,1.7903,aging,1.5376,hot_spot_140,1.3787,hot_spot_120
+Panther_other_Lula,2017,Panther,Other,1.7567,1.7102,1.8704,1.4057,1.2282,1.7102,top_oil_120,1.4057,hot_spot_140,1.2282,hot_spot_120
+Panther_lodging_Fausto,2017,Panther,Lodging/residential,1.5946,1.5696,1.7918,1.3675,1.2067,1.5696,top_oil_120,1.3675,hot_spot_140,1.2067,hot_spot_120
+Panther_lodging_Alita,2017,Panther,Lodging/residential,1.4241,1.5798,1.7972,1.3573,1.1897,1.4241,aging,1.3573,hot_spot_140,1.1897,hot_spot_120
+Panther_education_Aurora,2017,Panther,Education,1.439,1.6182,1.878,1.4062,1.2221,1.439,aging,1.4062,hot_spot_140,1.2221,hot_spot_120
+Panther_lodging_Willa,2017,Panther,Lodging/residential,1.5482,1.6648,1.8247,1.4173,1.2586,1.5482,aging,1.4173,hot_spot_140,1.2586,hot_spot_120
+Panther_office_Antonette,2017,Panther,Office,1.6212,1.8227,1.9591,1.4817,1.3,1.6212,aging,1.4817,hot_spot_140,1.3,hot_spot_120
+Panther_office_Kristen,2017,Panther,Office,1.4397,1.4899,1.7104,1.2887,1.1279,1.4397,aging,1.2887,hot_spot_140,1.1279,hot_spot_120
+Panther_education_Vincent,2017,Panther,Education,1.618,1.6669,1.8566,1.3962,1.2204,1.618,aging,1.3962,hot_spot_140,1.2204,hot_spot_120
+Panther_parking_Stanley,2017,Panther,Parking,1.2735,1.5695,1.7904,1.3584,1.1943,1.2735,aging,1.2735,aging,1.1943,hot_spot_120
+Panther_retail_Rachel,2017,Panther,Retail,1.7261,1.6636,1.8705,1.386,1.1995,1.6636,top_oil_120,1.386,hot_spot_140,1.1995,hot_spot_120
+Panther_education_Mattie,2017,Panther,Education,1.6548,1.5581,1.7927,1.3396,1.166,1.5581,top_oil_120,1.3396,hot_spot_140,1.166,hot_spot_120
+Panther_education_Genevieve,2017,Panther,Education,1.5742,1.5517,1.7536,1.3243,1.1607,1.5517,top_oil_120,1.3243,hot_spot_140,1.1607,hot_spot_120
+Panther_lodging_Floyd,2017,Panther,Lodging/residential,1.3446,1.485,1.7447,1.2981,1.1253,1.3446,aging,1.2981,hot_spot_140,1.1253,hot_spot_120
+Panther_education_Diann,2017,Panther,Education,1.5614,1.5954,1.7905,1.3694,1.2062,1.5614,aging,1.3694,hot_spot_140,1.2062,hot_spot_120
+Panther_education_Emily,2017,Panther,Education,2.4027,2.4743,2.432,1.9022,1.7044,2.4027,aging,1.9022,hot_spot_140,1.7044,hot_spot_120
+Panther_education_Scarlett,2017,Panther,Education,1.948,1.7413,1.88,1.4225,1.2484,1.7413,top_oil_120,1.4225,hot_spot_140,1.2484,hot_spot_120
+Panther_education_Zelda,2017,Panther,Education,2.0533,2.1211,2.2847,1.7793,1.586,2.0533,aging,1.7793,hot_spot_140,1.586,hot_spot_120
+Panther_retail_Kristina,2017,Panther,Retail,1.5107,1.6526,1.8714,1.391,1.2064,1.5107,aging,1.391,hot_spot_140,1.2064,hot_spot_120
+Panther_lodging_Sonja,2017,Panther,Lodging/residential,1.3806,1.5141,1.7324,1.3051,1.1422,1.3806,aging,1.3051,hot_spot_140,1.1422,hot_spot_120
+Panther_office_Jeane,2017,Panther,Office,1.4798,1.4757,1.7254,1.2832,1.1132,1.4757,top_oil_120,1.2832,hot_spot_140,1.1132,hot_spot_120
+Panther_lodging_Teresita,2017,Panther,Lodging/residential,1.4494,1.5019,1.7287,1.2854,1.1151,1.4494,aging,1.2854,hot_spot_140,1.1151,hot_spot_120
+Panther_office_Lavinia,2017,Panther,Office,1.8256,1.8007,1.9797,1.5284,1.3586,1.8007,top_oil_120,1.5284,hot_spot_140,1.3586,hot_spot_120
+Panther_parking_Adela,2017,Panther,Parking,1.4462,1.767,2.0153,1.5261,1.3397,1.4462,aging,1.4462,aging,1.3397,hot_spot_120
+Panther_assembly_Denice,2017,Panther,Entertainment/public assembly,1.5345,1.5937,1.7961,1.3462,1.1741,1.5345,aging,1.3462,hot_spot_140,1.1741,hot_spot_120
+Panther_lodging_Kirk,2017,Panther,Lodging/residential,1.6823,1.7762,1.8932,1.4855,1.3334,1.6823,aging,1.4855,hot_spot_140,1.3334,hot_spot_120
+Panther_education_Gina,2017,Panther,Education,1.3063,1.4463,1.6969,1.2704,1.1037,1.3063,aging,1.2704,hot_spot_140,1.1037,hot_spot_120
+Panther_lodging_Kaitlin,2017,Panther,Lodging/residential,1.588,1.5284,1.7521,1.3045,1.1315,1.5284,top_oil_120,1.3045,hot_spot_140,1.1315,hot_spot_120
+Panther_assembly_Gwyneth,2017,Panther,Entertainment/public assembly,1.7256,1.5697,1.7806,1.3478,1.1832,1.5697,top_oil_120,1.3478,hot_spot_140,1.1832,hot_spot_120
+Panther_retail_Lester,2017,Panther,Retail,1.7252,1.6107,1.8033,1.3424,1.1654,1.6107,top_oil_120,1.3424,hot_spot_140,1.1654,hot_spot_120
+Panther_education_Karri,2017,Panther,Education,1.5005,1.4452,1.6913,1.2544,1.0862,1.4452,top_oil_120,1.2544,hot_spot_140,1.0862,hot_spot_120
+Panther_lodging_Edmond,2017,Panther,Lodging/residential,1.5606,1.5051,1.7311,1.2871,1.1165,1.5051,top_oil_120,1.2871,hot_spot_140,1.1165,hot_spot_120
+Panther_lodging_Tracie,2017,Panther,Lodging/residential,1.5746,1.6236,1.8441,1.3891,1.2156,1.5746,aging,1.3891,hot_spot_140,1.2156,hot_spot_120
+Panther_education_Cleopatra,2017,Panther,Education,2.1076,2.1972,2.3546,1.8397,1.6397,2.1076,aging,1.8397,hot_spot_140,1.6397,hot_spot_120
+Panther_other_Tyrone,2017,Panther,Other,1.3301,1.4541,1.6938,1.2608,1.0917,1.3301,aging,1.2608,hot_spot_140,1.0917,hot_spot_120
+Robin_public_Carolina,2017,Robin,Public services,1.6702,1.7982,1.9457,1.5254,1.3589,1.6702,aging,1.5254,hot_spot_140,1.3589,hot_spot_120
+Robin_lodging_Dorthy,2017,Robin,Lodging/residential,1.8523,1.9683,2.0376,1.5719,1.3966,1.8523,aging,1.5719,hot_spot_140,1.3966,hot_spot_120
+Robin_education_Zenia,2017,Robin,Education,1.6384,1.4751,1.7175,1.2737,1.1029,1.4751,top_oil_120,1.2737,hot_spot_140,1.1029,hot_spot_120
+Robin_office_Dina,2017,Robin,Office,1.6141,1.5824,1.7954,1.3558,1.1884,1.5824,top_oil_120,1.3558,hot_spot_140,1.1884,hot_spot_120
+Robin_education_Derick,2017,Robin,Education,1.5433,1.5325,1.7511,1.3232,1.1603,1.5325,top_oil_120,1.3232,hot_spot_140,1.1603,hot_spot_120
+Robin_education_Della,2017,Robin,Education,2.1993,2.1203,2.1876,1.7162,1.5404,2.1203,top_oil_120,1.7162,hot_spot_140,1.5404,hot_spot_120
+Robin_education_Leslie,2017,Robin,Education,1.6161,1.5263,1.7843,1.3235,1.146,1.5263,top_oil_120,1.3235,hot_spot_140,1.146,hot_spot_120
+Robin_office_Sammie,2017,Robin,Office,1.6644,1.7251,1.8707,1.4462,1.2865,1.6644,aging,1.4462,hot_spot_140,1.2865,hot_spot_120
+Robin_education_Mercedes,2017,Robin,Education,1.6888,1.5034,1.7427,1.2922,1.1188,1.5034,top_oil_120,1.2922,hot_spot_140,1.1188,hot_spot_120
+Robin_education_Julius,2017,Robin,Education,1.7321,1.7269,2.0182,1.4968,1.2961,1.7269,top_oil_120,1.4968,hot_spot_140,1.2961,hot_spot_120
+Robin_education_Lashandra,2017,Robin,Education,1.7141,1.5075,1.7427,1.2956,1.1238,1.5075,top_oil_120,1.2956,hot_spot_140,1.1238,hot_spot_120
+Robin_education_Lizbeth,2017,Robin,Education,1.703,1.5078,1.7474,1.2991,1.1247,1.5078,top_oil_120,1.2991,hot_spot_140,1.1247,hot_spot_120
+Robin_office_Gayle,2017,Robin,Office,1.6846,1.5579,1.7647,1.3189,1.1481,1.5579,top_oil_120,1.3189,hot_spot_140,1.1481,hot_spot_120
+Robin_office_Shirlene,2017,Robin,Office,1.6646,1.7718,1.9257,1.4826,1.2899,1.6646,aging,1.4826,hot_spot_140,1.2899,hot_spot_120
+Robin_education_Madeline,2017,Robin,Education,1.828,1.859,2.1759,1.6142,1.3978,1.828,aging,1.6142,hot_spot_140,1.3978,hot_spot_120
+Robin_lodging_Phillip,2017,Robin,Lodging/residential,1.8269,1.8107,1.9277,1.5161,1.3628,1.8107,top_oil_120,1.5161,hot_spot_140,1.3628,hot_spot_120
+Robin_education_Jasper,2017,Robin,Education,1.4985,1.4903,1.7493,1.2976,1.1238,1.4903,top_oil_120,1.2976,hot_spot_140,1.1238,hot_spot_120
+Robin_office_Wai,2017,Robin,Office,1.5813,1.5662,1.7678,1.3374,1.1737,1.5662,top_oil_120,1.3374,hot_spot_140,1.1737,hot_spot_120
+Robin_education_Terrance,2017,Robin,Education,1.6122,1.515,1.751,1.3077,1.1378,1.515,top_oil_120,1.3077,hot_spot_140,1.1378,hot_spot_120
+Robin_lodging_Elmer,2017,Robin,Lodging/residential,1.7877,1.8623,1.9734,1.5509,1.3935,1.7877,aging,1.5509,hot_spot_140,1.3935,hot_spot_120
+Robin_office_Addie,2017,Robin,Office,1.6605,1.5222,1.7686,1.3115,1.1356,1.5222,top_oil_120,1.3115,hot_spot_140,1.1356,hot_spot_120
+Robin_education_Cecilia,2017,Robin,Education,1.7529,1.5925,1.8307,1.361,1.1804,1.5925,top_oil_120,1.361,hot_spot_140,1.1804,hot_spot_120
+Robin_education_Kiera,2017,Robin,Education,1.6034,1.5266,1.7591,1.3108,1.137,1.5266,top_oil_120,1.3108,hot_spot_140,1.137,hot_spot_120
+Robin_lodging_Pricilla,2017,Robin,Lodging/residential,1.8157,1.8636,1.9759,1.5635,1.406,1.8157,aging,1.5635,hot_spot_140,1.406,hot_spot_120
+Robin_education_So,2017,Robin,Education,1.4248,1.5076,1.7784,1.3191,1.1424,1.4248,aging,1.3191,hot_spot_140,1.1424,hot_spot_120
+Robin_office_Maryann,2017,Robin,Office,1.5477,1.4425,1.6873,1.2514,1.0837,1.4425,top_oil_120,1.2514,hot_spot_140,1.0837,hot_spot_120
+Robin_office_Serena,2017,Robin,Office,1.7666,1.5475,1.7812,1.3243,1.1488,1.5475,top_oil_120,1.3243,hot_spot_140,1.1488,hot_spot_120
+Robin_education_Derrick,2017,Robin,Education,1.6224,1.5543,1.7892,1.3368,1.1635,1.5543,top_oil_120,1.3368,hot_spot_140,1.1635,hot_spot_120
+Robin_education_Megan,2017,Robin,Education,1.6314,1.7363,1.9609,1.4792,1.2925,1.6314,aging,1.4792,hot_spot_140,1.2925,hot_spot_120
+Robin_office_Adolph,2017,Robin,Office,1.6532,1.7749,1.9513,1.4944,1.313,1.6532,aging,1.4944,hot_spot_140,1.313,hot_spot_120
+Robin_office_Lindsay,2017,Robin,Office,1.7841,1.8079,1.9872,1.5427,1.3382,1.7841,aging,1.5427,hot_spot_140,1.3382,hot_spot_120
+Robin_education_Takako,2017,Robin,Education,1.5215,1.4509,1.7027,1.2663,1.0986,1.4509,top_oil_120,1.2663,hot_spot_140,1.0986,hot_spot_120
+Robin_lodging_Oliva,2017,Robin,Lodging/residential,1.8517,1.9106,1.9996,1.5794,1.4232,1.8517,aging,1.5794,hot_spot_140,1.4232,hot_spot_120
+Robin_office_Victor,2017,Robin,Office,1.5858,1.5641,1.7975,1.3423,1.1678,1.5641,top_oil_120,1.3423,hot_spot_140,1.1678,hot_spot_120
+Robin_education_Margarito,2017,Robin,Education,1.5167,1.4347,1.6831,1.2484,1.0811,1.4347,top_oil_120,1.2484,hot_spot_140,1.0811,hot_spot_120
+Robin_public_Cami,2017,Robin,Public services,1.4787,1.4838,1.7219,1.2804,1.1107,1.4787,aging,1.2804,hot_spot_140,1.1107,hot_spot_120
+Robin_education_Kristopher,2017,Robin,Education,1.6757,1.5172,1.758,1.3042,1.1291,1.5172,top_oil_120,1.3042,hot_spot_140,1.1291,hot_spot_120
+Robin_education_Billi,2017,Robin,Education,1.7207,1.5281,1.7544,1.3006,1.126,1.5281,top_oil_120,1.3006,hot_spot_140,1.126,hot_spot_120
+Robin_lodging_Celia,2017,Robin,Lodging/residential,1.8657,1.9746,2.0971,1.6258,1.4489,1.8657,aging,1.6258,hot_spot_140,1.4489,hot_spot_120
+Robin_office_Donald,2017,Robin,Office,1.6915,1.7392,1.9257,1.5014,1.3,1.6915,aging,1.5014,hot_spot_140,1.3,hot_spot_120
+Robin_assembly_Colleen,2017,Robin,Entertainment/public assembly,1.6287,1.7709,1.9615,1.5005,1.3261,1.6287,aging,1.5005,hot_spot_140,1.3261,hot_spot_120
+Robin_office_Soledad,2017,Robin,Office,1.9418,1.9192,2.037,1.6043,1.4433,1.9192,top_oil_120,1.6043,hot_spot_140,1.4433,hot_spot_120
+Robin_education_Audrea,2017,Robin,Education,1.4365,1.4869,1.72,1.2826,1.1106,1.4365,aging,1.2826,hot_spot_140,1.1106,hot_spot_120
+Robin_office_Saul,2017,Robin,Office,1.8564,1.7991,1.9316,1.5225,1.3703,1.7991,top_oil_120,1.5225,hot_spot_140,1.3703,hot_spot_120
+Robin_lodging_Donna,2017,Robin,Lodging/residential,1.9297,2.1257,2.1782,1.6833,1.4973,1.9297,aging,1.6833,hot_spot_140,1.4973,hot_spot_120
+Robin_office_Antonina,2017,Robin,Office,1.5146,1.4609,1.7111,1.2693,1.0993,1.4609,top_oil_120,1.2693,hot_spot_140,1.0993,hot_spot_120
+Robin_office_Zelma,2017,Robin,Office,1.5546,1.5776,1.8125,1.3439,1.1635,1.5546,aging,1.3439,hot_spot_140,1.1635,hot_spot_120
+Robin_lodging_Renea,2017,Robin,Lodging/residential,1.8059,2.0072,2.0878,1.6211,1.4449,1.8059,aging,1.6211,hot_spot_140,1.4449,hot_spot_120
+Robin_lodging_Armand,2017,Robin,Lodging/residential,1.7677,1.9022,1.9939,1.5566,1.3907,1.7677,aging,1.5566,hot_spot_140,1.3907,hot_spot_120
+Robin_education_Karyl,2017,Robin,Education,1.6368,1.4889,1.7292,1.2859,1.1144,1.4889,top_oil_120,1.2859,hot_spot_140,1.1144,hot_spot_120
+Robin_lodging_Janie,2017,Robin,Lodging/residential,1.754,1.8298,1.9191,1.523,1.3762,1.754,aging,1.523,hot_spot_140,1.3762,hot_spot_120
+Fox_lodging_Stephen,2017,Fox,Lodging/residential,1.4568,1.5251,1.7563,1.2893,1.1085,1.4568,aging,1.2893,hot_spot_140,1.1085,hot_spot_120
+Fox_education_Virginia,2017,Fox,Education,2.1452,2.0028,2.0676,1.6152,1.4463,2.0028,top_oil_120,1.6152,hot_spot_140,1.4463,hot_spot_120
+Fox_lodging_Stephan,2017,Fox,Lodging/residential,1.4052,1.4818,1.7472,1.285,1.1062,1.4052,aging,1.285,hot_spot_140,1.1062,hot_spot_120
+Fox_office_Israel,2017,Fox,Office,1.3927,1.4731,1.7487,1.2989,1.1083,1.3927,aging,1.2989,hot_spot_140,1.1083,hot_spot_120
+Fox_education_Lilly,2017,Fox,Education,1.3574,1.3653,1.6639,1.2071,1.029,1.3574,aging,1.2071,hot_spot_140,1.029,hot_spot_120
+Fox_education_Kris,2017,Fox,Education,1.4466,1.3815,1.6771,1.2183,1.0385,1.3815,top_oil_120,1.2183,hot_spot_140,1.0385,hot_spot_120
+Fox_lodging_Warren,2017,Fox,Lodging/residential,1.5161,1.5708,1.7934,1.324,1.1428,1.5161,aging,1.324,hot_spot_140,1.1428,hot_spot_120
+Fox_education_Andre,2017,Fox,Education,1.2531,1.3712,1.6862,1.2175,1.0341,1.2531,aging,1.2175,hot_spot_140,1.0341,hot_spot_120
+Fox_retail_Manie,2017,Fox,Retail,1.3366,1.4889,1.7332,1.3104,1.1176,1.3366,aging,1.3104,hot_spot_140,1.1176,hot_spot_120
+Fox_assembly_Emma,2017,Fox,Entertainment/public assembly,1.3727,1.443,1.7225,1.2595,1.0744,1.3727,aging,1.2595,hot_spot_140,1.0744,hot_spot_120
+Fox_education_Willis,2017,Fox,Education,1.1514,1.2967,1.6271,1.1739,0.98876,1.1514,aging,1.1514,aging,0.98876,hot_spot_120
+Fox_education_Charles,2017,Fox,Education,1.8071,1.6415,1.9302,1.4217,1.2158,1.6415,top_oil_120,1.4217,hot_spot_140,1.2158,hot_spot_120
+Fox_office_Gaylord,2017,Fox,Office,1.4549,1.3157,1.6389,1.1729,0.9872,1.3157,top_oil_120,1.1729,hot_spot_140,0.9872,hot_spot_120
+Fox_office_Margarita,2017,Fox,Office,1.376,1.3739,1.6844,1.2264,1.0467,1.3739,top_oil_120,1.2264,hot_spot_140,1.0467,hot_spot_120
+Fox_lodging_Frances,2017,Fox,Lodging/residential,1.2766,1.3653,1.6483,1.2061,1.0267,1.2766,aging,1.2061,hot_spot_140,1.0267,hot_spot_120
+Fox_office_Clayton,2017,Fox,Office,1.3997,1.3882,1.6749,1.2148,1.0353,1.3882,top_oil_120,1.2148,hot_spot_140,1.0353,hot_spot_120
+Fox_office_Demetrius,2017,Fox,Office,1.9653,1.8973,2.0125,1.5837,1.4224,1.8973,top_oil_120,1.5837,hot_spot_140,1.4224,hot_spot_120
+Fox_office_Berniece,2017,Fox,Office,1.75,1.774,1.9333,1.5086,1.3482,1.75,aging,1.5086,hot_spot_140,1.3482,hot_spot_120
+Fox_office_Susanne,2017,Fox,Office,1.5906,1.4848,1.8344,1.3058,1.0972,1.4848,top_oil_120,1.3058,hot_spot_140,1.0972,hot_spot_120
+Fox_office_Alice,2017,Fox,Office,1.2011,1.3083,1.6304,1.1672,0.98511,1.2011,aging,1.1672,hot_spot_140,0.98511,hot_spot_120
+Fox_education_Leota,2017,Fox,Education,1.4298,1.5294,1.7941,1.3509,1.1528,1.4298,aging,1.3509,hot_spot_140,1.1528,hot_spot_120
+Fox_assembly_Adrianne,2017,Fox,Entertainment/public assembly,1.4943,1.3841,1.6577,1.2173,1.0468,1.3841,top_oil_120,1.2173,hot_spot_140,1.0468,hot_spot_120
+Fox_lodging_Morris,2017,Fox,Lodging/residential,1.3323,1.4738,1.7665,1.3068,1.1199,1.3323,aging,1.3068,hot_spot_140,1.1199,hot_spot_120
+Fox_education_Theodore,2017,Fox,Education,1.1351,1.3316,1.6264,1.1838,1.0115,1.1351,aging,1.1351,aging,1.0115,hot_spot_120
+Fox_assembly_Gary,2017,Fox,Entertainment/public assembly,1.4001,1.5637,1.8094,1.3677,1.1685,1.4001,aging,1.3677,hot_spot_140,1.1685,hot_spot_120
+Fox_assembly_Bradley,2017,Fox,Entertainment/public assembly,1.6828,1.4604,1.7178,1.2631,1.0872,1.4604,top_oil_120,1.2631,hot_spot_140,1.0872,hot_spot_120
+Fox_office_Molly,2017,Fox,Office,1.6845,1.3947,1.7039,1.2147,1.0219,1.3947,top_oil_120,1.2147,hot_spot_140,1.0219,hot_spot_120
+Fox_education_Dewayne,2017,Fox,Education,1.559,1.5944,1.8847,1.4101,1.2168,1.559,aging,1.4101,hot_spot_140,1.2168,hot_spot_120
+Fox_assembly_Johnnie,2017,Fox,Entertainment/public assembly,1.2376,1.3377,1.6279,1.1791,1.0039,1.2376,aging,1.1791,hot_spot_140,1.0039,hot_spot_120
+Fox_education_Yolande,2017,Fox,Education,1.2389,1.4168,1.7116,1.2534,1.0756,1.2389,aging,1.2389,aging,1.0756,hot_spot_120
+Fox_education_Lesley,2017,Fox,Education,1.7558,1.7381,1.8967,1.4564,1.2902,1.7381,top_oil_120,1.4564,hot_spot_140,1.2902,hot_spot_120
+Fox_assembly_Renna,2017,Fox,Entertainment/public assembly,1.2309,1.3879,1.6832,1.2327,1.0509,1.2309,aging,1.2309,aging,1.0509,hot_spot_120
+Fox_lodging_Wallace,2017,Fox,Lodging/residential,1.2689,1.3747,1.6544,1.2103,1.0341,1.2689,aging,1.2103,hot_spot_140,1.0341,hot_spot_120
+Fox_education_Maris,2017,Fox,Education,1.4685,1.4677,1.7392,1.2768,1.0977,1.4677,top_oil_120,1.2768,hot_spot_140,1.0977,hot_spot_120
+Fox_warehouse_Pearl,2017,Fox,Warehouse/storage,1.7644,1.607,1.855,1.3685,1.1807,1.607,top_oil_120,1.3685,hot_spot_140,1.1807,hot_spot_120
+Fox_education_John,2017,Fox,Education,1.4373,1.3969,1.6934,1.2299,1.0493,1.3969,top_oil_120,1.2299,hot_spot_140,1.0493,hot_spot_120
+Fox_food_Scott,2017,Fox,Food sales and service,1.5857,1.6896,1.942,1.4847,1.2695,1.5857,aging,1.4847,hot_spot_140,1.2695,hot_spot_120
+Fox_education_Marcelina,2017,Fox,Education,2.1466,2.2474,2.1864,1.7143,1.5384,2.1466,aging,1.7143,hot_spot_140,1.5384,hot_spot_120
+Fox_utility_Marian,2017,Fox,Utility,1.759,1.6643,1.8919,1.3903,1.1919,1.6643,top_oil_120,1.3903,hot_spot_140,1.1919,hot_spot_120
+Fox_education_Sterling,2017,Fox,Education,1.4717,1.5277,1.8167,1.3296,1.1407,1.4717,aging,1.3296,hot_spot_140,1.1407,hot_spot_120
+Fox_education_Elvira,2017,Fox,Education,1.7955,1.821,1.9466,1.516,1.3547,1.7955,aging,1.516,hot_spot_140,1.3547,hot_spot_120
+Fox_lodging_Isabell,2017,Fox,Lodging/residential,1.514,1.6896,1.8952,1.4356,1.2419,1.514,aging,1.4356,hot_spot_140,1.2419,hot_spot_120
+Fox_education_Ollie,2017,Fox,Education,1.401,1.4709,1.7304,1.2761,1.1006,1.401,aging,1.2761,hot_spot_140,1.1006,hot_spot_120
+Fox_education_Elois,2017,Fox,Education,1.6073,1.4642,1.7227,1.2682,1.0925,1.4642,top_oil_120,1.2682,hot_spot_140,1.0925,hot_spot_120
+Fox_education_Melinda,2017,Fox,Education,1.276,1.3681,1.7021,1.2397,1.0464,1.276,aging,1.2397,hot_spot_140,1.0464,hot_spot_120
+Fox_education_Geoffrey,2017,Fox,Education,1.2952,1.3756,1.7049,1.2447,1.0477,1.2952,aging,1.2447,hot_spot_140,1.0477,hot_spot_120
+Fox_office_Brandy,2017,Fox,Office,1.5071,1.324,1.6468,1.1727,0.98563,1.324,top_oil_120,1.1727,hot_spot_140,0.98563,hot_spot_120
+Fox_public_Bart,2017,Fox,Public services,1.264,1.3427,1.641,1.1922,1.0174,1.264,aging,1.1922,hot_spot_140,1.0174,hot_spot_120
+Fox_lodging_Angla,2017,Fox,Lodging/residential,1.4176,1.4691,1.7301,1.2588,1.0753,1.4176,aging,1.2588,hot_spot_140,1.0753,hot_spot_120
+Fox_education_Tamika,2017,Fox,Education,1.4622,1.339,1.6536,1.196,1.0173,1.339,top_oil_120,1.196,hot_spot_140,1.0173,hot_spot_120
+Fox_office_Vicki,2017,Fox,Office,1.2968,1.3347,1.6357,1.1846,1.0085,1.2968,aging,1.1846,hot_spot_140,1.0085,hot_spot_120
+Fox_education_Janina,2017,Fox,Education,1.4978,1.5692,1.7842,1.357,1.1949,1.4978,aging,1.357,hot_spot_140,1.1949,hot_spot_120
+Fox_education_Burton,2017,Fox,Education,1.6052,1.5375,1.7654,1.3032,1.1248,1.5375,top_oil_120,1.3032,hot_spot_140,1.1248,hot_spot_120
+Fox_office_Karima,2017,Fox,Office,1.2746,1.4119,1.7029,1.2541,1.0714,1.2746,aging,1.2541,hot_spot_140,1.0714,hot_spot_120
+Fox_assembly_Lakeisha,2017,Fox,Entertainment/public assembly,1.6321,1.453,1.7605,1.2725,1.0817,1.453,top_oil_120,1.2725,hot_spot_140,1.0817,hot_spot_120
+Fox_assembly_Cathy,2017,Fox,Entertainment/public assembly,1.3655,1.4549,1.77,1.2942,1.1045,1.3655,aging,1.2942,hot_spot_140,1.1045,hot_spot_120
+Fox_office_Zachary,2017,Fox,Office,1.8562,1.8215,1.9339,1.5229,1.3699,1.8215,top_oil_120,1.5229,hot_spot_140,1.3699,hot_spot_120
+Fox_education_Gloria,2017,Fox,Education,1.1818,1.3126,1.6223,1.1796,0.99706,1.1818,aging,1.1796,hot_spot_140,0.99706,hot_spot_120
+Fox_education_Nilda,2017,Fox,Education,1.3711,1.4164,1.6773,1.2352,1.0644,1.3711,aging,1.2352,hot_spot_140,1.0644,hot_spot_120
+Fox_parking_Tommie,2017,Fox,Parking,1.2236,1.4315,1.7796,1.2764,1.0788,1.2236,aging,1.2236,aging,1.0788,hot_spot_120
+Fox_education_Ashli,2017,Fox,Education,1.6806,1.5428,1.7528,1.3286,1.1674,1.5428,top_oil_120,1.3286,hot_spot_140,1.1674,hot_spot_120
+Fox_office_Joy,2017,Fox,Office,1.3005,1.2771,1.6138,1.1512,0.9678,1.2771,top_oil_120,1.1512,hot_spot_140,0.9678,hot_spot_120
+Fox_public_Denny,2017,Fox,Public services,1.3116,1.345,1.6378,1.1845,0.99957,1.3116,aging,1.1845,hot_spot_140,0.99957,hot_spot_120
+Fox_health_Lorena,2017,Fox,Healthcare,1.8074,1.7584,1.928,1.4962,1.3342,1.7584,top_oil_120,1.4962,hot_spot_140,1.3342,hot_spot_120
+Fox_lodging_Helen,2017,Fox,Lodging/residential,1.4013,1.4492,1.7106,1.258,1.083,1.4013,aging,1.258,hot_spot_140,1.083,hot_spot_120
+Fox_education_Miguelina,2017,Fox,Education,1.7851,1.7499,2.0587,1.4994,1.2819,1.7499,top_oil_120,1.4994,hot_spot_140,1.2819,hot_spot_120
+Fox_education_Long,2017,Fox,Education,1.402,1.516,1.8167,1.3474,1.1532,1.402,aging,1.3474,hot_spot_140,1.1532,hot_spot_120
+Fox_education_Louie,2017,Fox,Education,1.4179,1.4961,1.7455,1.2946,1.1211,1.4179,aging,1.2946,hot_spot_140,1.1211,hot_spot_120
+Fox_lodging_Jina,2017,Fox,Lodging/residential,1.2881,1.459,1.7386,1.273,1.0924,1.2881,aging,1.273,hot_spot_140,1.0924,hot_spot_120
+Fox_education_Shaun,2017,Fox,Education,2.1989,2.1302,2.2159,1.7284,1.5462,2.1302,top_oil_120,1.7284,hot_spot_140,1.5462,hot_spot_120
+Fox_education_Kim,2017,Fox,Education,1.3678,1.3936,1.6944,1.239,1.0618,1.3678,aging,1.239,hot_spot_140,1.0618,hot_spot_120
+Fox_parking_Lynelle,2017,Fox,Parking,1.4839,1.6454,1.8934,1.4281,1.2335,1.4839,aging,1.4281,hot_spot_140,1.2335,hot_spot_120
+Fox_education_Otilia,2017,Fox,Education,1.1305,1.2588,1.5952,1.1395,0.95926,1.1305,aging,1.1305,aging,0.95926,hot_spot_120
+Fox_lodging_Alana,2017,Fox,Lodging/residential,1.4062,1.4189,1.6918,1.2406,1.0657,1.4062,aging,1.2406,hot_spot_140,1.0657,hot_spot_120
+Fox_assembly_Kathie,2017,Fox,Entertainment/public assembly,1.7902,1.8323,1.9483,1.509,1.3068,1.7902,aging,1.509,hot_spot_140,1.3068,hot_spot_120
+Fox_office_Easter,2017,Fox,Office,2.0922,2.1352,2.2123,1.7001,1.507,2.0922,aging,1.7001,hot_spot_140,1.507,hot_spot_120
+Fox_education_Tonya,2017,Fox,Education,1.3499,1.4379,1.7143,1.2679,1.092,1.3499,aging,1.2679,hot_spot_140,1.092,hot_spot_120
+Fox_assembly_Christie,2017,Fox,Entertainment/public assembly,1.4767,1.4147,1.7126,1.2382,1.0528,1.4147,top_oil_120,1.2382,hot_spot_140,1.0528,hot_spot_120
+Fox_office_Juana,2017,Fox,Office,1.9301,1.8237,1.9606,1.515,1.3475,1.8237,top_oil_120,1.515,hot_spot_140,1.3475,hot_spot_120
+Fox_assembly_Boyce,2017,Fox,Entertainment/public assembly,1.6489,1.4346,1.7005,1.2448,1.0681,1.4346,top_oil_120,1.2448,hot_spot_140,1.0681,hot_spot_120
+Fox_education_Eddy,2017,Fox,Education,1.5356,1.7156,1.8977,1.471,1.3108,1.5356,aging,1.471,hot_spot_140,1.3108,hot_spot_120
+Fox_education_Melvin,2017,Fox,Education,1.3853,1.369,1.6659,1.2103,1.0328,1.369,top_oil_120,1.2103,hot_spot_140,1.0328,hot_spot_120
+Fox_assembly_Audrey,2017,Fox,Entertainment/public assembly,1.7953,1.7209,1.926,1.4413,1.2557,1.7209,top_oil_120,1.4413,hot_spot_140,1.2557,hot_spot_120
+Fox_education_Eldon,2017,Fox,Education,1.1445,1.2491,1.5828,1.1293,0.95066,1.1445,aging,1.1293,hot_spot_140,0.95066,hot_spot_120
+Fox_education_Suzan,2017,Fox,Education,1.4947,1.4747,1.7228,1.2863,1.1173,1.4747,top_oil_120,1.2863,hot_spot_140,1.1173,hot_spot_120
+Fox_assembly_Cindy,2017,Fox,Entertainment/public assembly,1.4245,1.3811,1.6673,1.2074,1.0279,1.3811,top_oil_120,1.2074,hot_spot_140,1.0279,hot_spot_120
+Fox_education_Shirley,2017,Fox,Education,1.8812,1.7846,1.9849,1.5395,1.3703,1.7846,top_oil_120,1.5395,hot_spot_140,1.3703,hot_spot_120
+Fox_lodging_Winifred,2017,Fox,Lodging/residential,1.3156,1.4189,1.6804,1.2359,1.064,1.3156,aging,1.2359,hot_spot_140,1.064,hot_spot_120
+Fox_food_Francesco,2017,Fox,Food sales and service,1.507,1.4671,1.7096,1.2609,1.0876,1.4671,top_oil_120,1.2609,hot_spot_140,1.0876,hot_spot_120
+Fox_education_Claude,2017,Fox,Education,1.3258,1.5298,1.7799,1.3537,1.1654,1.3258,aging,1.3258,aging,1.1654,hot_spot_120
+Fox_assembly_Sheldon,2017,Fox,Entertainment/public assembly,1.4233,1.2862,1.5992,1.1448,0.96616,1.2862,top_oil_120,1.1448,hot_spot_140,0.96616,hot_spot_120
+Fox_education_Maureen,2017,Fox,Education,1.3654,1.3863,1.6622,1.2076,1.0304,1.3654,aging,1.2076,hot_spot_140,1.0304,hot_spot_120
+Fox_education_Dominique,2017,Fox,Education,1.2316,1.3295,1.6412,1.1888,1.0049,1.2316,aging,1.1888,hot_spot_140,1.0049,hot_spot_120
+Fox_office_Carson,2017,Fox,Office,1.5094,1.6164,1.802,1.3839,1.2261,1.5094,aging,1.3839,hot_spot_140,1.2261,hot_spot_120
+Fox_assembly_Cecelia,2017,Fox,Entertainment/public assembly,1.5171,1.3958,1.672,1.2107,1.0306,1.3958,top_oil_120,1.2107,hot_spot_140,1.0306,hot_spot_120
+Fox_office_Sheila,2017,Fox,Office,1.492,1.3692,1.6521,1.2039,1.0295,1.3692,top_oil_120,1.2039,hot_spot_140,1.0295,hot_spot_120
+Fox_education_Stacia,2017,Fox,Education,1.1825,1.3733,1.6819,1.2409,1.0444,1.1825,aging,1.1825,aging,1.0444,hot_spot_120
+Fox_education_Ray,2017,Fox,Education,1.6291,1.6878,1.8586,1.4494,1.2932,1.6291,aging,1.4494,hot_spot_140,1.2932,hot_spot_120
+Fox_education_Marlana,2017,Fox,Education,1.2632,1.359,1.6695,1.2115,1.0328,1.2632,aging,1.2115,hot_spot_140,1.0328,hot_spot_120
+Fox_education_Rudolph,2017,Fox,Education,1.4849,1.501,1.8151,1.3295,1.136,1.4849,aging,1.3295,hot_spot_140,1.136,hot_spot_120
+Fox_office_Thelma,2017,Fox,Office,1.2937,1.397,1.7041,1.2402,1.0597,1.2937,aging,1.2402,hot_spot_140,1.0597,hot_spot_120
+Fox_education_Leona,2017,Fox,Education,1.3218,1.3609,1.6585,1.2088,1.0333,1.3218,aging,1.2088,hot_spot_140,1.0333,hot_spot_120
+Fox_education_Kendrick,2017,Fox,Education,2.1585,2.0725,2.102,1.6371,1.4631,2.0725,top_oil_120,1.6371,hot_spot_140,1.4631,hot_spot_120
+Fox_public_Lauren,2017,Fox,Public services,1.3109,1.391,1.6585,1.2269,1.0605,1.3109,aging,1.2269,hot_spot_140,1.0605,hot_spot_120
+Fox_education_Heriberto,2017,Fox,Education,1.3891,1.3769,1.711,1.2292,1.0374,1.3769,top_oil_120,1.2292,hot_spot_140,1.0374,hot_spot_120
+Fox_public_Martin,2017,Fox,Public services,1.1951,1.3118,1.6588,1.1845,0.9959,1.1951,aging,1.1845,hot_spot_140,0.9959,hot_spot_120
+Fox_assembly_Leeanne,2017,Fox,Entertainment/public assembly,1.595,1.6136,1.8605,1.379,1.1936,1.595,aging,1.379,hot_spot_140,1.1936,hot_spot_120
+Fox_assembly_Tony,2017,Fox,Entertainment/public assembly,1.3593,1.4131,1.6893,1.2332,1.056,1.3593,aging,1.2332,hot_spot_140,1.056,hot_spot_120
+Fox_education_Carleen,2017,Fox,Education,1.6758,1.6857,2.0866,1.509,1.2686,1.6758,aging,1.509,hot_spot_140,1.2686,hot_spot_120
+Fox_office_Essie,2017,Fox,Office,1.5096,1.6462,1.8979,1.4138,1.2068,1.5096,aging,1.4138,hot_spot_140,1.2068,hot_spot_120
+Fox_parking_Felipa,2017,Fox,Parking,1.3276,1.448,1.7254,1.269,1.0925,1.3276,aging,1.269,hot_spot_140,1.0925,hot_spot_120
+Fox_public_Belle,2017,Fox,Public services,1.3077,1.3456,1.6358,1.1883,1.0139,1.3077,aging,1.1883,hot_spot_140,1.0139,hot_spot_120
+Fox_office_Rowena,2017,Fox,Office,1.408,1.3726,1.6851,1.2243,1.0446,1.3726,top_oil_120,1.2243,hot_spot_140,1.0446,hot_spot_120
+Fox_education_Cynthia,2017,Fox,Education,1.6782,1.7746,1.9129,1.484,1.323,1.6782,aging,1.484,hot_spot_140,1.323,hot_spot_120
+Fox_office_Bernard,2017,Fox,Office,1.4584,1.5762,1.7745,1.3449,1.1816,1.4584,aging,1.3449,hot_spot_140,1.1816,hot_spot_120
+Fox_education_Rosie,2017,Fox,Education,1.5508,1.6627,1.8324,1.422,1.2681,1.5508,aging,1.422,hot_spot_140,1.2681,hot_spot_120
+Fox_education_Shawanda,2017,Fox,Education,1.4671,1.2898,1.6092,1.1479,0.96614,1.2898,top_oil_120,1.1479,hot_spot_140,0.96614,hot_spot_120
+Fox_education_Henrietta,2017,Fox,Education,1.7129,1.6946,1.8887,1.3988,1.2058,1.6946,top_oil_120,1.3988,hot_spot_140,1.2058,hot_spot_120
+Fox_education_Virgil,2017,Fox,Education,1.2454,1.343,1.6636,1.206,1.0178,1.2454,aging,1.206,hot_spot_140,1.0178,hot_spot_120
+Fox_assembly_Dixie,2017,Fox,Entertainment/public assembly,1.4871,1.4367,1.7341,1.2594,1.0744,1.4367,top_oil_120,1.2594,hot_spot_140,1.0744,hot_spot_120
+Fox_education_Claire,2017,Fox,Education,1.339,1.4285,1.7669,1.2813,1.0898,1.339,aging,1.2813,hot_spot_140,1.0898,hot_spot_120
+Fox_education_Wendell,2017,Fox,Education,1.1418,1.3053,1.6107,1.1688,0.99398,1.1418,aging,1.1418,aging,0.99398,hot_spot_120
+Fox_public_Rhonda,2017,Fox,Public services,1.5609,1.6958,1.8849,1.4396,1.271,1.5609,aging,1.4396,hot_spot_140,1.271,hot_spot_120
+Fox_education_Etta,2017,Fox,Education,1.3724,1.2829,1.6103,1.1488,0.96701,1.2829,top_oil_120,1.1488,hot_spot_140,0.96701,hot_spot_120
+Fox_religion_Maurice,2017,Fox,Religious worship,1.2816,1.2998,1.6078,1.1643,0.98519,1.2816,aging,1.1643,hot_spot_140,0.98519,hot_spot_120
+Fox_assembly_Terrell,2017,Fox,Entertainment/public assembly,1.9468,1.7848,1.9393,1.4696,1.2911,1.7848,top_oil_120,1.4696,hot_spot_140,1.2911,hot_spot_120
+Fox_education_Delma,2017,Fox,Education,1.5542,1.6328,1.8911,1.4107,1.2213,1.5542,aging,1.4107,hot_spot_140,1.2213,hot_spot_120
+Fox_office_Edythe,2017,Fox,Office,1.352,1.3766,1.6651,1.2118,1.0353,1.352,aging,1.2118,hot_spot_140,1.0353,hot_spot_120
+Fox_assembly_Carlos,2017,Fox,Entertainment/public assembly,1.705,1.7541,1.9233,1.4058,1.205,1.705,aging,1.4058,hot_spot_140,1.205,hot_spot_120
+Fox_education_Jaclyn,2017,Fox,Education,1.4628,1.3609,1.6768,1.2155,1.0338,1.3609,top_oil_120,1.2155,hot_spot_140,1.0338,hot_spot_120
+Fox_office_Yong,2017,Fox,Office,1.6275,1.746,1.8994,1.4875,1.328,1.6275,aging,1.4875,hot_spot_140,1.328,hot_spot_120
+Bear_public_Orville,2017,Bear,Public services,1.5789,1.4413,1.7014,1.2495,1.0731,1.4413,top_oil_120,1.2495,hot_spot_140,1.0731,hot_spot_120
+Bear_education_Lidia,2017,Bear,Education,1.628,1.7093,1.8841,1.4436,1.2772,1.628,aging,1.4436,hot_spot_140,1.2772,hot_spot_120
+Bear_education_Nanette,2017,Bear,Education,1.6038,1.4676,1.7038,1.267,1.0991,1.4676,top_oil_120,1.267,hot_spot_140,1.0991,hot_spot_120
+Bear_education_Lewis,2017,Bear,Education,1.5786,1.6854,1.9077,1.4413,1.2557,1.5786,aging,1.4413,hot_spot_140,1.2557,hot_spot_120
+Bear_science_Alison,2017,Bear,Technology/science,1.3396,1.3864,1.6702,1.2276,1.0547,1.3396,aging,1.2276,hot_spot_140,1.0547,hot_spot_120
+Bear_education_Darrell,2017,Bear,Education,1.559,1.6807,1.8909,1.4461,1.2578,1.559,aging,1.4461,hot_spot_140,1.2578,hot_spot_120
+Bear_education_Thuy,2017,Bear,Education,1.5436,1.5541,1.829,1.3762,1.1847,1.5436,aging,1.3762,hot_spot_140,1.1847,hot_spot_120
+Bear_lodging_Erick,2017,Bear,Lodging/residential,1.6713,1.6729,1.834,1.4245,1.2709,1.6713,aging,1.4245,hot_spot_140,1.2709,hot_spot_120
+Bear_education_Mara,2017,Bear,Education,1.364,1.465,1.7421,1.2863,1.1052,1.364,aging,1.2863,hot_spot_140,1.1052,hot_spot_120
+Bear_education_Bulah,2017,Bear,Education,1.4075,1.373,1.6462,1.2075,1.0375,1.373,top_oil_120,1.2075,hot_spot_140,1.0375,hot_spot_120
+Bear_lodging_Evan,2017,Bear,Lodging/residential,1.5347,1.5988,1.8315,1.3687,1.1915,1.5347,aging,1.3687,hot_spot_140,1.1915,hot_spot_120
+Bear_education_Iris,2017,Bear,Education,1.7406,1.7437,1.897,1.4747,1.3165,1.7406,aging,1.4747,hot_spot_140,1.3165,hot_spot_120
+Bear_education_Rebecca,2017,Bear,Education,1.4179,1.4633,1.7069,1.2678,1.099,1.4179,aging,1.2678,hot_spot_140,1.099,hot_spot_120
+Bear_education_Herb,2017,Bear,Education,1.8022,1.7804,2.0047,1.5079,1.3182,1.7804,top_oil_120,1.5079,hot_spot_140,1.3182,hot_spot_120
+Bear_education_Tara,2017,Bear,Education,1.9198,1.8508,1.9717,1.5369,1.3741,1.8508,top_oil_120,1.5369,hot_spot_140,1.3741,hot_spot_120
+Bear_education_Augusta,2017,Bear,Education,1.4611,1.639,1.8089,1.3907,1.233,1.4611,aging,1.3907,hot_spot_140,1.233,hot_spot_120
+Bear_education_Maryjane,2017,Bear,Education,1.4198,1.3998,1.6872,1.2375,1.0633,1.3998,top_oil_120,1.2375,hot_spot_140,1.0633,hot_spot_120
+Bear_education_Curtis,2017,Bear,Education,1.5146,1.533,1.747,1.3207,1.15,1.5146,aging,1.3207,hot_spot_140,1.15,hot_spot_120
+Bear_education_Arnold,2017,Bear,Education,1.7189,1.6502,1.8197,1.3958,1.2357,1.6502,top_oil_120,1.3958,hot_spot_140,1.2357,hot_spot_120
+Bear_education_Chana,2017,Bear,Education,1.5392,1.683,1.8359,1.4189,1.2593,1.5392,aging,1.4189,hot_spot_140,1.2593,hot_spot_120
+Bear_education_Sandy,2017,Bear,Education,1.5586,1.6615,1.8416,1.402,1.2353,1.5586,aging,1.402,hot_spot_140,1.2353,hot_spot_120
+Bear_parking_Bridget,2017,Bear,Parking,1.7143,1.6543,1.8679,1.4077,1.2297,1.6543,top_oil_120,1.4077,hot_spot_140,1.2297,hot_spot_120
+Bear_education_Holly,2017,Bear,Education,1.8404,1.752,1.9435,1.4916,1.3206,1.752,top_oil_120,1.4916,hot_spot_140,1.3206,hot_spot_120
+Bear_education_Gavin,2017,Bear,Education,1.3599,1.4473,1.7431,1.2792,1.0991,1.3599,aging,1.2792,hot_spot_140,1.0991,hot_spot_120
+Bear_education_Paola,2017,Bear,Education,1.738,1.6168,1.8708,1.3772,1.1864,1.6168,top_oil_120,1.3772,hot_spot_140,1.1864,hot_spot_120
+Bear_education_Santos,2017,Bear,Education,1.9534,1.8861,2.1273,1.645,1.4321,1.8861,top_oil_120,1.645,hot_spot_140,1.4321,hot_spot_120
+Bear_parking_Bruce,2017,Bear,Parking,1.4541,1.6778,1.8377,1.4172,1.2385,1.4541,aging,1.4172,hot_spot_140,1.2385,hot_spot_120
+Bear_education_Lorie,2017,Bear,Education,1.4729,1.4741,1.7088,1.2727,1.1052,1.4729,aging,1.2727,hot_spot_140,1.1052,hot_spot_120
+Bear_education_Merrill,2017,Bear,Education,1.5859,1.5633,1.7829,1.3394,1.1641,1.5633,top_oil_120,1.3394,hot_spot_140,1.1641,hot_spot_120
+Bear_education_Oscar,2017,Bear,Education,1.626,1.5669,1.7944,1.3483,1.1769,1.5669,top_oil_120,1.3483,hot_spot_140,1.1769,hot_spot_120
+Bear_assembly_Jose,2017,Bear,Entertainment/public assembly,1.6569,1.6128,1.818,1.3706,1.2,1.6128,top_oil_120,1.3706,hot_spot_140,1.2,hot_spot_120
+Bear_education_Marta,2017,Bear,Education,1.5883,1.629,1.8436,1.3795,1.2018,1.5883,aging,1.3795,hot_spot_140,1.2018,hot_spot_120
+Bear_lodging_Dannie,2017,Bear,Lodging/residential,2.0027,1.8876,1.9948,1.5534,1.3882,1.8876,top_oil_120,1.5534,hot_spot_140,1.3882,hot_spot_120
+Bear_education_Danna,2017,Bear,Education,1.5212,1.4773,1.7232,1.2707,1.096,1.4773,top_oil_120,1.2707,hot_spot_140,1.096,hot_spot_120
+Bear_education_Destiny,2017,Bear,Education,1.8673,1.7361,2.0101,1.494,1.2871,1.7361,top_oil_120,1.494,hot_spot_140,1.2871,hot_spot_120
+Bear_education_Patricia,2017,Bear,Education,1.3731,1.4932,1.7319,1.2965,1.1298,1.3731,aging,1.2965,hot_spot_140,1.1298,hot_spot_120
+Bear_assembly_Danial,2017,Bear,Entertainment/public assembly,1.555,1.4939,1.7301,1.2738,1.0975,1.4939,top_oil_120,1.2738,hot_spot_140,1.0975,hot_spot_120
+Bear_education_Lila,2017,Bear,Education,1.3383,1.489,1.7372,1.2972,1.1273,1.3383,aging,1.2972,hot_spot_140,1.1273,hot_spot_120
+Bear_education_Zandra,2017,Bear,Education,1.3877,1.3927,1.6583,1.2249,1.0576,1.3877,aging,1.2249,hot_spot_140,1.0576,hot_spot_120
+Bear_education_Elise,2017,Bear,Education,1.7538,1.7747,1.959,1.4876,1.3086,1.7538,aging,1.4876,hot_spot_140,1.3086,hot_spot_120
+Bear_education_Bob,2017,Bear,Education,1.5434,1.5985,1.8734,1.3931,1.2086,1.5434,aging,1.3931,hot_spot_140,1.2086,hot_spot_120
+Bear_education_Sharon,2017,Bear,Education,1.4558,1.5432,1.8066,1.3418,1.1622,1.4558,aging,1.3418,hot_spot_140,1.1622,hot_spot_120
+Bear_education_Yuri,2017,Bear,Education,1.6634,1.7523,1.9223,1.4791,1.3121,1.6634,aging,1.4791,hot_spot_140,1.3121,hot_spot_120
+Bear_education_Wilton,2017,Bear,Education,1.4559,1.4726,1.7408,1.2831,1.1056,1.4559,aging,1.2831,hot_spot_140,1.1056,hot_spot_120
+Bear_education_Fannie,2017,Bear,Education,1.3641,1.3689,1.6383,1.2086,1.0427,1.3641,aging,1.2086,hot_spot_140,1.0427,hot_spot_120
+Bear_education_Chad,2017,Bear,Education,1.5171,1.4264,1.6977,1.245,1.0696,1.4264,top_oil_120,1.245,hot_spot_140,1.0696,hot_spot_120
+Bear_assembly_Genia,2017,Bear,Entertainment/public assembly,1.7103,1.6722,1.8442,1.4149,1.2529,1.6722,top_oil_120,1.4149,hot_spot_140,1.2529,hot_spot_120
+Bear_education_Derek,2017,Bear,Education,1.5142,1.562,1.7765,1.3415,1.1758,1.5142,aging,1.3415,hot_spot_140,1.1758,hot_spot_120
+Bear_education_Carlo,2017,Bear,Education,2.0109,1.8224,2.0761,1.5202,1.3047,1.8224,top_oil_120,1.5202,hot_spot_140,1.3047,hot_spot_120
+Bear_education_Pattie,2017,Bear,Education,1.5597,1.489,1.7442,1.2887,1.11,1.489,top_oil_120,1.2887,hot_spot_140,1.11,hot_spot_120
+Bear_science_Eleanor,2017,Bear,Technology/science,1.511,1.4401,1.7108,1.2582,1.0832,1.4401,top_oil_120,1.2582,hot_spot_140,1.0832,hot_spot_120
+Bear_public_Jocelyn,2017,Bear,Public services,1.5323,1.5141,1.7621,1.3289,1.1456,1.5141,top_oil_120,1.3289,hot_spot_140,1.1456,hot_spot_120
+Bear_assembly_Ruby,2017,Bear,Entertainment/public assembly,1.6241,1.7307,1.891,1.4568,1.2933,1.6241,aging,1.4568,hot_spot_140,1.2933,hot_spot_120
+Bear_public_Arlean,2017,Bear,Public services,1.5313,1.5125,1.7461,1.3028,1.1313,1.5125,top_oil_120,1.3028,hot_spot_140,1.1313,hot_spot_120
+Bear_education_Marsha,2017,Bear,Education,1.7058,1.7755,1.9493,1.5001,1.3308,1.7058,aging,1.5001,hot_spot_140,1.3308,hot_spot_120
+Bear_education_Chun,2017,Bear,Education,1.5024,1.4934,1.7453,1.3075,1.1289,1.4934,top_oil_120,1.3075,hot_spot_140,1.1289,hot_spot_120
+Bear_education_Clint,2017,Bear,Education,1.5518,1.6736,1.9106,1.4188,1.2297,1.5518,aging,1.4188,hot_spot_140,1.2297,hot_spot_120
+Bear_education_Owen,2017,Bear,Education,1.4644,1.6541,1.8381,1.4161,1.2535,1.4644,aging,1.4161,hot_spot_140,1.2535,hot_spot_120
+Bear_assembly_Harry,2017,Bear,Entertainment/public assembly,1.7475,1.7339,1.891,1.4473,1.2796,1.7339,top_oil_120,1.4473,hot_spot_140,1.2796,hot_spot_120
+Bear_education_Herman,2017,Bear,Education,1.8469,1.7749,1.947,1.5009,1.333,1.7749,top_oil_120,1.5009,hot_spot_140,1.333,hot_spot_120
+Bear_education_Katy,2017,Bear,Education,1.5544,1.5178,1.7338,1.3043,1.137,1.5178,top_oil_120,1.3043,hot_spot_140,1.137,hot_spot_120
+Bear_education_Laurette,2017,Bear,Education,1.3791,1.6102,1.8147,1.38,1.215,1.3791,aging,1.3791,aging,1.215,hot_spot_120
+Bear_education_Leonel,2017,Bear,Education,1.6569,1.436,1.6916,1.2401,1.0652,1.436,top_oil_120,1.2401,hot_spot_140,1.0652,hot_spot_120
+Bear_education_Val,2017,Bear,Education,1.4454,1.6679,1.8373,1.423,1.2648,1.4454,aging,1.423,hot_spot_140,1.2648,hot_spot_120
+Bear_public_Lowell,2017,Bear,Public services,1.477,1.4604,1.7415,1.2771,1.0972,1.4604,top_oil_120,1.2771,hot_spot_140,1.0972,hot_spot_120
+Bear_education_Marie,2017,Bear,Education,1.6665,1.7775,1.9722,1.5102,1.3267,1.6665,aging,1.5102,hot_spot_140,1.3267,hot_spot_120
+Bear_education_Benjamin,2017,Bear,Education,1.9723,1.9441,2.0744,1.6126,1.4395,1.9441,top_oil_120,1.6126,hot_spot_140,1.4395,hot_spot_120
+Bear_education_Austin,2017,Bear,Education,1.6524,1.5219,1.7623,1.2954,1.1125,1.5219,top_oil_120,1.2954,hot_spot_140,1.1125,hot_spot_120
+Bear_education_Bonita,2017,Bear,Education,1.839,1.774,1.8925,1.4616,1.2996,1.774,top_oil_120,1.4616,hot_spot_140,1.2996,hot_spot_120
+Bear_education_Wm,2017,Bear,Education,1.5948,1.7312,1.8785,1.4545,1.2885,1.5948,aging,1.4545,hot_spot_140,1.2885,hot_spot_120
+Bear_education_Shelley,2017,Bear,Education,1.4396,1.5866,1.818,1.3598,1.1828,1.4396,aging,1.3598,hot_spot_140,1.1828,hot_spot_120
+Bear_assembly_Roxy,2017,Bear,Entertainment/public assembly,1.6472,1.6715,1.8371,1.4199,1.263,1.6472,aging,1.4199,hot_spot_140,1.263,hot_spot_120
+Bear_education_Alvaro,2017,Bear,Education,1.4224,1.4703,1.7033,1.2719,1.1065,1.4224,aging,1.2719,hot_spot_140,1.1065,hot_spot_120
+Bear_utility_Sidney,2017,Bear,Utility,1.3599,1.5187,1.7548,1.333,1.1685,1.3599,aging,1.333,hot_spot_140,1.1685,hot_spot_120
+Bear_parking_Gordon,2017,Bear,Parking,1.1837,1.3978,1.6837,1.2416,1.07,1.1837,aging,1.1837,aging,1.07,hot_spot_120
+Bear_public_Valorie,2017,Bear,Public services,1.4463,1.5275,1.79,1.318,1.1355,1.4463,aging,1.318,hot_spot_140,1.1355,hot_spot_120
+Bear_education_Benita,2017,Bear,Education,1.3443,1.4026,1.6624,1.2331,1.0679,1.3443,aging,1.2331,hot_spot_140,1.0679,hot_spot_120
+Bear_assembly_Beatrice,2017,Bear,Entertainment/public assembly,1.5933,1.6729,1.8251,1.409,1.2525,1.5933,aging,1.409,hot_spot_140,1.2525,hot_spot_120
+Bear_assembly_Angel,2017,Bear,Entertainment/public assembly,1.7479,1.7565,1.9164,1.4823,1.3192,1.7479,aging,1.4823,hot_spot_140,1.3192,hot_spot_120
+Bear_education_Millie,2017,Bear,Education,1.5904,1.6884,1.8472,1.4305,1.2741,1.5904,aging,1.4305,hot_spot_140,1.2741,hot_spot_120
+Bear_assembly_Diana,2017,Bear,Entertainment/public assembly,1.9918,1.8396,1.9505,1.5055,1.338,1.8396,top_oil_120,1.5055,hot_spot_140,1.338,hot_spot_120
+Bear_education_Irene,2017,Bear,Education,1.5276,1.6504,1.8499,1.4239,1.2593,1.5276,aging,1.4239,hot_spot_140,1.2593,hot_spot_120
+Bear_education_Wade,2017,Bear,Education,1.9448,1.9629,2.0533,1.6028,1.4344,1.9448,aging,1.6028,hot_spot_140,1.4344,hot_spot_120
+Bear_education_Babara,2017,Bear,Education,1.3855,1.4212,1.6737,1.2433,1.0778,1.3855,aging,1.2433,hot_spot_140,1.0778,hot_spot_120
+Bear_lodging_Esperanza,2017,Bear,Lodging/residential,1.7283,1.8608,1.9446,1.5172,1.3573,1.7283,aging,1.5172,hot_spot_140,1.3573,hot_spot_120
+Bear_education_Alfredo,2017,Bear,Education,1.8358,1.7737,1.8925,1.4608,1.2984,1.7737,top_oil_120,1.4608,hot_spot_140,1.2984,hot_spot_120
+Bear_education_Yvette,2017,Bear,Education,1.888,1.8098,1.9889,1.5323,1.3604,1.8098,top_oil_120,1.5323,hot_spot_140,1.3604,hot_spot_120
+Bear_education_Lashanda,2017,Bear,Education,1.6545,1.6726,1.8278,1.4067,1.2479,1.6545,aging,1.4067,hot_spot_140,1.2479,hot_spot_120
+Bear_public_Rayna,2017,Bear,Public services,1.4382,1.5768,1.8712,1.3897,1.1938,1.4382,aging,1.3897,hot_spot_140,1.1938,hot_spot_120
+Lamb_education_Daniel,2017,Lamb,Education,2.0082,2.0442,2.1012,1.6433,1.4723,2.0082,aging,1.6433,hot_spot_140,1.4723,hot_spot_120
+Lamb_education_Gabriel,2017,Lamb,Education,1.8967,1.9627,2.018,1.5735,1.4072,1.8967,aging,1.5735,hot_spot_140,1.4072,hot_spot_120
+Lamb_education_Domitila,2017,Lamb,Education,1.7723,1.9163,1.9812,1.5421,1.3777,1.7723,aging,1.5421,hot_spot_140,1.3777,hot_spot_120
+Lamb_education_Luz,2017,Lamb,Education,1.735,1.857,1.984,1.5476,1.3844,1.735,aging,1.5476,hot_spot_140,1.3844,hot_spot_120
+Lamb_education_Nichol,2017,Lamb,Education,2.1771,2.2321,2.2637,1.7569,1.5669,2.1771,aging,1.7569,hot_spot_140,1.5669,hot_spot_120
+Lamb_health_Ken,2017,Lamb,Healthcare,1.7734,1.7853,1.9295,1.5028,1.3431,1.7734,aging,1.5028,hot_spot_140,1.3431,hot_spot_120
+Lamb_office_Caitlin,2017,Lamb,Office,1.9911,1.9614,2.0851,1.6442,1.4764,1.9614,top_oil_120,1.6442,hot_spot_140,1.4764,hot_spot_120
+Lamb_office_Peggy,2017,Lamb,Office,2.1344,2.0667,2.1584,1.6974,1.5258,2.0667,top_oil_120,1.6974,hot_spot_140,1.5258,hot_spot_120
+Lamb_education_Harold,2017,Lamb,Education,2.0846,2.0621,2.1295,1.6732,1.5033,2.0621,top_oil_120,1.6732,hot_spot_140,1.5033,hot_spot_120
+Lamb_public_Angeline,2017,Lamb,Public services,1.905,1.9401,2.0346,1.602,1.4397,1.905,aging,1.602,hot_spot_140,1.4397,hot_spot_120
+Lamb_office_Jo,2017,Lamb,Office,1.9554,1.867,1.9491,1.5175,1.3559,1.867,top_oil_120,1.5175,hot_spot_140,1.3559,hot_spot_120
+Lamb_education_Darrel,2017,Lamb,Education,1.796,1.9018,2.0121,1.5604,1.391,1.796,aging,1.5604,hot_spot_140,1.391,hot_spot_120
+Lamb_office_Raymond,2017,Lamb,Office,2.0616,1.9091,2.0023,1.5638,1.3999,1.9091,top_oil_120,1.5638,hot_spot_140,1.3999,hot_spot_120
+Lamb_education_Felipe,2017,Lamb,Education,1.8749,1.878,1.9845,1.5631,1.4064,1.8749,aging,1.5631,hot_spot_140,1.4064,hot_spot_120
+Lamb_public_Gracie,2017,Lamb,Public services,1.8474,1.8172,1.9398,1.5029,1.3388,1.8172,top_oil_120,1.5029,hot_spot_140,1.3388,hot_spot_120
+Lamb_assembly_Elinor,2017,Lamb,Entertainment/public assembly,1.6464,1.6682,1.8479,1.4183,1.2562,1.6464,aging,1.4183,hot_spot_140,1.2562,hot_spot_120
+Lamb_education_Rodrigo,2017,Lamb,Education,1.7593,1.8786,1.9852,1.5484,1.385,1.7593,aging,1.5484,hot_spot_140,1.385,hot_spot_120
+Lamb_education_Emery,2017,Lamb,Education,2.0098,1.9467,2.0296,1.6008,1.4414,1.9467,top_oil_120,1.6008,hot_spot_140,1.4414,hot_spot_120
+Lamb_education_Isabelle,2017,Lamb,Education,1.8493,1.9552,2.0718,1.6208,1.4523,1.8493,aging,1.6208,hot_spot_140,1.4523,hot_spot_120
+Lamb_other_Katharina,2017,Lamb,Other,1.934,1.9169,2.008,1.5866,1.4301,1.9169,top_oil_120,1.5866,hot_spot_140,1.4301,hot_spot_120
+Lamb_education_Lawrence,2017,Lamb,Education,2.1076,2.0468,2.0959,1.6387,1.468,2.0468,top_oil_120,1.6387,hot_spot_140,1.468,hot_spot_120
+Lamb_assembly_Corliss,2017,Lamb,Entertainment/public assembly,1.8155,1.8752,1.979,1.5614,1.4062,1.8155,aging,1.5614,hot_spot_140,1.4062,hot_spot_120
+Lamb_education_Robin,2017,Lamb,Education,1.9042,1.8769,1.977,1.5493,1.3897,1.8769,top_oil_120,1.5493,hot_spot_140,1.3897,hot_spot_120
+Lamb_education_Hui,2017,Lamb,Education,1.9691,1.9761,2.0944,1.6376,1.467,1.9691,aging,1.6376,hot_spot_140,1.467,hot_spot_120
+Lamb_public_Grace,2017,Lamb,Public services,1.633,1.7363,1.9031,1.4798,1.3212,1.633,aging,1.4798,hot_spot_140,1.3212,hot_spot_120
+Lamb_education_Sara,2017,Lamb,Education,2.1084,2.1864,2.2528,1.7696,1.5897,2.1084,aging,1.7696,hot_spot_140,1.5897,hot_spot_120
+Lamb_assembly_Katelyn,2017,Lamb,Entertainment/public assembly,2.1074,2.1794,2.2464,1.7567,1.5681,2.1074,aging,1.7567,hot_spot_140,1.5681,hot_spot_120
+Lamb_education_Maxwell,2017,Lamb,Education,2.2857,2.4259,2.4342,1.9063,1.7093,2.2857,aging,1.9063,hot_spot_140,1.7093,hot_spot_120
+Lamb_assembly_Dillon,2017,Lamb,Entertainment/public assembly,1.7867,1.8025,1.9472,1.5086,1.3439,1.7867,aging,1.5086,hot_spot_140,1.3439,hot_spot_120
+Lamb_education_Gabrielle,2017,Lamb,Education,1.866,1.8804,1.9664,1.541,1.3823,1.866,aging,1.541,hot_spot_140,1.3823,hot_spot_120
+Lamb_education_Mckenzie,2017,Lamb,Education,1.8252,1.9211,2.0341,1.5957,1.4223,1.8252,aging,1.5957,hot_spot_140,1.4223,hot_spot_120
+Lamb_office_Maggie,2017,Lamb,Office,2.0791,2.054,2.124,1.6683,1.4986,2.054,top_oil_120,1.6683,hot_spot_140,1.4986,hot_spot_120
+Lamb_education_Stefan,2017,Lamb,Education,2.0011,2.0219,2.0977,1.6462,1.4779,2.0011,aging,1.6462,hot_spot_140,1.4779,hot_spot_120
+Lamb_education_Philomena,2017,Lamb,Education,1.915,1.8839,1.9592,1.5277,1.3662,1.8839,top_oil_120,1.5277,hot_spot_140,1.3662,hot_spot_120
+Lamb_office_Stefani,2017,Lamb,Office,1.8627,1.9403,2.0565,1.6121,1.4464,1.8627,aging,1.6121,hot_spot_140,1.4464,hot_spot_120
+Lamb_assembly_Alden,2017,Lamb,Entertainment/public assembly,1.9146,1.7496,1.9168,1.4796,1.3151,1.7496,top_oil_120,1.4796,hot_spot_140,1.3151,hot_spot_120
+Lamb_education_Lucas,2017,Lamb,Education,2.2958,2.3213,2.4432,1.9162,1.7197,2.2958,aging,1.9162,hot_spot_140,1.7197,hot_spot_120
+Lamb_public_Vania,2017,Lamb,Public services,2.2399,2.0444,2.1342,1.6378,1.4505,2.0444,top_oil_120,1.6378,hot_spot_140,1.4505,hot_spot_120
+Lamb_education_Lazaro,2017,Lamb,Education,1.8613,1.8795,1.9879,1.5604,1.401,1.8613,aging,1.5604,hot_spot_140,1.401,hot_spot_120
+Lamb_assembly_Isa,2017,Lamb,Entertainment/public assembly,1.9738,1.785,1.8985,1.4706,1.3099,1.785,top_oil_120,1.4706,hot_spot_140,1.3099,hot_spot_120
+Lamb_industrial_Enrique,2017,Lamb,Manufacturing/industrial,2.0096,2.2352,2.2509,1.7571,1.5725,2.0096,aging,1.7571,hot_spot_140,1.5725,hot_spot_120
+Lamb_education_Rick,2017,Lamb,Education,2.0022,1.9473,2.0352,1.5945,1.4301,1.9473,top_oil_120,1.5945,hot_spot_140,1.4301,hot_spot_120
+Lamb_industrial_Carla,2017,Lamb,Manufacturing/industrial,1.8506,1.9893,2.0818,1.6318,1.4639,1.8506,aging,1.6318,hot_spot_140,1.4639,hot_spot_120
+Lamb_assembly_Dorothy,2017,Lamb,Entertainment/public assembly,1.7838,1.8183,1.9157,1.502,1.3477,1.7838,aging,1.502,hot_spot_140,1.3477,hot_spot_120
+Lamb_office_Bertha,2017,Lamb,Office,1.7361,1.7036,1.9066,1.4461,1.2711,1.7036,top_oil_120,1.4461,hot_spot_140,1.2711,hot_spot_120
+Lamb_education_Eula,2017,Lamb,Education,1.8526,1.7581,1.8999,1.4663,1.3031,1.7581,top_oil_120,1.4663,hot_spot_140,1.3031,hot_spot_120
+Lamb_education_Williams,2017,Lamb,Education,1.9491,1.9462,2.0478,1.6099,1.4468,1.9462,top_oil_120,1.6099,hot_spot_140,1.4468,hot_spot_120
+Lamb_assembly_Zita,2017,Lamb,Entertainment/public assembly,1.1491,1.4216,1.6641,1.2459,1.0859,1.1491,aging,1.1491,aging,1.0859,hot_spot_120
+Lamb_education_Patsy,2017,Lamb,Education,2.2664,2.2885,2.2592,1.7753,1.595,2.2592,hot_spot_200,1.7753,hot_spot_140,1.595,hot_spot_120
+Lamb_assembly_Cesar,2017,Lamb,Entertainment/public assembly,2.0876,2.2345,2.2921,1.7922,1.6055,2.0876,aging,1.7922,hot_spot_140,1.6055,hot_spot_120
+Lamb_education_Princess,2017,Lamb,Education,1.9421,1.8925,2.0314,1.5943,1.4313,1.8925,top_oil_120,1.5943,hot_spot_140,1.4313,hot_spot_120
+Lamb_education_Bettye,2017,Lamb,Education,1.9563,2.021,2.0992,1.6394,1.4675,1.9563,aging,1.6394,hot_spot_140,1.4675,hot_spot_120
+Lamb_assembly_Cherie,2017,Lamb,Entertainment/public assembly,1.6191,1.7261,1.869,1.4584,1.3048,1.6191,aging,1.4584,hot_spot_140,1.3048,hot_spot_120
+Lamb_education_Manuel,2017,Lamb,Education,1.8504,1.7961,1.921,1.501,1.3441,1.7961,top_oil_120,1.501,hot_spot_140,1.3441,hot_spot_120
+Lamb_office_Gerardo,2017,Lamb,Office,1.9714,1.8682,1.9754,1.5559,1.3997,1.8682,top_oil_120,1.5559,hot_spot_140,1.3997,hot_spot_120
+Lamb_education_Dwayne,2017,Lamb,Education,1.9114,2.0483,2.0613,1.6093,1.4404,1.9114,aging,1.6093,hot_spot_140,1.4404,hot_spot_120
+Lamb_education_Augustine,2017,Lamb,Education,1.9862,1.9766,2.0187,1.5738,1.4074,1.9766,top_oil_120,1.5738,hot_spot_140,1.4074,hot_spot_120
+Lamb_assembly_Bertie,2017,Lamb,Entertainment/public assembly,1.7998,1.6468,1.8371,1.4074,1.245,1.6468,top_oil_120,1.4074,hot_spot_140,1.245,hot_spot_120
+Lamb_education_Mae,2017,Lamb,Education,1.9294,1.989,2.1272,1.6672,1.4957,1.9294,aging,1.6672,hot_spot_140,1.4957,hot_spot_120
+Lamb_education_Junior,2017,Lamb,Education,1.785,1.856,1.9805,1.5547,1.3941,1.785,aging,1.5547,hot_spot_140,1.3941,hot_spot_120
+Lamb_education_Armando,2017,Lamb,Education,1.8606,1.9341,2.0084,1.5738,1.4116,1.8606,aging,1.5738,hot_spot_140,1.4116,hot_spot_120
+Lamb_education_Hilary,2017,Lamb,Education,1.922,1.921,2.0172,1.5886,1.4292,1.921,top_oil_120,1.5886,hot_spot_140,1.4292,hot_spot_120
+Lamb_education_Larissa,2017,Lamb,Education,1.862,1.9505,2.0697,1.6219,1.4549,1.862,aging,1.6219,hot_spot_140,1.4549,hot_spot_120
+Lamb_education_Hillary,2017,Lamb,Education,2.1313,2.1117,2.1459,1.681,1.5076,2.1117,top_oil_120,1.681,hot_spot_140,1.5076,hot_spot_120
+Lamb_education_Sunny,2017,Lamb,Education,1.9509,1.9985,2.0289,1.5758,1.406,1.9509,aging,1.5758,hot_spot_140,1.406,hot_spot_120
+Lamb_office_Vasiliki,2017,Lamb,Office,1.7457,1.8275,1.9789,1.5435,1.3806,1.7457,aging,1.5435,hot_spot_140,1.3806,hot_spot_120
+Lamb_assembly_Librada,2017,Lamb,Entertainment/public assembly,2.1067,2.0766,2.161,1.6876,1.5107,2.0766,top_oil_120,1.6876,hot_spot_140,1.5107,hot_spot_120
+Lamb_office_Callie,2017,Lamb,Office,1.8416,1.8853,1.9775,1.5234,1.3523,1.8416,aging,1.5234,hot_spot_140,1.3523,hot_spot_120
+Lamb_assembly_Steven,2017,Lamb,Entertainment/public assembly,2.3144,2.4033,2.3466,1.842,1.6539,2.3144,aging,1.842,hot_spot_140,1.6539,hot_spot_120
+Lamb_industrial_Venessa,2017,Lamb,Manufacturing/industrial,1.9716,1.9192,2.0974,1.6067,1.4213,1.9192,top_oil_120,1.6067,hot_spot_140,1.4213,hot_spot_120
+Lamb_lodging_Burt,2017,Lamb,Lodging/residential,1.9771,1.9667,2.017,1.5883,1.4288,1.9667,top_oil_120,1.5883,hot_spot_140,1.4288,hot_spot_120
+Lamb_education_Terina,2017,Lamb,Education,1.8687,1.9598,2.0843,1.6415,1.4736,1.8687,aging,1.6415,hot_spot_140,1.4736,hot_spot_120
+Lamb_education_Garry,2017,Lamb,Education,1.8931,1.8901,1.9921,1.5529,1.3887,1.8901,top_oil_120,1.5529,hot_spot_140,1.3887,hot_spot_120
+Lamb_assembly_Walter,2017,Lamb,Entertainment/public assembly,1.9605,1.9059,1.9724,1.5412,1.3801,1.9059,top_oil_120,1.5412,hot_spot_140,1.3801,hot_spot_120
+Lamb_education_Freddy,2017,Lamb,Education,2.0654,2.0795,2.1356,1.6756,1.5042,2.0654,aging,1.6756,hot_spot_140,1.5042,hot_spot_120
+Lamb_assembly_Tasha,2017,Lamb,Entertainment/public assembly,1.7089,1.6767,1.8422,1.4221,1.264,1.6767,top_oil_120,1.4221,hot_spot_140,1.264,hot_spot_120
+Lamb_education_Antonio,2017,Lamb,Education,1.9983,2.0469,2.0746,1.6226,1.4538,1.9983,aging,1.6226,hot_spot_140,1.4538,hot_spot_120
+Lamb_assembly_Louis,2017,Lamb,Entertainment/public assembly,1.8875,1.8098,1.9425,1.5102,1.3482,1.8098,top_oil_120,1.5102,hot_spot_140,1.3482,hot_spot_120
+Lamb_assembly_Ossie,2017,Lamb,Entertainment/public assembly,1.9173,1.872,1.983,1.5469,1.3838,1.872,top_oil_120,1.5469,hot_spot_140,1.3838,hot_spot_120
+Lamb_assembly_Rosa,2017,Lamb,Entertainment/public assembly,1.9596,1.8408,1.9963,1.5434,1.3732,1.8408,top_oil_120,1.5434,hot_spot_140,1.3732,hot_spot_120
+Lamb_education_Hubert,2017,Lamb,Education,2.0868,1.9862,2.0671,1.6246,1.4598,1.9862,top_oil_120,1.6246,hot_spot_140,1.4598,hot_spot_120
+Lamb_office_Velma,2017,Lamb,Office,1.7164,1.8393,1.9637,1.5292,1.3665,1.7164,aging,1.5292,hot_spot_140,1.3665,hot_spot_120
+Bull_office_Anne,2017,Bull,Office,2.3971,2.3198,2.268,1.6873,1.4642,2.268,hot_spot_200,1.6873,hot_spot_140,1.4642,hot_spot_120
+Bull_education_Magaret,2017,Bull,Education,2.6512,3.0201,2.4375,1.8267,1.5938,2.4375,hot_spot_200,1.8267,hot_spot_140,1.5938,hot_spot_120
+Bull_education_Myra,2017,Bull,Education,2.574,2.7543,2.3776,1.8276,1.6204,2.3776,hot_spot_200,1.8276,hot_spot_140,1.6204,hot_spot_120
+Bull_education_Dakota,2017,Bull,Education,2.5339,2.7341,2.3848,1.8329,1.625,2.3848,hot_spot_200,1.8329,hot_spot_140,1.625,hot_spot_120
+Bull_education_Bryon,2017,Bull,Education,2.5771,2.786,2.3892,1.8363,1.628,2.3892,hot_spot_200,1.8363,hot_spot_140,1.628,hot_spot_120
+Bull_lodging_Charlotte,2017,Bull,Lodging/residential,2.3547,2.3295,2.1882,1.6253,1.4092,2.1882,hot_spot_200,1.6253,hot_spot_140,1.4092,hot_spot_120
+Bull_education_Clarice,2017,Bull,Education,2.1275,2.0804,2.3215,1.7859,1.5543,2.0804,top_oil_120,1.7859,hot_spot_140,1.5543,hot_spot_120
+Bull_assembly_Lesa,2017,Bull,Entertainment/public assembly,1.6982,1.6952,1.9471,1.4642,1.2799,1.6952,top_oil_120,1.4642,hot_spot_140,1.2799,hot_spot_120
+Bull_education_Joseph,2017,Bull,Education,2.4236,2.475,2.2665,1.7441,1.5473,2.2665,hot_spot_200,1.7441,hot_spot_140,1.5473,hot_spot_120
+Bull_education_Summer,2017,Bull,Education,2.4087,2.4379,2.2503,1.732,1.5368,2.2503,hot_spot_200,1.732,hot_spot_140,1.5368,hot_spot_120
+Bull_lodging_Allen,2017,Bull,Lodging/residential,2.2719,2.31,2.18,1.6193,1.4041,2.18,hot_spot_200,1.6193,hot_spot_140,1.4041,hot_spot_120
+Bull_lodging_Lettie,2017,Bull,Lodging/residential,2.4438,2.5985,2.318,1.7833,1.5818,2.318,hot_spot_200,1.7833,hot_spot_140,1.5818,hot_spot_120
+Bull_public_Jefferson,2017,Bull,Public services,2.5515,2.7423,2.3823,1.8312,1.6235,2.3823,hot_spot_200,1.8312,hot_spot_140,1.6235,hot_spot_120
+Bull_lodging_Leonard,2017,Bull,Lodging/residential,2.4625,2.6181,2.3388,1.7989,1.5955,2.3388,hot_spot_200,1.7989,hot_spot_140,1.5955,hot_spot_120
+Bull_education_Dania,2017,Bull,Education,2.4807,2.6566,2.3579,1.8131,1.6079,2.3579,hot_spot_200,1.8131,hot_spot_140,1.6079,hot_spot_120
+Bull_education_Reynaldo,2017,Bull,Education,2.5593,2.7257,2.3672,1.82,1.6139,2.3672,hot_spot_200,1.82,hot_spot_140,1.6139,hot_spot_120
+Bull_education_Reina,2017,Bull,Education,2.3831,2.3033,2.1772,1.6175,1.4026,2.1772,hot_spot_200,1.6175,hot_spot_140,1.4026,hot_spot_120
+Bull_assembly_Freddie,2017,Bull,Entertainment/public assembly,2.4299,2.4999,2.2771,1.752,1.5542,2.2771,hot_spot_200,1.752,hot_spot_140,1.5542,hot_spot_120
+Bull_education_Genie,2017,Bull,Education,2.4612,2.4873,2.2717,1.7479,1.5506,2.2717,hot_spot_200,1.7479,hot_spot_140,1.5506,hot_spot_120
+Bull_education_Tracey,2017,Bull,Education,2.5596,2.7416,2.373,1.8242,1.6175,2.373,hot_spot_200,1.8242,hot_spot_140,1.6175,hot_spot_120
+Bull_lodging_Carie,2017,Bull,Lodging/residential,2.3759,2.2825,2.1683,1.6112,1.3974,2.1683,hot_spot_200,1.6112,hot_spot_140,1.3974,hot_spot_120
+Bull_lodging_Graciela,2017,Bull,Lodging/residential,2.3372,2.2421,2.1505,1.5986,1.3866,2.1505,hot_spot_200,1.5986,hot_spot_140,1.3866,hot_spot_120
+Bull_lodging_Xavier,2017,Bull,Lodging/residential,2.133,2.2078,2.194,1.6293,1.4126,2.133,aging,1.6293,hot_spot_140,1.4126,hot_spot_120
+Bull_education_Geneva,2017,Bull,Education,1.689,1.55,1.7892,1.339,1.1666,1.55,top_oil_120,1.339,hot_spot_140,1.1666,hot_spot_120
+Bull_assembly_Goldie,2017,Bull,Entertainment/public assembly,2.4515,2.4624,2.261,1.7399,1.5436,2.261,hot_spot_200,1.7399,hot_spot_140,1.5436,hot_spot_120
+Bull_education_Krista,2017,Bull,Education,2.4701,2.4989,2.2767,1.7517,1.554,2.2767,hot_spot_200,1.7517,hot_spot_140,1.554,hot_spot_120
+Bull_assembly_Gerri,2017,Bull,Entertainment/public assembly,2.486,2.6845,2.3515,1.8082,1.6035,2.3515,hot_spot_200,1.8082,hot_spot_140,1.6035,hot_spot_120
+Bull_education_Patrina,2017,Bull,Education,2.363,2.2789,2.1668,1.6106,1.397,2.1668,hot_spot_200,1.6106,hot_spot_140,1.397,hot_spot_120
+Bull_education_Lyn,2017,Bull,Education,2.6222,2.8545,2.414,1.8558,1.6454,2.414,hot_spot_200,1.8558,hot_spot_140,1.6454,hot_spot_120
+Bull_lodging_Abby,2017,Bull,Lodging/residential,2.2768,2.3068,2.3198,1.7846,1.583,2.2768,aging,1.7846,hot_spot_140,1.583,hot_spot_120
+Bull_office_Claudia,2017,Bull,Office,2.4966,2.6006,2.3189,1.7839,1.5824,2.3189,hot_spot_200,1.7839,hot_spot_140,1.5824,hot_spot_120
+Bull_education_Dora,2017,Bull,Education,2.3705,2.3189,2.1838,1.6221,1.4064,2.1838,hot_spot_200,1.6221,hot_spot_140,1.4064,hot_spot_120
+Bull_assembly_Beau,2017,Bull,Entertainment/public assembly,2.038,1.8227,2.072,1.5587,1.3628,1.8227,top_oil_120,1.5587,hot_spot_140,1.3628,hot_spot_120
+Bull_education_Pablo,2017,Bull,Education,2.5618,2.756,2.3783,1.8281,1.6209,2.3783,hot_spot_200,1.8281,hot_spot_140,1.6209,hot_spot_120
+Bull_assembly_Katia,2017,Bull,Entertainment/public assembly,2.3696,2.2388,2.3076,1.8218,1.6415,2.2388,top_oil_120,1.8218,hot_spot_140,1.6415,hot_spot_120
+Bull_office_Debbie,2017,Bull,Office,2.507,2.66,2.3913,1.8377,1.6292,2.3913,hot_spot_200,1.8377,hot_spot_140,1.6292,hot_spot_120
+Bull_education_Venita,2017,Bull,Education,2.5086,2.7081,2.3606,1.8151,1.6096,2.3606,hot_spot_200,1.8151,hot_spot_140,1.6096,hot_spot_120
+Bull_education_Sebastian,2017,Bull,Education,2.4265,2.4728,2.2655,1.7433,1.5466,2.2655,hot_spot_200,1.7433,hot_spot_140,1.5466,hot_spot_120
+Bull_education_Olive,2017,Bull,Education,2.4227,2.6542,2.3519,1.8083,1.6036,2.3519,hot_spot_200,1.8083,hot_spot_140,1.6036,hot_spot_120
+Bull_education_Elva,2017,Bull,Education,2.4324,2.5161,2.3424,1.8016,1.5854,2.3424,hot_spot_200,1.8016,hot_spot_140,1.5854,hot_spot_120
+Bull_lodging_Jeremiah,2017,Bull,Lodging/residential,2.468,2.5538,2.3539,1.8116,1.6073,2.3539,hot_spot_200,1.8116,hot_spot_140,1.6073,hot_spot_120
+Bull_lodging_Perry,2017,Bull,Lodging/residential,2.3297,2.2797,2.167,1.6103,1.3966,2.167,hot_spot_200,1.6103,hot_spot_140,1.3966,hot_spot_120
+Bull_lodging_Elena,2017,Bull,Lodging/residential,2.0856,2.1596,2.1967,1.6709,1.4714,2.0856,aging,1.6709,hot_spot_140,1.4714,hot_spot_120
+Bull_education_Brady,2017,Bull,Education,2.6027,2.8077,2.3968,1.8417,1.6326,2.3968,hot_spot_200,1.8417,hot_spot_140,1.6326,hot_spot_120
+Bull_education_Nolan,2017,Bull,Education,2.4584,2.4789,2.2681,1.7453,1.5483,2.2681,hot_spot_200,1.7453,hot_spot_140,1.5483,hot_spot_120
+Bull_education_Lenny,2017,Bull,Education,2.4506,2.473,2.3367,1.737,1.5067,2.3367,hot_spot_200,1.737,hot_spot_140,1.5067,hot_spot_120
+Bull_services_Nadine,2017,Bull,Services,2.1552,2.1071,2.0877,1.5536,1.3485,2.0877,hot_spot_200,1.5536,hot_spot_140,1.3485,hot_spot_120
+Bull_assembly_Daryl,2017,Bull,Entertainment/public assembly,1.8221,1.6162,1.8259,1.3914,1.2267,1.6162,top_oil_120,1.3914,hot_spot_140,1.2267,hot_spot_120
+Bull_office_Ivette,2017,Bull,Office,2.4516,2.4847,2.2706,1.7472,1.55,2.2706,hot_spot_200,1.7472,hot_spot_140,1.55,hot_spot_120
+Bull_office_Nicolas,2017,Bull,Office,2.0898,2.1378,2.1046,1.602,1.4115,2.0898,aging,1.602,hot_spot_140,1.4115,hot_spot_120
+Bull_education_Brandi,2017,Bull,Education,2.3845,2.4056,2.2571,1.7172,1.4897,2.2571,hot_spot_200,1.7172,hot_spot_140,1.4897,hot_spot_120
+Bull_office_Hilton,2017,Bull,Office,2.0748,2.2334,2.213,1.671,1.4647,2.0748,aging,1.671,hot_spot_140,1.4647,hot_spot_120
+Bull_education_Miquel,2017,Bull,Education,2.4298,2.4798,2.2685,1.7456,1.5486,2.2685,hot_spot_200,1.7456,hot_spot_140,1.5486,hot_spot_120
+Wolf_assembly_Sallie,2017,Wolf,Entertainment/public assembly,1.523,1.6633,1.9037,1.4417,1.2661,1.523,aging,1.4417,hot_spot_140,1.2661,hot_spot_120
+Wolf_education_Cody,2017,Wolf,Education,1.8962,1.8206,1.939,1.5133,1.3541,1.8206,top_oil_120,1.5133,hot_spot_140,1.3541,hot_spot_120
+Wolf_office_Darleen,2017,Wolf,Office,1.4896,1.6117,1.8109,1.3706,1.2031,1.4896,aging,1.3706,hot_spot_140,1.2031,hot_spot_120
+Wolf_education_Roderick,2017,Wolf,Education,2.1941,2.0661,2.0673,1.5948,1.417,2.0661,top_oil_120,1.5948,hot_spot_140,1.417,hot_spot_120
+Wolf_education_Anisa,2017,Wolf,Education,2.0843,2.1338,2.3369,1.8063,1.6068,2.0843,aging,1.8063,hot_spot_140,1.6068,hot_spot_120
+Wolf_education_Dolores,2017,Wolf,Education,1.6492,1.6821,1.8518,1.4282,1.2618,1.6492,aging,1.4282,hot_spot_140,1.2618,hot_spot_120
+Wolf_retail_Toshia,2017,Wolf,Retail,1.7377,1.8867,2.0385,1.571,1.3951,1.7377,aging,1.571,hot_spot_140,1.3951,hot_spot_120
+Wolf_education_Katie,2017,Wolf,Education,1.8591,1.7862,1.9446,1.497,1.3284,1.7862,top_oil_120,1.497,hot_spot_140,1.3284,hot_spot_120
+Wolf_public_Norma,2017,Wolf,Public services,1.5573,1.7175,1.8695,1.4346,1.2705,1.5573,aging,1.4346,hot_spot_140,1.2705,hot_spot_120
+Wolf_education_Miguel,2017,Wolf,Education,1.9069,1.8625,2.0091,1.5728,1.41,1.8625,top_oil_120,1.5728,hot_spot_140,1.41,hot_spot_120
+Wolf_education_Tammie,2017,Wolf,Education,1.5644,1.6301,1.8431,1.3951,1.2247,1.5644,aging,1.3951,hot_spot_140,1.2247,hot_spot_120
+Wolf_office_Rochelle,2017,Wolf,Office,1.799,1.9118,1.988,1.548,1.3834,1.799,aging,1.548,hot_spot_140,1.3834,hot_spot_120
+Wolf_education_Laurinda,2017,Wolf,Education,1.6318,1.6787,1.8522,1.4215,1.2555,1.6318,aging,1.4215,hot_spot_140,1.2555,hot_spot_120
+Wolf_education_Vivian,2017,Wolf,Education,1.6449,1.7445,1.9234,1.4745,1.305,1.6449,aging,1.4745,hot_spot_140,1.305,hot_spot_120
+Wolf_office_Cary,2017,Wolf,Office,1.4583,1.5454,1.7498,1.3245,1.1627,1.4583,aging,1.3245,hot_spot_140,1.1627,hot_spot_120
+Wolf_office_Joana,2017,Wolf,Office,1.769,1.7606,1.952,1.5041,1.3355,1.7606,top_oil_120,1.5041,hot_spot_140,1.3355,hot_spot_120
+Wolf_office_Emanuel,2017,Wolf,Office,1.8444,1.7962,1.9715,1.513,1.3399,1.7962,top_oil_120,1.513,hot_spot_140,1.3399,hot_spot_120
+Wolf_education_Dorris,2017,Wolf,Education,1.5013,1.6277,1.7982,1.3773,1.2183,1.5013,aging,1.3773,hot_spot_140,1.2183,hot_spot_120
+Wolf_office_Bobbie,2017,Wolf,Office,1.5894,1.7216,1.8561,1.4456,1.2902,1.5894,aging,1.4456,hot_spot_140,1.2902,hot_spot_120
+Wolf_education_Cheryl,2017,Wolf,Education,1.801,1.7336,1.8993,1.4574,1.2906,1.7336,top_oil_120,1.4574,hot_spot_140,1.2906,hot_spot_120
+Wolf_education_Arnulfo,2017,Wolf,Education,1.7089,1.7931,1.9369,1.5131,1.3399,1.7089,aging,1.5131,hot_spot_140,1.3399,hot_spot_120
+Wolf_education_Clarissa,2017,Wolf,Education,1.6784,1.6472,1.822,1.4022,1.2441,1.6472,top_oil_120,1.4022,hot_spot_140,1.2441,hot_spot_120
+Wolf_office_Nadia,2017,Wolf,Office,1.8568,1.905,2.0873,1.6055,1.4107,1.8568,aging,1.6055,hot_spot_140,1.4107,hot_spot_120
+Wolf_education_Loren,2017,Wolf,Education,1.6109,1.6774,1.8703,1.4357,1.2716,1.6109,aging,1.4357,hot_spot_140,1.2716,hot_spot_120
+Wolf_science_Alfreda,2017,Wolf,Technology/science,1.5535,1.6343,1.8047,1.3853,1.227,1.5535,aging,1.3853,hot_spot_140,1.227,hot_spot_120
+Wolf_office_Elisabeth,2017,Wolf,Office,1.4601,1.6105,1.7933,1.3573,1.1915,1.4601,aging,1.3573,hot_spot_140,1.1915,hot_spot_120
+Wolf_education_Joaquin,2017,Wolf,Education,1.4677,1.636,1.832,1.4051,1.2438,1.4677,aging,1.4051,hot_spot_140,1.2438,hot_spot_120
+Wolf_education_Tori,2017,Wolf,Education,1.6186,1.7131,1.9323,1.4588,1.2784,1.6186,aging,1.4588,hot_spot_140,1.2784,hot_spot_120
+Wolf_assembly_Elaine,2017,Wolf,Entertainment/public assembly,1.9548,1.9482,2.0107,1.569,1.4038,1.9482,top_oil_120,1.569,hot_spot_140,1.4038,hot_spot_120
+Wolf_education_Ursula,2017,Wolf,Education,1.7082,1.7056,1.8819,1.4501,1.2873,1.7056,top_oil_120,1.4501,hot_spot_140,1.2873,hot_spot_120
+Wolf_education_Bobby,2017,Wolf,Education,1.8355,1.8394,1.9392,1.5289,1.3763,1.8355,aging,1.5289,hot_spot_140,1.3763,hot_spot_120
+Wolf_retail_Marcella,2017,Wolf,Retail,1.9569,1.8815,1.9851,1.5493,1.3863,1.8815,top_oil_120,1.5493,hot_spot_140,1.3863,hot_spot_120
+Wolf_education_Josefa,2017,Wolf,Education,1.9406,1.9876,2.0392,1.5959,1.4304,1.9406,aging,1.5959,hot_spot_140,1.4304,hot_spot_120
+Wolf_retail_Harriett,2017,Wolf,Retail,1.9509,1.7684,1.9448,1.4921,1.3213,1.7684,top_oil_120,1.4921,hot_spot_140,1.3213,hot_spot_120
+Wolf_education_Eulalia,2017,Wolf,Education,2.4471,2.3709,2.2581,1.715,1.5088,2.2581,hot_spot_200,1.715,hot_spot_140,1.5088,hot_spot_120
+Wolf_office_Haydee,2017,Wolf,Office,2.2134,2.1175,2.1307,1.6666,1.4934,2.1175,top_oil_120,1.6666,hot_spot_140,1.4934,hot_spot_120
+Hog_education_Hallie,2017,Hog,Education,1.4004,1.5902,1.8223,1.371,1.1987,1.4004,aging,1.371,hot_spot_140,1.1987,hot_spot_120
+Hog_education_Wayne,2017,Hog,Education,1.5599,1.5625,1.8102,1.3551,1.1805,1.5599,aging,1.3551,hot_spot_140,1.1805,hot_spot_120
+Hog_other_Noma,2017,Hog,Other,1.8397,2.0377,2.2805,1.7836,1.5433,1.8397,aging,1.7836,hot_spot_140,1.5433,hot_spot_120
+Hog_office_Mari,2017,Hog,Office,1.6833,1.5181,1.754,1.3111,1.1414,1.5181,top_oil_120,1.3111,hot_spot_140,1.1414,hot_spot_120
+Hog_services_Adrianna,2017,Hog,Services,1.8983,2.0939,2.1877,1.7532,1.5931,1.8983,aging,1.7532,hot_spot_140,1.5931,hot_spot_120
+Hog_office_Carri,2017,Hog,Office,1.5933,1.5247,1.7496,1.3096,1.1408,1.5247,top_oil_120,1.3096,hot_spot_140,1.1408,hot_spot_120
+Hog_lodging_Shanti,2017,Hog,Lodging/residential,1.7875,1.5796,1.8439,1.3747,1.1947,1.5796,top_oil_120,1.3747,hot_spot_140,1.1947,hot_spot_120
+Hog_education_Jordan,2017,Hog,Education,1.6897,1.6588,1.9242,1.4251,1.2329,1.6588,top_oil_120,1.4251,hot_spot_140,1.2329,hot_spot_120
+Hog_office_Bryan,2017,Hog,Office,1.5706,1.6222,1.8681,1.4021,1.2163,1.5706,aging,1.4021,hot_spot_140,1.2163,hot_spot_120
+Hog_warehouse_Louise,2017,Hog,Warehouse/storage,1.93,1.8901,1.9938,1.5805,1.3898,1.8901,top_oil_120,1.5805,hot_spot_140,1.3898,hot_spot_120
+Hog_other_Tobias,2017,Hog,Other,1.8075,1.8611,2.02,1.5513,1.3744,1.8075,aging,1.5513,hot_spot_140,1.3744,hot_spot_120
+Hog_parking_Antoinette,2017,Hog,Parking,1.7186,1.5864,1.8392,1.3765,1.1973,1.5864,top_oil_120,1.3765,hot_spot_140,1.1973,hot_spot_120
+Hog_office_Lavon,2017,Hog,Office,1.7074,1.5155,1.7336,1.3042,1.1403,1.5155,top_oil_120,1.3042,hot_spot_140,1.1403,hot_spot_120
+Hog_office_Alisha,2017,Hog,Office,1.8364,1.865,2.1647,1.6288,1.4242,1.8364,aging,1.6288,hot_spot_140,1.4242,hot_spot_120
+Hog_office_Almeda,2017,Hog,Office,1.8544,1.9315,2.1564,1.6265,1.4225,1.8544,aging,1.6265,hot_spot_140,1.4225,hot_spot_120
+Hog_office_Cornell,2017,Hog,Office,1.6465,1.4949,1.7442,1.297,1.1252,1.4949,top_oil_120,1.297,hot_spot_140,1.1252,hot_spot_120
+Hog_office_Sonny,2017,Hog,Office,1.4706,1.4593,1.7086,1.2672,1.0973,1.4593,top_oil_120,1.2672,hot_spot_140,1.0973,hot_spot_120
+Hog_office_Roger,2017,Hog,Office,1.6562,1.6404,1.8049,1.4019,1.2508,1.6404,top_oil_120,1.4019,hot_spot_140,1.2508,hot_spot_120
+Hog_office_Merilyn,2017,Hog,Office,1.4063,1.489,1.7412,1.3003,1.1313,1.4063,aging,1.3003,hot_spot_140,1.1313,hot_spot_120
+Hog_office_Elizbeth,2017,Hog,Office,1.6158,1.6246,1.898,1.4059,1.2163,1.6158,aging,1.4059,hot_spot_140,1.2163,hot_spot_120
+Hog_office_Marlena,2017,Hog,Office,2.2393,2.4865,2.2743,1.7402,1.5385,2.2393,aging,1.7402,hot_spot_140,1.5385,hot_spot_120
+Hog_education_Donnie,2017,Hog,Education,1.4948,1.4809,1.7165,1.2797,1.1121,1.4809,top_oil_120,1.2797,hot_spot_140,1.1121,hot_spot_120
+Hog_office_Shawnna,2017,Hog,Office,1.583,1.523,1.7672,1.3159,1.1426,1.523,top_oil_120,1.3159,hot_spot_140,1.1426,hot_spot_120
+Hog_office_Valda,2017,Hog,Office,1.7552,1.6178,1.8084,1.3548,1.1813,1.6178,top_oil_120,1.3548,hot_spot_140,1.1813,hot_spot_120
+Hog_office_Candi,2017,Hog,Office,1.4626,1.5391,1.8159,1.3525,1.1744,1.4626,aging,1.3525,hot_spot_140,1.1744,hot_spot_120
+Hog_office_Corey,2017,Hog,Office,2.4417,2.4724,2.2602,1.7237,1.5206,2.2602,hot_spot_200,1.7237,hot_spot_140,1.5206,hot_spot_120
+Hog_office_Cordelia,2017,Hog,Office,1.6919,1.6043,1.8571,1.3859,1.2051,1.6043,top_oil_120,1.3859,hot_spot_140,1.2051,hot_spot_120
+Hog_office_Sung,2017,Hog,Office,1.4907,1.4714,1.7083,1.2823,1.113,1.4714,top_oil_120,1.2823,hot_spot_140,1.113,hot_spot_120
+Hog_public_Kevin,2017,Hog,Public services,1.6322,1.4801,1.7245,1.2909,1.125,1.4801,top_oil_120,1.2909,hot_spot_140,1.125,hot_spot_120
+Hog_lodging_Shonda,2017,Hog,Lodging/residential,1.8786,1.9505,2.223,1.6763,1.4679,1.8786,aging,1.6763,hot_spot_140,1.4679,hot_spot_120
+Hog_office_Marlene,2017,Hog,Office,1.6816,1.5457,1.7737,1.3193,1.1418,1.5457,top_oil_120,1.3193,hot_spot_140,1.1418,hot_spot_120
+Hog_education_Casandra,2017,Hog,Education,1.4357,1.4298,1.6826,1.2514,1.0857,1.4298,top_oil_120,1.2514,hot_spot_140,1.0857,hot_spot_120
+Hog_services_Marshall,2017,Hog,Services,1.4831,1.4586,1.7023,1.2711,1.1059,1.4586,top_oil_120,1.2711,hot_spot_140,1.1059,hot_spot_120
+Hog_assembly_Letha,2017,Hog,Entertainment/public assembly,1.6221,1.5297,1.7603,1.3106,1.138,1.5297,top_oil_120,1.3106,hot_spot_140,1.138,hot_spot_120
+Hog_office_Sarah,2017,Hog,Office,1.3507,1.4621,1.7274,1.2797,1.1072,1.3507,aging,1.2797,hot_spot_140,1.1072,hot_spot_120
+Hog_other_Lynette,2017,Hog,Other,1.552,1.7881,1.9645,1.5413,1.3531,1.552,aging,1.5413,hot_spot_140,1.3531,hot_spot_120
+Hog_office_Sydney,2017,Hog,Office,1.5517,1.653,1.9261,1.4324,1.2426,1.5517,aging,1.4324,hot_spot_140,1.2426,hot_spot_120
+Hog_office_Mack,2017,Hog,Office,1.5158,1.451,1.702,1.2624,1.0932,1.451,top_oil_120,1.2624,hot_spot_140,1.0932,hot_spot_120
+Hog_office_Clemencia,2017,Hog,Office,2.323,2.4717,2.26,1.7236,1.5206,2.26,hot_spot_200,1.7236,hot_spot_140,1.5206,hot_spot_120
+Hog_office_Terry,2017,Hog,Office,1.5843,1.4382,1.6958,1.2563,1.087,1.4382,top_oil_120,1.2563,hot_spot_140,1.087,hot_spot_120
+Hog_office_Buford,2017,Hog,Office,1.5856,1.5738,1.7955,1.3673,1.205,1.5738,top_oil_120,1.3673,hot_spot_140,1.205,hot_spot_120
+Hog_office_Patrick,2017,Hog,Office,1.8219,1.6258,1.8271,1.365,1.1879,1.6258,top_oil_120,1.365,hot_spot_140,1.1879,hot_spot_120
+Hog_office_Shawna,2017,Hog,Office,1.6285,1.6525,1.9057,1.4238,1.2328,1.6285,aging,1.4238,hot_spot_140,1.2328,hot_spot_120
+Hog_science_Max,2017,Hog,Technology/science,1.9348,2.1193,2.2803,1.7858,1.6012,1.9348,aging,1.7858,hot_spot_140,1.6012,hot_spot_120
+Hog_warehouse_Porsha,2017,Hog,Warehouse/storage,2.3905,2.5742,2.3206,1.8166,1.6284,2.3206,hot_spot_200,1.8166,hot_spot_140,1.6284,hot_spot_120
+Hog_education_Janell,2017,Hog,Education,1.5738,1.4257,1.6797,1.2443,1.0766,1.4257,top_oil_120,1.2443,hot_spot_140,1.0766,hot_spot_120
+Hog_lodging_Mauricio,2017,Hog,Lodging/residential,1.4196,1.41,1.6672,1.2353,1.0688,1.41,top_oil_120,1.2353,hot_spot_140,1.0688,hot_spot_120
+Hog_office_Miriam,2017,Hog,Office,1.5109,1.5498,1.8041,1.3416,1.1638,1.5109,aging,1.3416,hot_spot_140,1.1638,hot_spot_120
+Hog_health_Kesha,2017,Hog,Healthcare,1.4046,1.5264,1.7868,1.3308,1.1557,1.4046,aging,1.3308,hot_spot_140,1.1557,hot_spot_120
+Hog_office_Guadalupe,2017,Hog,Office,1.8498,1.7695,1.9565,1.4761,1.2931,1.7695,top_oil_120,1.4761,hot_spot_140,1.2931,hot_spot_120
+Hog_warehouse_Rosanna,2017,Hog,Warehouse/storage,1.3865,1.4258,1.6842,1.2527,1.0869,1.3865,aging,1.2527,hot_spot_140,1.0869,hot_spot_120
+Hog_education_Madge,2017,Hog,Education,1.4774,1.4771,1.7492,1.2974,1.1235,1.4771,top_oil_120,1.2974,hot_spot_140,1.1235,hot_spot_120
+Hog_office_Migdalia,2017,Hog,Office,1.6651,1.4812,1.7138,1.2743,1.1054,1.4812,top_oil_120,1.2743,hot_spot_140,1.1054,hot_spot_120
+Hog_food_Morgan,2017,Hog,Food sales and service,1.7183,1.7859,1.9437,1.4944,1.325,1.7183,aging,1.4944,hot_spot_140,1.325,hot_spot_120
+Hog_services_Joe,2017,Hog,Services,1.9812,1.9245,2.122,1.5905,1.3873,1.9245,top_oil_120,1.5905,hot_spot_140,1.3873,hot_spot_120
+Hog_industrial_Quentin,2017,Hog,Manufacturing/industrial,1.5369,1.4919,1.7235,1.2781,1.1066,1.4919,top_oil_120,1.2781,hot_spot_140,1.1066,hot_spot_120
+Hog_office_Elsy,2017,Hog,Office,1.6086,1.5571,1.7802,1.3271,1.1532,1.5571,top_oil_120,1.3271,hot_spot_140,1.1532,hot_spot_120
+Hog_education_Rachael,2017,Hog,Education,1.4829,1.4947,1.7441,1.3024,1.133,1.4829,aging,1.3024,hot_spot_140,1.133,hot_spot_120
+Hog_office_Nia,2017,Hog,Office,1.4811,1.4801,1.7248,1.2861,1.1178,1.4801,top_oil_120,1.2861,hot_spot_140,1.1178,hot_spot_120
+Hog_office_Joey,2017,Hog,Office,1.5131,1.495,1.7422,1.2977,1.1236,1.495,top_oil_120,1.2977,hot_spot_140,1.1236,hot_spot_120
+Hog_assembly_Colette,2017,Hog,Entertainment/public assembly,1.7071,1.6237,1.8808,1.4049,1.2199,1.6237,top_oil_120,1.4049,hot_spot_140,1.2199,hot_spot_120
+Hog_office_Napoleon,2017,Hog,Office,1.4994,1.5286,1.7541,1.3148,1.1467,1.4994,aging,1.3148,hot_spot_140,1.1467,hot_spot_120
+Hog_office_Lanell,2017,Hog,Office,1.6707,1.6418,1.9198,1.4218,1.23,1.6418,top_oil_120,1.4218,hot_spot_140,1.23,hot_spot_120
+Hog_education_Beth,2017,Hog,Education,1.6703,1.6193,1.8678,1.3976,1.2176,1.6193,top_oil_120,1.3976,hot_spot_140,1.2176,hot_spot_120
+Hog_office_Concetta,2017,Hog,Office,1.6582,1.5151,1.7553,1.307,1.1348,1.5151,top_oil_120,1.307,hot_spot_140,1.1348,hot_spot_120
+Hog_office_Bessie,2017,Hog,Office,1.6054,1.5129,1.743,1.2994,1.1292,1.5129,top_oil_120,1.2994,hot_spot_140,1.1292,hot_spot_120
+Hog_office_Randi,2017,Hog,Office,1.6897,1.599,1.8627,1.3871,1.2044,1.599,top_oil_120,1.3871,hot_spot_140,1.2044,hot_spot_120
+Hog_office_Marilyn,2017,Hog,Office,1.6479,1.5621,1.7988,1.3393,1.1628,1.5621,top_oil_120,1.3393,hot_spot_140,1.1628,hot_spot_120
+Hog_office_Catharine,2017,Hog,Office,1.5576,1.5564,1.7852,1.3449,1.1759,1.5564,top_oil_120,1.3449,hot_spot_140,1.1759,hot_spot_120
+Hog_office_Gustavo,2017,Hog,Office,1.4497,1.5528,1.8305,1.356,1.1732,1.4497,aging,1.356,hot_spot_140,1.1732,hot_spot_120
+Hog_office_Darline,2017,Hog,Office,2.205,2.4941,2.2854,1.7897,1.6047,2.205,aging,1.7897,hot_spot_140,1.6047,hot_spot_120
+Hog_education_Sonia,2017,Hog,Education,1.4297,1.5017,1.7631,1.3147,1.1408,1.4297,aging,1.3147,hot_spot_140,1.1408,hot_spot_120
+Hog_office_Rolando,2017,Hog,Office,1.9873,2.2287,2.2834,1.7882,1.6033,1.9873,aging,1.7882,hot_spot_140,1.6033,hot_spot_120
+Hog_office_Bill,2017,Hog,Office,1.449,1.4147,1.6758,1.2415,1.0742,1.4147,top_oil_120,1.2415,hot_spot_140,1.0742,hot_spot_120
+Hog_office_Man,2017,Hog,Office,1.4559,1.4265,1.6753,1.2426,1.0761,1.4265,top_oil_120,1.2426,hot_spot_140,1.0761,hot_spot_120
+Hog_office_Mike,2017,Hog,Office,1.763,1.5481,1.7828,1.3291,1.155,1.5481,top_oil_120,1.3291,hot_spot_140,1.155,hot_spot_120
+Hog_office_Charla,2017,Hog,Office,1.4815,1.5734,1.7761,1.36,1.194,1.4815,aging,1.36,hot_spot_140,1.194,hot_spot_120
+Hog_office_Simon,2017,Hog,Office,1.7953,1.7032,1.8556,1.4038,1.232,1.7032,top_oil_120,1.4038,hot_spot_140,1.232,hot_spot_120
+Hog_office_Betsy,2017,Hog,Office,1.5536,1.4481,1.6918,1.2548,1.0866,1.4481,top_oil_120,1.2548,hot_spot_140,1.0866,hot_spot_120
+Hog_lodging_Ora,2017,Hog,Lodging/residential,1.4818,1.4716,1.7105,1.2773,1.1112,1.4716,top_oil_120,1.2773,hot_spot_140,1.1112,hot_spot_120
+Hog_industrial_Mariah,2017,Hog,Manufacturing/industrial,1.62,1.6635,1.8688,1.405,1.2262,1.62,aging,1.405,hot_spot_140,1.2262,hot_spot_120
+Hog_office_Elnora,2017,Hog,Office,1.3952,1.4464,1.7059,1.2648,1.0943,1.3952,aging,1.2648,hot_spot_140,1.0943,hot_spot_120
+Hog_office_Elke,2017,Hog,Office,1.5017,1.5555,1.7868,1.3392,1.168,1.5017,aging,1.3392,hot_spot_140,1.168,hot_spot_120
+Hog_education_Luvenia,2017,Hog,Education,1.4005,1.4053,1.6664,1.2361,1.0705,1.4005,aging,1.2361,hot_spot_140,1.0705,hot_spot_120
+Hog_education_Cathleen,2017,Hog,Education,1.7319,1.7875,2.1075,1.5632,1.3538,1.7319,aging,1.5632,hot_spot_140,1.3538,hot_spot_120
+Hog_office_Mary,2017,Hog,Office,1.6478,1.6734,1.8608,1.4211,1.2547,1.6478,aging,1.4211,hot_spot_140,1.2547,hot_spot_120
+Hog_office_Alexis,2017,Hog,Office,1.66,1.5074,1.7484,1.296,1.1218,1.5074,top_oil_120,1.296,hot_spot_140,1.1218,hot_spot_120
+Hog_health_Hisako,2017,Hog,Healthcare,1.3963,1.4887,1.7528,1.3001,1.1259,1.3963,aging,1.3001,hot_spot_140,1.1259,hot_spot_120
+Hog_parking_Marcus,2017,Hog,Parking,1.7418,1.9511,2.0768,1.6581,1.4862,1.7418,aging,1.6581,hot_spot_140,1.4862,hot_spot_120
+Hog_parking_Bernardo,2017,Hog,Parking,1.669,1.7869,1.9125,1.5034,1.3472,1.669,aging,1.5034,hot_spot_140,1.3472,hot_spot_120
+Hog_office_Leanne,2017,Hog,Office,1.4357,1.5951,1.8671,1.3936,1.2098,1.4357,aging,1.3936,hot_spot_140,1.2098,hot_spot_120
+Hog_office_Josefina,2017,Hog,Office,1.5836,1.6863,1.9904,1.4745,1.2758,1.5836,aging,1.4745,hot_spot_140,1.2758,hot_spot_120
+Hog_office_Nancie,2017,Hog,Office,1.635,1.6373,1.8954,1.4092,1.2224,1.635,aging,1.4092,hot_spot_140,1.2224,hot_spot_120
+Hog_education_Jared,2017,Hog,Education,2.0178,2.0071,2.0335,1.5848,1.4169,2.0071,top_oil_120,1.5848,hot_spot_140,1.4169,hot_spot_120
+Hog_health_Jenny,2017,Hog,Healthcare,1.7532,1.8065,2.1059,1.5618,1.3524,1.7532,aging,1.5618,hot_spot_140,1.3524,hot_spot_120
+Hog_office_Leon,2017,Hog,Office,1.8782,1.7671,1.9227,1.4748,1.3057,1.7671,top_oil_120,1.4748,hot_spot_140,1.3057,hot_spot_120
+Hog_office_Shon,2017,Hog,Office,1.671,1.76,1.9075,1.4874,1.3178,1.671,aging,1.4874,hot_spot_140,1.3178,hot_spot_120
+Hog_office_Corie,2017,Hog,Office,1.6799,1.5719,1.8071,1.3434,1.1652,1.5719,top_oil_120,1.3434,hot_spot_140,1.1652,hot_spot_120
+Hog_education_Bruno,2017,Hog,Education,1.9613,2.1303,2.2871,1.791,1.6059,1.9613,aging,1.791,hot_spot_140,1.6059,hot_spot_120
+Hog_parking_Jean,2017,Hog,Parking,1.826,1.9898,2.0183,1.6436,1.5065,1.826,aging,1.6436,hot_spot_140,1.5065,hot_spot_120
+Hog_industrial_Jeremy,2017,Hog,Manufacturing/industrial,1.6494,1.778,1.9592,1.494,1.3066,1.6494,aging,1.494,hot_spot_140,1.3066,hot_spot_120
+Hog_lodging_Nikki,2017,Hog,Lodging/residential,1.6015,1.5211,1.7478,1.303,1.1324,1.5211,top_oil_120,1.303,hot_spot_140,1.1324,hot_spot_120
+Hog_office_Catalina,2017,Hog,Office,1.7496,1.6167,1.7989,1.3804,1.2191,1.6167,top_oil_120,1.3804,hot_spot_140,1.2191,hot_spot_120
+Hog_lodging_Celeste,2017,Hog,Lodging/residential,1.5846,1.5635,1.773,1.3483,1.1735,1.5635,top_oil_120,1.3483,hot_spot_140,1.1735,hot_spot_120
+Hog_services_Kerrie,2017,Hog,Services,1.694,1.6806,1.8671,1.4006,1.2222,1.6806,top_oil_120,1.4006,hot_spot_140,1.2222,hot_spot_120
+Hog_education_Caridad,2017,Hog,Education,1.6575,1.5452,1.7816,1.3266,1.1518,1.5452,top_oil_120,1.3266,hot_spot_140,1.1518,hot_spot_120
+Hog_education_Roberto,2017,Hog,Education,1.6017,1.7036,1.9722,1.4791,1.2854,1.6017,aging,1.4791,hot_spot_140,1.2854,hot_spot_120
+Hog_lodging_Retha,2017,Hog,Lodging/residential,1.6599,1.4377,1.7004,1.263,1.0948,1.4377,top_oil_120,1.263,hot_spot_140,1.0948,hot_spot_120
+Hog_education_George,2017,Hog,Education,1.6801,1.7948,2.1117,1.5706,1.3627,1.6801,aging,1.5706,hot_spot_140,1.3627,hot_spot_120
+Hog_public_Octavia,2017,Hog,Public services,1.6127,1.6602,1.9024,1.4411,1.2501,1.6127,aging,1.4411,hot_spot_140,1.2501,hot_spot_120
+Hog_office_Lizzie,2017,Hog,Office,1.44,1.5246,1.7817,1.3277,1.1486,1.44,aging,1.3277,hot_spot_140,1.1486,hot_spot_120
+Hog_assembly_Maribel,2017,Hog,Entertainment/public assembly,1.5119,1.5257,1.7592,1.3169,1.1471,1.5119,aging,1.3169,hot_spot_140,1.1471,hot_spot_120
+Hog_parking_Cliff,2017,Hog,Parking,1.6318,1.6227,1.8958,1.406,1.2175,1.6227,top_oil_120,1.406,hot_spot_140,1.2175,hot_spot_120
+Hog_industrial_Jay,2017,Hog,Manufacturing/industrial,1.5064,1.6089,1.8075,1.388,1.2292,1.5064,aging,1.388,hot_spot_140,1.2292,hot_spot_120
+Hog_office_Myles,2017,Hog,Office,1.6224,1.5591,1.8132,1.3501,1.1722,1.5591,top_oil_120,1.3501,hot_spot_140,1.1722,hot_spot_120
+Hog_education_Jewel,2017,Hog,Education,1.61,1.605,1.8292,1.3727,1.1982,1.605,top_oil_120,1.3727,hot_spot_140,1.1982,hot_spot_120
+Hog_parking_Jeana,2017,Hog,Parking,2.2541,2.3838,2.2769,1.8384,1.6773,2.2541,aging,1.8384,hot_spot_140,1.6773,hot_spot_120
+Hog_lodging_Francisco,2017,Hog,Lodging/residential,1.5907,1.5632,1.7737,1.3425,1.1701,1.5632,top_oil_120,1.3425,hot_spot_140,1.1701,hot_spot_120
+Hog_education_Leandro,2017,Hog,Education,1.5673,1.5312,1.8098,1.341,1.1603,1.5312,top_oil_120,1.341,hot_spot_140,1.1603,hot_spot_120
+Hog_assembly_Dona,2017,Hog,Entertainment/public assembly,1.6628,1.5046,1.7278,1.2899,1.122,1.5046,top_oil_120,1.2899,hot_spot_140,1.122,hot_spot_120
+Hog_industrial_Joanne,2017,Hog,Manufacturing/industrial,1.7131,1.6211,1.853,1.3889,1.2113,1.6211,top_oil_120,1.3889,hot_spot_140,1.2113,hot_spot_120
+Hog_lodging_Brian,2017,Hog,Lodging/residential,1.9352,2.1053,2.19,1.7157,1.5386,1.9352,aging,1.7157,hot_spot_140,1.5386,hot_spot_120
+Hog_parking_Shannon,2017,Hog,Parking,2.2542,2.2015,2.1764,1.6352,1.4288,2.1764,hot_spot_200,1.6352,hot_spot_140,1.4288,hot_spot_120
+Hog_office_Eloise,2017,Hog,Office,1.5353,1.6885,1.9739,1.4702,1.2767,1.5353,aging,1.4702,hot_spot_140,1.2767,hot_spot_120
+Hog_office_Byron,2017,Hog,Office,1.7853,1.8986,2.0804,1.5849,1.3972,1.7853,aging,1.5849,hot_spot_140,1.3972,hot_spot_120
+Hog_public_Gerard,2017,Hog,Public services,1.6573,1.7917,1.9117,1.5013,1.3484,1.6573,aging,1.5013,hot_spot_140,1.3484,hot_spot_120
+Hog_assembly_Pedro,2017,Hog,Entertainment/public assembly,1.6417,1.4754,1.7121,1.275,1.1072,1.4754,top_oil_120,1.275,hot_spot_140,1.1072,hot_spot_120
+Hog_office_Sherrie,2017,Hog,Office,1.6536,1.5089,1.7471,1.2954,1.1215,1.5089,top_oil_120,1.2954,hot_spot_140,1.1215,hot_spot_120
+Hog_education_Odell,2017,Hog,Education,1.3934,1.425,1.6754,1.2461,1.0811,1.3934,aging,1.2461,hot_spot_140,1.0811,hot_spot_120
+Hog_education_Robert,2017,Hog,Education,1.6776,1.4869,1.73,1.2812,1.1083,1.4869,top_oil_120,1.2812,hot_spot_140,1.1083,hot_spot_120
+Hog_public_Brad,2017,Hog,Public services,1.3719,1.5666,1.8346,1.3707,1.1893,1.3719,aging,1.3707,hot_spot_140,1.1893,hot_spot_120
+Hog_office_Emmanuel,2017,Hog,Office,2.3241,2.4232,2.2382,1.7034,1.5007,2.2382,hot_spot_200,1.7034,hot_spot_140,1.5007,hot_spot_120
+Hog_education_Haywood,2017,Hog,Education,2.1189,2.4258,2.2904,1.7936,1.6082,2.1189,aging,1.7936,hot_spot_140,1.6082,hot_spot_120
+Hog_public_Crystal,2017,Hog,Public services,1.539,1.4684,1.6998,1.2752,1.1103,1.4684,top_oil_120,1.2752,hot_spot_140,1.1103,hot_spot_120
+Hog_office_Vera,2017,Hog,Office,1.6502,1.866,1.9906,1.5764,1.4151,1.6502,aging,1.5764,hot_spot_140,1.4151,hot_spot_120
+Hog_office_Richelle,2017,Hog,Office,1.515,1.6548,1.9193,1.4331,1.2467,1.515,aging,1.4331,hot_spot_140,1.2467,hot_spot_120
+Hog_lodging_Hal,2017,Hog,Lodging/residential,1.803,1.6975,1.9627,1.4616,1.2692,1.6975,top_oil_120,1.4616,hot_spot_140,1.2692,hot_spot_120
+Hog_assembly_Jasmine,2017,Hog,Entertainment/public assembly,1.5573,1.5688,1.7864,1.3425,1.1729,1.5573,aging,1.3425,hot_spot_140,1.1729,hot_spot_120
+Hog_office_Garrett,2017,Hog,Office,1.7812,1.6942,1.9261,1.4484,1.2661,1.6942,top_oil_120,1.4484,hot_spot_140,1.2661,hot_spot_120
+Hog_office_Denita,2017,Hog,Office,1.6259,1.4753,1.718,1.2723,1.1006,1.4753,top_oil_120,1.2723,hot_spot_140,1.1006,hot_spot_120
+Cockatoo_lodging_Aimee,2017,Cockatoo,Lodging/residential,1.822,1.8203,2.0048,1.5479,1.376,1.8203,top_oil_120,1.5479,hot_spot_140,1.376,hot_spot_120
+Cockatoo_public_Chiquita,2017,Cockatoo,Public services,1.5635,1.6443,1.8802,1.4145,1.2367,1.5635,aging,1.4145,hot_spot_140,1.2367,hot_spot_120
+Cockatoo_assembly_Meredith,2017,Cockatoo,Entertainment/public assembly,1.5936,1.6553,1.9309,1.4476,1.2598,1.5936,aging,1.4476,hot_spot_140,1.2598,hot_spot_120
+Cockatoo_assembly_Rodger,2017,Cockatoo,Entertainment/public assembly,1.9474,2.0556,2.1475,1.7014,1.5316,1.9474,aging,1.7014,hot_spot_140,1.5316,hot_spot_120
+Cockatoo_assembly_Genoveva,2017,Cockatoo,Entertainment/public assembly,1.8796,1.7949,1.9644,1.4783,1.2928,1.7949,top_oil_120,1.4783,hot_spot_140,1.2928,hot_spot_120
+Cockatoo_office_Jimmy,2017,Cockatoo,Office,1.9312,1.7675,1.9564,1.4599,1.2695,1.7675,top_oil_120,1.4599,hot_spot_140,1.2695,hot_spot_120
+Cockatoo_office_Rodney,2017,Cockatoo,Office,1.6115,1.7123,1.9497,1.4652,1.2778,1.6115,aging,1.4652,hot_spot_140,1.2778,hot_spot_120
+Cockatoo_industrial_Sarita,2017,Cockatoo,Manufacturing/industrial,1.5306,1.5797,1.8223,1.3696,1.1915,1.5306,aging,1.3696,hot_spot_140,1.1915,hot_spot_120
+Cockatoo_education_Helene,2017,Cockatoo,Education,1.7115,1.8676,1.9832,1.556,1.3967,1.7115,aging,1.556,hot_spot_140,1.3967,hot_spot_120
+Cockatoo_assembly_Griselda,2017,Cockatoo,Entertainment/public assembly,1.6355,1.7317,1.8788,1.4333,1.2646,1.6355,aging,1.4333,hot_spot_140,1.2646,hot_spot_120
+Cockatoo_lodging_Cletus,2017,Cockatoo,Lodging/residential,1.6456,1.7142,1.9373,1.4557,1.2718,1.6456,aging,1.4557,hot_spot_140,1.2718,hot_spot_120
+Cockatoo_education_Eunice,2017,Cockatoo,Education,1.6444,1.6696,1.9166,1.4278,1.2401,1.6444,aging,1.4278,hot_spot_140,1.2401,hot_spot_120
+Cockatoo_lodging_Lana,2017,Cockatoo,Lodging/residential,1.9707,2.0453,2.1695,1.671,1.4833,1.9707,aging,1.671,hot_spot_140,1.4833,hot_spot_120
+Cockatoo_lodging_Katharine,2017,Cockatoo,Lodging/residential,1.8333,1.8192,2.0179,1.5591,1.3589,1.8192,top_oil_120,1.5591,hot_spot_140,1.3589,hot_spot_120
+Cockatoo_lodging_Tesha,2017,Cockatoo,Lodging/residential,1.5962,1.5793,1.7823,1.3287,1.1546,1.5793,top_oil_120,1.3287,hot_spot_140,1.1546,hot_spot_120
+Cockatoo_education_Mayra,2017,Cockatoo,Education,1.8557,1.8054,1.9944,1.5565,1.3526,1.8054,top_oil_120,1.5565,hot_spot_140,1.3526,hot_spot_120
+Cockatoo_lodging_Kyle,2017,Cockatoo,Lodging/residential,1.5563,1.6155,1.7975,1.3588,1.1917,1.5563,aging,1.3588,hot_spot_140,1.1917,hot_spot_120
+Cockatoo_assembly_Emilio,2017,Cockatoo,Entertainment/public assembly,1.6168,1.6067,1.7907,1.3749,1.218,1.6067,top_oil_120,1.3749,hot_spot_140,1.218,hot_spot_120
+Cockatoo_office_Delores,2017,Cockatoo,Office,1.627,1.7175,1.9634,1.4621,1.2695,1.627,aging,1.4621,hot_spot_140,1.2695,hot_spot_120
+Cockatoo_education_Sheryl,2017,Cockatoo,Education,1.401,1.5845,1.8294,1.3749,1.2013,1.401,aging,1.3749,hot_spot_140,1.2013,hot_spot_120
+Cockatoo_science_Rex,2017,Cockatoo,Technology/science,1.5621,1.6761,1.9507,1.4564,1.2669,1.5621,aging,1.4564,hot_spot_140,1.2669,hot_spot_120
+Cockatoo_office_Kristin,2017,Cockatoo,Office,1.507,1.7386,1.9197,1.4964,1.3126,1.507,aging,1.4964,hot_spot_140,1.3126,hot_spot_120
+Cockatoo_education_Melanie,2017,Cockatoo,Education,2.0606,1.9697,2.23,1.6797,1.4698,1.9697,top_oil_120,1.6797,hot_spot_140,1.4698,hot_spot_120
+Cockatoo_education_Collin,2017,Cockatoo,Education,1.4661,1.5471,1.7796,1.3356,1.1658,1.4661,aging,1.3356,hot_spot_140,1.1658,hot_spot_120
+Cockatoo_education_Laurence,2017,Cockatoo,Education,1.9181,1.8061,1.9153,1.4705,1.3027,1.8061,top_oil_120,1.4705,hot_spot_140,1.3027,hot_spot_120
+Cockatoo_lodging_Lynne,2017,Cockatoo,Lodging/residential,1.6595,1.6502,1.8636,1.402,1.2257,1.6502,top_oil_120,1.402,hot_spot_140,1.2257,hot_spot_120
+Cockatoo_assembly_Fernanda,2017,Cockatoo,Entertainment/public assembly,1.5938,1.5635,1.7952,1.3419,1.1683,1.5635,top_oil_120,1.3419,hot_spot_140,1.1683,hot_spot_120
+Cockatoo_office_Elbert,2017,Cockatoo,Office,1.67,1.52,1.7488,1.3073,1.1381,1.52,top_oil_120,1.3073,hot_spot_140,1.1381,hot_spot_120
+Cockatoo_education_Brendan,2017,Cockatoo,Education,1.5567,1.634,1.8803,1.4061,1.2239,1.5567,aging,1.4061,hot_spot_140,1.2239,hot_spot_120
+Cockatoo_education_Joel,2017,Cockatoo,Education,1.6589,1.7039,1.8802,1.4294,1.2584,1.6589,aging,1.4294,hot_spot_140,1.2584,hot_spot_120
+Cockatoo_office_Georgia,2017,Cockatoo,Office,1.5766,1.6037,1.8488,1.3804,1.2009,1.5766,aging,1.3804,hot_spot_140,1.2009,hot_spot_120
+Cockatoo_education_Jack,2017,Cockatoo,Education,1.7788,1.5313,1.7606,1.3143,1.1432,1.5313,top_oil_120,1.3143,hot_spot_140,1.1432,hot_spot_120
+Cockatoo_education_Magdalena,2017,Cockatoo,Education,1.6515,1.6139,1.8289,1.3742,1.2004,1.6139,top_oil_120,1.3742,hot_spot_140,1.2004,hot_spot_120
+Cockatoo_lodging_Alicia,2017,Cockatoo,Lodging/residential,1.7473,1.6757,1.8332,1.3971,1.2213,1.6757,top_oil_120,1.3971,hot_spot_140,1.2213,hot_spot_120
+Cockatoo_lodging_Mandy,2017,Cockatoo,Lodging/residential,1.6693,1.7292,1.9038,1.4509,1.2674,1.6693,aging,1.4509,hot_spot_140,1.2674,hot_spot_120
+Cockatoo_education_Shawn,2017,Cockatoo,Education,1.6035,1.6104,1.8539,1.3843,1.2042,1.6035,aging,1.3843,hot_spot_140,1.2042,hot_spot_120
+Cockatoo_industrial_Nathaniel,2017,Cockatoo,Manufacturing/industrial,1.6884,1.7533,1.903,1.4892,1.3347,1.6884,aging,1.4892,hot_spot_140,1.3347,hot_spot_120
+Cockatoo_lodging_Tessie,2017,Cockatoo,Lodging/residential,1.6328,1.6955,1.8699,1.415,1.2419,1.6328,aging,1.415,hot_spot_140,1.2419,hot_spot_120
+Cockatoo_education_Brigitte,2017,Cockatoo,Education,1.3803,1.5074,1.7609,1.3122,1.1395,1.3803,aging,1.3122,hot_spot_140,1.1395,hot_spot_120
+Cockatoo_assembly_Heath,2017,Cockatoo,Entertainment/public assembly,2.2484,2.3342,2.2463,1.7789,1.6056,2.2463,hot_spot_200,1.7789,hot_spot_140,1.6056,hot_spot_120
+Cockatoo_lodging_Jim,2017,Cockatoo,Lodging/residential,1.5798,1.6751,1.9173,1.4333,1.2478,1.5798,aging,1.4333,hot_spot_140,1.2478,hot_spot_120
+Cockatoo_lodging_Eric,2017,Cockatoo,Lodging/residential,1.7437,1.7212,1.9165,1.4326,1.2466,1.7212,top_oil_120,1.4326,hot_spot_140,1.2466,hot_spot_120
+Cockatoo_education_Claudine,2017,Cockatoo,Education,1.8121,1.9341,2.0837,1.5789,1.3791,1.8121,aging,1.5789,hot_spot_140,1.3791,hot_spot_120
+Cockatoo_utility_Sherri,2017,Cockatoo,Utility,1.6009,1.6194,1.8659,1.3932,1.2119,1.6009,aging,1.3932,hot_spot_140,1.2119,hot_spot_120
+Cockatoo_education_Joeann,2017,Cockatoo,Education,1.5909,1.7242,1.8848,1.4747,1.2984,1.5909,aging,1.4747,hot_spot_140,1.2984,hot_spot_120
+Cockatoo_education_Erik,2017,Cockatoo,Education,1.4641,1.4679,1.7009,1.2701,1.1049,1.4641,aging,1.2701,hot_spot_140,1.1049,hot_spot_120
+Cockatoo_education_Clifton,2017,Cockatoo,Education,1.4485,1.5956,1.7892,1.36,1.1831,1.4485,aging,1.36,hot_spot_140,1.1831,hot_spot_120
+Cockatoo_education_Victoria,2017,Cockatoo,Education,1.8571,1.7189,1.8862,1.4302,1.2559,1.7189,top_oil_120,1.4302,hot_spot_140,1.2559,hot_spot_120
+Cockatoo_education_Charity,2017,Cockatoo,Education,1.4942,1.4644,1.7003,1.2663,1.0996,1.4644,top_oil_120,1.2663,hot_spot_140,1.0996,hot_spot_120
+Cockatoo_education_Nelda,2017,Cockatoo,Education,1.5751,1.7243,1.8883,1.4549,1.2916,1.5751,aging,1.4549,hot_spot_140,1.2916,hot_spot_120
+Cockatoo_education_Terrence,2017,Cockatoo,Education,1.4633,1.5308,1.7438,1.3111,1.1394,1.4633,aging,1.3111,hot_spot_140,1.1394,hot_spot_120
+Cockatoo_office_Pansy,2017,Cockatoo,Office,1.6098,1.7104,1.9682,1.4695,1.2783,1.6098,aging,1.4695,hot_spot_140,1.2783,hot_spot_120
+Cockatoo_lodging_Javier,2017,Cockatoo,Lodging/residential,1.5999,1.701,1.8742,1.4249,1.2467,1.5999,aging,1.4249,hot_spot_140,1.2467,hot_spot_120
+Cockatoo_lodging_Emory,2017,Cockatoo,Lodging/residential,1.5135,1.5137,1.7365,1.2999,1.1328,1.5135,aging,1.2999,hot_spot_140,1.1328,hot_spot_120
+Cockatoo_office_Paige,2017,Cockatoo,Office,1.4931,1.5265,1.7617,1.3119,1.1391,1.4931,aging,1.3119,hot_spot_140,1.1391,hot_spot_120
+Cockatoo_office_Lorraine,2017,Cockatoo,Office,2.0428,2.1203,2.1153,1.6349,1.447,2.0428,aging,1.6349,hot_spot_140,1.447,hot_spot_120
+Cockatoo_assembly_Ed,2017,Cockatoo,Entertainment/public assembly,1.719,1.6663,1.8989,1.4273,1.2458,1.6663,top_oil_120,1.4273,hot_spot_140,1.2458,hot_spot_120
+Cockatoo_lodging_Olga,2017,Cockatoo,Lodging/residential,1.8579,1.962,2.0359,1.6329,1.4844,1.8579,aging,1.6329,hot_spot_140,1.4844,hot_spot_120
+Cockatoo_assembly_Valencia,2017,Cockatoo,Entertainment/public assembly,1.6807,1.6031,1.7839,1.3718,1.2164,1.6031,top_oil_120,1.3718,hot_spot_140,1.2164,hot_spot_120
+Cockatoo_education_Maynard,2017,Cockatoo,Education,2.1796,2.212,2.2034,1.7043,1.5168,2.1796,aging,1.7043,hot_spot_140,1.5168,hot_spot_120
+Cockatoo_assembly_Evelyn,2017,Cockatoo,Entertainment/public assembly,1.8436,1.6516,1.8369,1.3847,1.2123,1.6516,top_oil_120,1.3847,hot_spot_140,1.2123,hot_spot_120
+Cockatoo_office_Margaret,2017,Cockatoo,Office,1.9835,2.0264,2.0437,1.6185,1.4607,1.9835,aging,1.6185,hot_spot_140,1.4607,hot_spot_120
+Cockatoo_education_Doreen,2017,Cockatoo,Education,1.6055,1.6881,1.9222,1.4366,1.2505,1.6055,aging,1.4366,hot_spot_140,1.2505,hot_spot_120
+Cockatoo_education_Gussie,2017,Cockatoo,Education,1.4819,1.5909,1.8384,1.3743,1.1956,1.4819,aging,1.3743,hot_spot_140,1.1956,hot_spot_120
+Cockatoo_education_Jon,2017,Cockatoo,Education,1.5992,1.6801,1.8503,1.418,1.2514,1.5992,aging,1.418,hot_spot_140,1.2514,hot_spot_120
+Cockatoo_public_Valerie,2017,Cockatoo,Public services,1.4365,1.5034,1.769,1.3191,1.1456,1.4365,aging,1.3191,hot_spot_140,1.1456,hot_spot_120
+Cockatoo_office_Alton,2017,Cockatoo,Office,1.7389,1.7317,1.8696,1.4462,1.2871,1.7317,top_oil_120,1.4462,hot_spot_140,1.2871,hot_spot_120
+Cockatoo_education_Deloris,2017,Cockatoo,Education,1.5341,1.6758,1.8853,1.4074,1.2242,1.5341,aging,1.4074,hot_spot_140,1.2242,hot_spot_120
+Cockatoo_office_Laila,2017,Cockatoo,Office,1.4483,1.5059,1.7416,1.3003,1.1311,1.4483,aging,1.3003,hot_spot_140,1.1311,hot_spot_120
+Cockatoo_lodging_Johnathan,2017,Cockatoo,Lodging/residential,1.7205,1.8894,1.9938,1.5646,1.4029,1.7205,aging,1.5646,hot_spot_140,1.4029,hot_spot_120
+Cockatoo_lodging_Judi,2017,Cockatoo,Lodging/residential,1.8958,1.7834,1.9593,1.4897,1.3116,1.7834,top_oil_120,1.4897,hot_spot_140,1.3116,hot_spot_120
+Cockatoo_lodging_Albert,2017,Cockatoo,Lodging/residential,1.6284,1.7975,1.9572,1.4947,1.3197,1.6284,aging,1.4947,hot_spot_140,1.3197,hot_spot_120
+Cockatoo_education_Rita,2017,Cockatoo,Education,1.8653,1.9608,2.0923,1.6324,1.4604,1.8653,aging,1.6324,hot_spot_140,1.4604,hot_spot_120
+Cockatoo_assembly_Tabitha,2017,Cockatoo,Entertainment/public assembly,1.8681,1.8284,1.96,1.5109,1.3419,1.8284,top_oil_120,1.5109,hot_spot_140,1.3419,hot_spot_120
+Cockatoo_lodging_Linwood,2017,Cockatoo,Lodging/residential,2.0368,2.1182,2.1564,1.7319,1.5755,2.0368,aging,1.7319,hot_spot_140,1.5755,hot_spot_120
+Cockatoo_education_Arlen,2017,Cockatoo,Education,1.7207,1.7812,1.9899,1.4989,1.3117,1.7207,aging,1.4989,hot_spot_140,1.3117,hot_spot_120
+Cockatoo_lodging_Carmen,2017,Cockatoo,Lodging/residential,1.8618,1.9279,2.0445,1.5917,1.4222,1.8618,aging,1.5917,hot_spot_140,1.4222,hot_spot_120
+Cockatoo_lodging_Ana,2017,Cockatoo,Lodging/residential,1.9393,2.0413,2.1446,1.6712,1.4731,1.9393,aging,1.6712,hot_spot_140,1.4731,hot_spot_120
+Cockatoo_office_Gail,2017,Cockatoo,Office,1.8461,1.7196,1.9413,1.449,1.2603,1.7196,top_oil_120,1.449,hot_spot_140,1.2603,hot_spot_120
+Cockatoo_lodging_Elvia,2017,Cockatoo,Lodging/residential,1.5869,1.7223,1.9623,1.4913,1.2973,1.5869,aging,1.4913,hot_spot_140,1.2973,hot_spot_120
+Cockatoo_education_Flora,2017,Cockatoo,Education,1.2726,1.4576,1.6923,1.267,1.1042,1.2726,aging,1.267,hot_spot_140,1.1042,hot_spot_120
+Cockatoo_office_Jodie,2017,Cockatoo,Office,1.7651,1.8385,1.9341,1.5383,1.3917,1.7651,aging,1.5383,hot_spot_140,1.3917,hot_spot_120
+Cockatoo_education_Orlando,2017,Cockatoo,Education,1.5744,1.6794,1.8352,1.4015,1.2373,1.5744,aging,1.4015,hot_spot_140,1.2373,hot_spot_120
+Cockatoo_office_Giovanni,2017,Cockatoo,Office,1.5564,1.5153,1.75,1.3047,1.1339,1.5153,top_oil_120,1.3047,hot_spot_140,1.1339,hot_spot_120
+Cockatoo_office_Roxanna,2017,Cockatoo,Office,1.8309,1.9382,2.0485,1.6201,1.4316,1.8309,aging,1.6201,hot_spot_140,1.4316,hot_spot_120
+Cockatoo_lodging_Raphael,2017,Cockatoo,Lodging/residential,1.7017,1.8199,1.967,1.4753,1.2873,1.7017,aging,1.4753,hot_spot_140,1.2873,hot_spot_120
+Cockatoo_religion_Diedre,2017,Cockatoo,Religious worship,1.8505,1.8658,1.9923,1.5375,1.3664,1.8505,aging,1.5375,hot_spot_140,1.3664,hot_spot_120
+Cockatoo_assembly_Ralph,2017,Cockatoo,Entertainment/public assembly,1.9145,1.9364,1.9954,1.5231,1.3443,1.9145,aging,1.5231,hot_spot_140,1.3443,hot_spot_120
+Cockatoo_office_Christy,2017,Cockatoo,Office,1.6684,1.6977,1.9579,1.4636,1.2742,1.6684,aging,1.4636,hot_spot_140,1.2742,hot_spot_120
+Cockatoo_assembly_Doyle,2017,Cockatoo,Entertainment/public assembly,1.4874,1.496,1.7239,1.2887,1.1219,1.4874,aging,1.2887,hot_spot_140,1.1219,hot_spot_120
+Cockatoo_assembly_Pierre,2017,Cockatoo,Entertainment/public assembly,1.6361,1.5695,1.7702,1.3317,1.1643,1.5695,top_oil_120,1.3317,hot_spot_140,1.1643,hot_spot_120
+Cockatoo_education_Julio,2017,Cockatoo,Education,1.5161,1.7116,1.8737,1.4359,1.2706,1.5161,aging,1.4359,hot_spot_140,1.2706,hot_spot_120
+Cockatoo_lodging_Homer,2017,Cockatoo,Lodging/residential,1.4179,1.4768,1.7235,1.2882,1.1191,1.4179,aging,1.2882,hot_spot_140,1.1191,hot_spot_120
+Cockatoo_office_Ada,2017,Cockatoo,Office,1.3779,1.5217,1.7506,1.3081,1.1363,1.3779,aging,1.3081,hot_spot_140,1.1363,hot_spot_120
+Cockatoo_education_Julia,2017,Cockatoo,Education,1.6686,1.6197,1.8315,1.3864,1.217,1.6197,top_oil_120,1.3864,hot_spot_140,1.217,hot_spot_120
+Cockatoo_lodging_Josephine,2017,Cockatoo,Lodging/residential,1.8662,1.7368,1.8736,1.4291,1.2608,1.7368,top_oil_120,1.4291,hot_spot_140,1.2608,hot_spot_120
+Cockatoo_education_Janet,2017,Cockatoo,Education,1.35,1.4596,1.6947,1.2655,1.101,1.35,aging,1.2655,hot_spot_140,1.101,hot_spot_120
+Cockatoo_education_Minh,2017,Cockatoo,Education,1.5109,1.4965,1.7361,1.2944,1.125,1.4965,top_oil_120,1.2944,hot_spot_140,1.125,hot_spot_120
+Cockatoo_education_Oliver,2017,Cockatoo,Education,1.5603,1.5878,1.8088,1.354,1.1799,1.5603,aging,1.354,hot_spot_140,1.1799,hot_spot_120
+Cockatoo_education_Marva,2017,Cockatoo,Education,1.5761,1.5617,1.7934,1.3404,1.1668,1.5617,top_oil_120,1.3404,hot_spot_140,1.1668,hot_spot_120
+Cockatoo_education_June,2017,Cockatoo,Education,1.4926,1.582,1.7931,1.3488,1.1792,1.4926,aging,1.3488,hot_spot_140,1.1792,hot_spot_120
+Cockatoo_education_Lionel,2017,Cockatoo,Education,1.445,1.5877,1.8459,1.3755,1.1949,1.445,aging,1.3755,hot_spot_140,1.1949,hot_spot_120
+Cockatoo_public_Leah,2017,Cockatoo,Public services,1.4391,1.5884,1.8419,1.3769,1.1987,1.4391,aging,1.3769,hot_spot_140,1.1987,hot_spot_120
+Cockatoo_education_Amira,2017,Cockatoo,Education,1.6988,1.7056,1.8949,1.4303,1.2534,1.6988,aging,1.4303,hot_spot_140,1.2534,hot_spot_120
+Cockatoo_public_Harland,2017,Cockatoo,Public services,1.4756,1.6185,1.8468,1.4003,1.2182,1.4756,aging,1.4003,hot_spot_140,1.2182,hot_spot_120
+Cockatoo_public_Caleb,2017,Cockatoo,Public services,1.4733,1.5546,1.8101,1.3516,1.1759,1.4733,aging,1.3516,hot_spot_140,1.1759,hot_spot_120
+Cockatoo_education_Tyler,2017,Cockatoo,Education,1.3142,1.5049,1.7496,1.3081,1.1389,1.3142,aging,1.3081,hot_spot_140,1.1389,hot_spot_120
+Cockatoo_public_Shad,2017,Cockatoo,Public services,1.78,1.6003,1.7793,1.3622,1.2046,1.6003,top_oil_120,1.3622,hot_spot_140,1.2046,hot_spot_120

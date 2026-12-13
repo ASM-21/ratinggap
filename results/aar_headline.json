@@ -81,7 +81,7 @@
   "aar_over_static_unsafe_ratio_median_pessimistic": 26.49,
   "aar_over_static_unsafe_ratio_range_pessimistic": [
     3.26,
-    358.93
+    359.0
   ],
   "night_share_of_aar_unsafe_median": 0.697,
   "night_share_of_aar_unsafe_range": [

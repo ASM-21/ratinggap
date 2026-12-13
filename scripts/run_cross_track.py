@@ -80,6 +80,16 @@ def main():
             "ambient_share": b["ambient_share_of_explained_variance"], "n_building_years": b["n_building_years"],
             "below_half": b["ambient_share_of_explained_variance"] < 0.5,
         }
+    # Second re-test (session 8): the same split once temperature limits can bind as well as aging.
+    lim_path = RES / "limits.json"
+    if lim_path.exists():
+        lm = json.loads(lim_path.read_text())["ambient_share_of_explained_variance"]
+        out["transformers_measured_retest_temperature_limits"] = {
+            "what": "as transformers_measured_retest, for the binding peak (lowest of the aging peak and the top-oil and "
+                    "hot-spot limit peaks) under each limit set in results/limits.json",
+            "ambient_share": {k: v for k, v in lm.items() if k != "aging_only"},
+            "below_half": all(v < 0.5 for k, v in lm.items() if k != "aging_only"),
+        }
     (RES / "cross_track.json").write_text(json.dumps(out, indent=2) + "\n")
     print(json.dumps(out, indent=2))
 

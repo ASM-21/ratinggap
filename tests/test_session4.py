@@ -312,3 +312,62 @@ def test_building_groups_pinned():
     assert not sc.pop("2_falsified_k8_headroom_ratio_below_1_02") and all(sc.values())
     notes = (ROOT / "notes" / "predictions.md").read_text()
     assert "## Session 7" in notes and "### Result" in notes
+
+
+# ---------- session 8: which limit binds, aging or temperature ----------
+
+def test_limit_peak_matches_steady_state():
+    """A flat load at constant air reaches steady state, where the limit peak has a closed form."""
+    from ratinggap import building_aging as ba
+    from ratinggap import transformer as tx
+    sp = tx.DISTRIBUTION_65C
+    T = 24 * 60  # a day of minutes, far longer than the oil time constant
+    shape, amb = np.ones((T, 1)), np.full((T, 1), 30.0)
+
+    def brentq(f, lo, hi):  # plain bisection; scipy is not a dependency
+        for _ in range(200):
+            mid = 0.5 * (lo + hi)
+            lo, hi = (mid, hi) if f(mid) < 0 else (lo, mid)
+        return 0.5 * (lo + hi)
+
+    def top_oil(k):
+        return 30.0 + sp.top_oil_rise_rated_k * ((k ** 2 * sp.loss_ratio_r + 1) / (sp.loss_ratio_r + 1)) ** sp.n
+    k_to = brentq(lambda k: top_oil(k) - 120.0, 0.5, 4.0)
+    k_hs = brentq(lambda k: top_oil(k) + sp.hot_spot_gradient_rated_k * k ** (2 * sp.m) - 140.0, 0.5, 4.0)
+    assert ba.limit_peak(shape, amb, 1.0, top_oil_c=120.0)[0] == pytest.approx(k_to, rel=1e-6)
+    assert ba.limit_peak(shape, amb, 1.0, hot_spot_c=140.0)[0] == pytest.approx(k_hs, rel=1e-6)
+    p = [ba.limit_peak(shape, amb, 1.0, hot_spot_c=c)[0] for c in (120.0, 140.0, 200.0)]
+    assert p[0] < p[1] < p[2]
+
+
+def test_limits_sample_recomputes():
+    from ratinggap import building_aging as ba
+    z = np.load(ROOT / "data" / "bdg2_meters" / "sample.npz")
+    d = pd.read_csv(RES / "limits_buildings.csv").set_index(["year", "building_id"])
+    for year in (2016, 2017):
+        ids = z[f"{year}_ids"]
+        sh, am = z[f"{year}_shape"].astype(float), z[f"{year}_ambient"].astype(float)
+        got = ba.limit_peak(sh, am, 60.0, top_oil_c=120.0)
+        want = d.loc[[(year, i) for i in ids], "p_top_oil_120"].to_numpy()
+        assert np.allclose(got, want, rtol=2e-4)  # float32 storage of the inputs
+
+
+def test_limits_pinned():
+    lm = json.loads((RES / "limits.json").read_text())
+    d = pd.read_csv(RES / "limits_buildings.csv")
+    for scen, lims in lm["scenarios"].items():
+        cols = ["p_star"] + [f"p_{x}" for x in lims]
+        assert np.allclose(d[f"p_bind_{scen}"], d[cols].min(axis=1))
+        assert (d[f"p_bind_{scen}"] <= d.p_star + 1e-9).all()
+    assert (d.p_hot_spot_120 < d.p_hot_spot_140).all() and (d.p_hot_spot_140 < d.p_hot_spot_200).all()
+    b = lm["buildings"]
+    assert b["a_distribution"]["share_temperature_binds"] < 0.5 < b["b_hot_spot_140"]["share_temperature_binds"]
+    sc = lm["prediction_scoring"]
+    assert sc["1_falsified_a_binds_in_fewer_than_half"] and not sc["1_a_temperature_binds_more_than_half"]
+    assert sc["2_ambient_share_above_aging_only"] and sc["2_ambient_share_below_half"] and sc["3_k8_undersize_2_to_10pct"]
+    ph = lm["post_hoc_a_distribution"]["share_temperature_binds_by_load_factor_third"]
+    assert ph["low"] > ph["mid"] > ph["high"]
+    ct = json.loads((RES / "cross_track.json").read_text())
+    assert ct["verdict"] == "fails" and ct["transformers_measured_retest_temperature_limits"]["below_half"]
+    notes = (ROOT / "notes" / "predictions.md").read_text()
+    assert "## Session 8" in notes and notes.count("### Result") >= 2

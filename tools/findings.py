@@ -70,7 +70,7 @@ def render() -> str:
     return "\n".join([BEGIN, "", "### Session 1: typical-year weather, seven climates", "",
                       f"Case: {case}. Bracket = reported calms set to 1.03 m/s (low) and 0 m/s (high); "
                       "headroom and variance shares are for the 0 m/s treatment.", "", table, "", *findings, "",
-                      render_actual(), "", render_session3(), "", render_session4(), "", render_session5(), "", render_session6(), "", render_session7(), "", END])
+                      render_actual(), "", render_session3(), "", render_session4(), "", render_session5(), "", render_session6(), "", render_session7(), "", render_session8(), "", END])
 
 
 def render_actual() -> str:
@@ -431,6 +431,42 @@ def render_session7() -> str:
         f"single buildings, ranks the groups' tolerable peak at Spearman {sc['spearman']:.2f} and is within 10% for "
         f"{pct(sc['within_10pct'], 0)} of groups. It errs high by a median {pct(sc['median_ratio_screen_over_actual'] - 1, 0)}, "
         f"so it captures most but not all of the headroom a flatter summed load gives up.")
+    return "\n".join(lines)
+
+
+def render_session8() -> str:
+    path = ROOT / "results" / "limits.json"
+    if not path.exists():
+        return ""
+    lm = json.loads(path.read_text())
+    b, h, sh = lm["buildings"], lm["homes"], lm["shared_groups"]
+    a, bb, c = b["a_distribution"], b["b_hot_spot_140"], b["c_hot_spot_120"]
+    ph, amb = lm["post_hoc_a_distribution"], lm["ambient_share_of_explained_variance"]
+    failed = lm["prediction_scoring"]["1_falsified_a_binds_in_fewer_than_half"]
+    lines = ["### Session 8: which limit binds, aging or temperature", "",
+             "Sessions 5 to 7 size transformers by insulation aging alone. This session adds top-oil and hot-spot "
+             "temperature limits, marched with the same model, and takes the lowest. The prediction was written and pushed "
+             "before the script existed (notes/predictions.md).", ""]
+    lines.append(
+        f"25. **Which limit binds depends on the limit an owner adopts, and temperature binds first for peaky loads.** "
+        f"Under the residential distribution transformer limits restated from C57.91-2011 (top oil 120 deg C, hot spot "
+        f"200 deg C), temperature binds before aging in {pct(a['share_temperature_binds'], 0)} of the "
+        f"{lm['n_building_years']:,} measured building-years, and the median tolerable peak moves only from "
+        f"{lm['p_star_median']:.2f} to {a['p_bind_quantiles']['p50']:.2f} times nameplate; where temperature binds it costs a "
+        f"median {pct(1 - ph['median_p_bind_over_p_star_when_temperature_binds'], 0)}. "
+        + ("That falsifies the prediction that temperature would bind in more than half. " if failed else "")
+        + f"A 140 deg C hot-spot cap binds in {pct(bb['share_temperature_binds'], 0)} (median {bb['p_bind_quantiles']['p50']:.2f}) "
+        f"and a 120 deg C cap in {pct(c['share_temperature_binds'], 0)} (median {c['p_bind_quantiles']['p50']:.2f}, "
+        f"{pct(c['share_below_1_2'], 0)} below 1.2). Found after scoring: temperature binds where aging is most lenient, in "
+        f"{pct(ph['share_temperature_binds_by_load_factor_third']['low'], 0)} of the lowest-load-factor third against "
+        f"{pct(ph['share_temperature_binds_by_load_factor_third']['high'], 0)} of the highest, and in "
+        f"{round(h['a_distribution']['share_temperature_binds'] * h['n_groups'])} of {h['n_groups']} simulated home groups "
+        f"(binding peak {h['p_bind_a_range'][0]:.2f} to {h['p_bind_a_range'][1]:.2f} against {h['p_star_range'][0]:.2f} to "
+        f"{h['p_star_range'][1]:.2f}). Findings 21 and 23 survive: air temperature's share of the explained variance rises "
+        f"from {pct(amb['aging_only'], 0)} to {pct(amb['a_distribution'], 0)}, {pct(amb['b_hot_spot_140'], 0)} and "
+        f"{pct(amb['c_hot_spot_120'], 0)} under the three limit sets, still below half, and coincidence sizing still "
+        f"undersizes eight shared buildings, by a median {pct(-sh['a_distribution']['8']['median_error'], 1)} under the "
+        f"distribution limits and {pct(-sh['b_hot_spot_140']['8']['median_error'], 1)} at 140 deg C.")
     return "\n".join(lines)
 
 

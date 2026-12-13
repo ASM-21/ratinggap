@@ -31,5 +31,14 @@
     "ambient_share": 0.09,
     "n_building_years": 1418,
     "below_half": true
+  },
+  "transformers_measured_retest_temperature_limits": {
+    "what": "as transformers_measured_retest, for the binding peak (lowest of the aging peak and the top-oil and hot-spot limit peaks) under each limit set in results/limits.json",
+    "ambient_share": {
+      "a_distribution": 0.141,
+      "b_hot_spot_140": 0.262,
+      "c_hot_spot_120": 0.32
+    },
+    "below_half": true
   }
 }

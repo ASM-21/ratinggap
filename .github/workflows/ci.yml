@@ -1,13 +1,67 @@
 name: ci
-on: [push, pull_request]
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   test:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip
       - run: pip install -e '.[test]'
       - run: python -m pytest -q
       - run: python tools/check_claims.py
+
+  # Rerun every analysis that needs only data in the repository plus the three pinned Building Data
+  # Genome 2 files, then require the results to match what is committed (within floating-point noise)
+  # and the paper and README findings to rebuild unchanged. Not rerun: the OCHRE home simulation
+  # (about an hour, its own environment) and the Sobol sensitivity run (about 30 minutes).
+  rerun:
+    if: github.event_name != 'push' || github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      BDG2: https://media.githubusercontent.com/media/buds-lab/building-data-genome-project-2/9b97ccbe90096aff42ed4fd6493bf7ae692d7118/data
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e '.[test,transformer,figures]'
+      - name: Fetch the pinned BDG2 files (hashes are checked by the scripts)
+        run: |
+          mkdir -p "$RUNNER_TEMP/bdg2"
+          curl -sSfL -o "$RUNNER_TEMP/bdg2/electricity_cleaned.csv" "$BDG2/meters/cleaned/electricity_cleaned.csv"
+          curl -sSfL -o "$RUNNER_TEMP/bdg2/meta.csv" "$BDG2/metadata/metadata.csv"
+          curl -sSfL -o "$RUNNER_TEMP/bdg2/weather.csv" "$BDG2/weather/weather.csv"
+      - name: Rerun the analysis
+        run: |
+          B="$RUNNER_TEMP/bdg2/electricity_cleaned.csv $RUNNER_TEMP/bdg2/meta.csv $RUNNER_TEMP/bdg2/weather.csv"
+          python scripts/run_static_error.py
+          python scripts/run_actual_year.py
+          python scripts/run_aar.py
+          python scripts/run_consequence.py
+          python scripts/run_transformer.py
+          python scripts/run_screen.py
+          python scripts/run_generation.py
+          python scripts/run_transient.py
+          python scripts/run_feeder_aging.py
+          python scripts/run_building_aging.py $B
+          python scripts/run_building_groups.py $B
+          python scripts/run_limits.py $B
+          python scripts/run_cross_track.py
+          python scripts/make_figures.py
+          python tools/build_paper.py
+          python tools/findings.py --write
+      - name: Results must match what is committed
+        run: python tools/compare_results.py
+      - name: The paper and README findings must rebuild unchanged
+        run: git diff --exit-code -- paper/manuscript.md README.md

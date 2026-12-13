@@ -1,0 +1,9 @@
+series,limit_set,n,p5,median,p95,share_temperature_binds
+Measured building-years,Aging only,1418,1.32197,1.65695,2.34752,0
+Measured building-years,"Distribution limits (top oil 120 °C, hot spot 200 °C)",1418,1.31559,1.61265,2.24903,0.442877
+Measured building-years,Hot spot 140 °C,1418,1.21575,1.4218,1.76476,0.973202
+Measured building-years,Hot spot 120 °C,1418,1.04229,1.2509,1.57407,1
+Simulated home groups,Aging only,18,1.8081,2.1925,2.65625,0
+Simulated home groups,"Distribution limits (top oil 120 °C, hot spot 200 °C)",18,1.68792,1.998,2.50414,0.888889
+Simulated home groups,Hot spot 140 °C,18,1.40396,1.6911,1.98516,1
+Simulated home groups,Hot spot 120 °C,18,1.19591,1.51965,1.77092,1

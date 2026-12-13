@@ -204,6 +204,21 @@ def compute() -> dict:
         v["sh_save"], v["sh_err"] = p(1 - _g["saving"]["median"], 0), p(-_g["coincidence_sizing_error"]["median"], 1)
     else:
         v["sh_cf"] = v["sh_promise"] = v["sh_save"] = v["sh_err"] = "(pending)"
+    lpath = RES / "limits.json"
+    if lpath.exists():
+        _l = json.loads(lpath.read_text())
+        v["limits"] = limits_section(_l)
+        _b = _l["buildings"]
+        v["lim_a_share"], v["lim_a_med"] = p(_b["a_distribution"]["share_temperature_binds"], 0), f"{_b['a_distribution']['p_bind_quantiles']['p50']:.2f}"
+        v["lim_b_share"], v["lim_b_med"] = p(_b["b_hot_spot_140"]["share_temperature_binds"], 0), f"{_b['b_hot_spot_140']['p_bind_quantiles']['p50']:.2f}"
+        v["lim_b_drop"] = p(1 - _b["b_hot_spot_140"]["median_p_bind_over_p_star"], 0)
+        _s = _l["ambient_share_of_explained_variance"]
+        v["lim_amb_lo"], v["lim_amb_hi"] = p(min(_s["a_distribution"], _s["b_hot_spot_140"], _s["c_hot_spot_120"]), 0), \
+            p(max(_s["a_distribution"], _s["b_hot_spot_140"], _s["c_hot_spot_120"]), 0)
+    else:
+        v["limits"] = "*Results pending.*"
+        for k in ("lim_a_share", "lim_a_med", "lim_b_share", "lim_b_med", "lim_b_drop", "lim_amb_lo", "lim_amb_hi"):
+            v[k] = "(pending)"
     v["feeder"] = feeder_section(json.loads(fpath.read_text())) if fpath.exists() else "*Results pending: run scripts/run_feeder_aging.py.*"
     return v
 
@@ -229,6 +244,40 @@ def buildings_section(b: dict) -> str:
         f"{100 * (1 - b['hourly_over_15min_needed_nameplate'][0]):.1f}% smaller and "
         f"{100 * (b['hourly_over_15min_needed_nameplate'][1] - 1):.1f}% larger. The {b['spiky_building_years']} building-years "
         f"set aside for very short peaks tolerate more (median {b['p_star_quantiles_spiky_only']['p50']:.2f}).")
+
+
+def limits_section(lm: dict) -> str:
+    b, h, sh = lm["buildings"], lm["homes"], lm["shared_groups"]
+    a, bb, c = b["a_distribution"], b["b_hot_spot_140"], b["c_hot_spot_120"]
+    ph, amb, lo = lm["post_hoc_a_distribution"], lm["ambient_share_of_explained_variance"], lm["loso_screen"]["a_distribution"]
+    pc = lambda x, nd=0: f"{100 * x:.{nd}f}%"  # noqa: E731
+    return (
+        f"Sections 4.5 to 4.8 size transformers by insulation aging alone. A transformer can also be limited by "
+        f"temperature: the year's highest top-oil and hot-spot temperatures, from the same march. Three limit sets are "
+        f"tested: top oil 120 deg C with hot spot 200 deg C, the residential distribution transformer limits restated from "
+        f"C57.91-2011 by Dong et al. (2019); a 140 deg C hot spot, the long-time emergency level; and a stricter 120 deg C "
+        f"hot spot. The binding tolerable peak is the lowest of the aging peak and the limit peaks. Under the distribution "
+        f"limits, temperature binds before aging in {pc(a['share_temperature_binds'])} of the {lm['n_building_years']:,} "
+        f"measured building-years (top oil {pc(a['binder_shares'].get('top_oil_120', 0))}, hot spot "
+        f"{pc(a['binder_shares'].get('hot_spot_200', 0))}), and the median binding peak is {a['p_bind_quantiles']['p50']:.2f} "
+        f"against {lm['p_star_median']:.2f} for aging alone; where temperature binds, it lowers the peak by a median "
+        f"{pc(1 - ph['median_p_bind_over_p_star_when_temperature_binds'])}. The prediction committed before this analysis, "
+        f"that temperature would bind in more than half, failed on its own falsification line. A stricter cap changes the "
+        f"answer: at 140 deg C temperature binds in {pc(bb['share_temperature_binds'])}, median {bb['p_bind_quantiles']['p50']:.2f}; "
+        f"at 120 deg C in {pc(c['share_temperature_binds'])}, median {c['p_bind_quantiles']['p50']:.2f}, with "
+        f"{pc(c['share_below_1_2'])} below 1.2. Temperature binds where aging is most lenient, a pattern found after the "
+        f"prediction was scored: in {pc(ph['share_temperature_binds_by_load_factor_third']['low'])} of the lowest-load-factor "
+        f"third of building-years against {pc(ph['share_temperature_binds_by_load_factor_third']['high'])} of the highest, and "
+        f"in {round(h['a_distribution']['share_temperature_binds'] * h['n_groups'])} of the {h['n_groups']} simulated home "
+        f"groups, whose binding peak under the distribution limits runs {h['p_bind_a_range'][0]:.2f} to "
+        f"{h['p_bind_a_range'][1]:.2f} against {h['p_star_range'][0]:.2f} to {h['p_star_range'][1]:.2f} for aging. Load shape "
+        f"still sets the tolerable peak: air temperature's share of the explained variance rises from {pc(amb['aging_only'])} "
+        f"to {pc(amb['a_distribution'])}, {pc(amb['b_hot_spot_140'])} and {pc(amb['c_hot_spot_120'])} under the three limit "
+        f"sets, below half in each. Refitted to the binding peak under the distribution limits, the leave-one-site-out "
+        f"screen reaches R-squared {lo['r2_log']:.2f} and is within 10% for {pc(lo['within_10pct'])}. The result of section "
+        f"4.8 survives: coincidence sizing undersizes eight shared buildings by a median "
+        f"{pc(-sh['a_distribution']['8']['median_error'], 1)} under the distribution limits and "
+        f"{pc(-sh['b_hot_spot_140']['8']['median_error'], 1)} at 140 deg C.")
 
 
 def shared_section(b: dict) -> str:
@@ -316,7 +365,7 @@ Andrew Morrissey, independent researcher (ORCID 0009-0004-8758-2687)
 
 ## Abstract
 
-Thermal ratings of grid equipment are written against an assumed air temperature, and usually against assumed wind and sun as well. This paper asks how wrong those assumptions are, in which direction, and what carries the error, using only open weather, open models and public unit data. For a Drake conductor rated statically at 40 deg C air, 0.61 m/s perpendicular wind and full sun, the rating exceeds the weather-true rating in at most {tmy_worst} of line-hours in seven typical-year climates, and in up to {station_pess_max} in actual station years when reported calms are read as still air and missing directions as parallel to the line; in the hours it is safe, the true rating sits a median {tmy_headroom} higher. Wind carries at least {wind_var_min} of the variance of the error; air temperature at most {ambient_var_max}. The ambient-adjusted rating (AAR) required by FERC Order 881 keeps the wind assumption but drops the margins that were covering it, and exceeds the weather-true rating in {aar_unsafe_pess} of line-hours at the pessimistic end ({aar_nsrdb} on reanalysis wind), {aar_night} of them at night. Under a heat-driven load shape most of that risk falls on lightly loaded hours, but the overheating that does occur runs hotter, and the conductor's heat capacity absorbs less of it than of the static rule's. AAR adds {aar_up_all} to the static rating on average but {aar_up_peak} in the top 5% of demand hours. For distribution transformers, the same percent-of-nameplate peak produces very different insulation aging by season and peak duration; under simulated homes the peak that gives normal insulation life runs from {fs_lo} to {fs_hi} times nameplate, and a percent-of-peak screen understates a cold-climate heat pump's thermal impact while overstating an electric car's. Across {bld_n} measured building-years the tolerable peak has a median of {bld_med} times nameplate and is set by load shape, with air temperature carrying {bld_amb} of its explained variance. Shared by eight buildings, a transformer sees a peak {sh_cf} of the summed individual peaks, which promises a {sh_promise} smaller nameplate, but saves {sh_save} at normal aging, because the flatter summed load tolerates a lower peak; sizing by the coincidence factor alone undersizes it by a median {sh_err}. For gas turbines, thermodynamics predicts a median {gt_pred} winter capacity gain; a national unit table carries {gt_rep_all}, with {gt_flat} of units carrying identical summer and winter values. A cross-track hypothesis written down before the work began, that temperature explains under half of every rating's error, holds for conductors and generators and fails for transformers as scored on a designed experiment, though it holds on measured transformer loads.
+Thermal ratings of grid equipment are written against an assumed air temperature, and usually against assumed wind and sun as well. This paper asks how wrong those assumptions are, in which direction, and what carries the error, using only open weather, open models and public unit data. For a Drake conductor rated statically at 40 deg C air, 0.61 m/s perpendicular wind and full sun, the rating exceeds the weather-true rating in at most {tmy_worst} of line-hours in seven typical-year climates, and in up to {station_pess_max} in actual station years when reported calms are read as still air and missing directions as parallel to the line; in the hours it is safe, the true rating sits a median {tmy_headroom} higher. Wind carries at least {wind_var_min} of the variance of the error; air temperature at most {ambient_var_max}. The ambient-adjusted rating (AAR) required by FERC Order 881 keeps the wind assumption but drops the margins that were covering it, and exceeds the weather-true rating in {aar_unsafe_pess} of line-hours at the pessimistic end ({aar_nsrdb} on reanalysis wind), {aar_night} of them at night. Under a heat-driven load shape most of that risk falls on lightly loaded hours, but the overheating that does occur runs hotter, and the conductor's heat capacity absorbs less of it than of the static rule's. AAR adds {aar_up_all} to the static rating on average but {aar_up_peak} in the top 5% of demand hours. For distribution transformers, the same percent-of-nameplate peak produces very different insulation aging by season and peak duration; under simulated homes the peak that gives normal insulation life runs from {fs_lo} to {fs_hi} times nameplate, and a percent-of-peak screen understates a cold-climate heat pump's thermal impact while overstating an electric car's. Across {bld_n} measured building-years the tolerable peak has a median of {bld_med} times nameplate and is set by load shape, with air temperature carrying {bld_amb} of its explained variance. Shared by eight buildings, a transformer sees a peak {sh_cf} of the summed individual peaks, which promises a {sh_promise} smaller nameplate, but saves {sh_save} at normal aging, because the flatter summed load tolerates a lower peak; sizing by the coincidence factor alone undersizes it by a median {sh_err}. Temperature limits bind before aging mainly where aging is lenient: under residential distribution transformer limits in {lim_a_share} of measured building-years, lowering the median tolerable peak to {lim_a_med}, and under a 140 deg C hot-spot cap in {lim_b_share}, to {lim_b_med}. For gas turbines, thermodynamics predicts a median {gt_pred} winter capacity gain; a national unit table carries {gt_rep_all}, with {gt_flat} of units carrying identical summer and winter values. A cross-track hypothesis written down before the work began, that temperature explains under half of every rating's error, holds for conductors and generators and fails for transformers as scored on a designed experiment, though it holds on measured transformer loads.
 
 ## 1. Introduction
 
@@ -324,7 +373,7 @@ A static thermal rating is a single number that stands in for an hourly calculat
 
 The questions are simple and have mostly been answered only in parts. How often is a static conductor rating unsafe, by climate, and what carries the error? Does an ambient-adjusted rating, as FERC Order 881 now requires for near-term transmission service, fix it or move it? Does the unsafe time ever meet enough load to matter, and how much does thermal inertia change that? For transformers, does a percent-of-nameplate peak mean the same thing in every season and climate? For generators, does first-principles thermodynamics reproduce the winter/summer capacity ratios in public data? And can a statistic that needs only a weather file predict where static conductor ratings fail?
 
-Prior work answers the national question for lines on modeled weather (Brown et al., 2024) and measures how often AAR-loaded lines exceed their thermal limit on specific western segments (Carlebach et al., 2023). Transformer aging under seasonal ambient is textbook material, and the comparison of the IEC and IEEE transformer models is recent (Staszewski and Rebizant, 2025). Generator efficiency has been regressed on air temperature for more than a thousand units (Meng and Sanders, 2019), and generation capacity under drought and heat has been modeled for the Eastern US (Shuai et al., 2023). This paper adds four things: the unsafe share as an explicit bracket that respects what airport anemometers can and cannot see; the coincidence of AAR's unsafe hours with load, and AAR's headroom at peak demand; a single framework that applies the same question to three asset classes; and tests the analysis could fail, including an out-of-sample screen and a hypothesis stated before any track was built.
+Prior work answers the national question for lines on modeled weather (Brown et al., 2024) and measures how often AAR-loaded lines exceed their thermal limit on specific western segments (Carlebach et al., 2023); a year of field monitoring on one 115 kV line found the measured dynamic rating below the AAR 22% of the time in summer and 27% in winter, mostly at night (Engel et al., 2021). Transformer aging under seasonal ambient is textbook material, and the comparison of the IEC and IEEE transformer models is recent (Staszewski and Rebizant, 2025). Generator efficiency has been regressed on air temperature for more than a thousand units (Meng and Sanders, 2019), and generation capacity under drought and heat has been modeled for the Eastern US (Shuai et al., 2023). This paper adds four things: the unsafe share as an explicit bracket that respects what airport anemometers can and cannot see; the coincidence of AAR's unsafe hours with load, and AAR's headroom at peak demand; a single framework that applies the same question to three asset classes; and tests the analysis could fail, including an out-of-sample screen and a hypothesis stated before any track was built.
 
 ## 2. Data
 
@@ -348,7 +397,7 @@ Sites and units in one state were excluded before analysis for reasons unrelated
 
 **Load coincidence.** A temperature-driven load shape (hour-by-daytype dummies plus heating and cooling degree terms on the hour and the trailing day, R-squared {load_r2}) is fitted to balancing-area data and driven by each weather file's own temperature, then scaled so demand peaks once a year at 1.0 or 1.2 times the static rating. A static-operated line carries min(demand, static); an AAR-operated line carries min(demand, AAR). Conductor temperature in exceeded hours is solved in steady state and, separately, marched minute by minute with Drake's heat capacity of about {mcp} J per m per K, derived from its geometry and varied by 20% either way.
 
-**Transformers.** Hot-spot temperature follows the exponential equations of IEEE C57.91 Clause 7, as restated openly by Staszewski and Rebizant (2025), for a 65 deg C-rise distribution unit (55 K top-oil rise, 25 K gradient, loss ratio 5, oil and winding time constants of 180 and 4 minutes), with the IEEE aging acceleration factor referenced to 110 deg C. Three designs are run: hottest and coldest 7-day mean diurnal weeks with a block evening peak, a year of OCHRE-simulated homes (section 4.6), and measured hourly building loads, each treated as if one transformer served it, with the tolerable peak found for all buildings at once by a vectorized bisection (section 4.7), and groups of those buildings sharing one transformer (section 4.8), whose expected outcome was committed to the repository before the analysis code existed. Alliander's open IEC 60076-7 model is the cross-check.
+**Transformers.** Hot-spot temperature follows the exponential equations of IEEE C57.91 Clause 7, as restated openly by Staszewski and Rebizant (2025), for a 65 deg C-rise distribution unit (55 K top-oil rise, 25 K gradient, loss ratio 5, oil and winding time constants of 180 and 4 minutes), with the IEEE aging acceleration factor referenced to 110 deg C. Three designs are run: hottest and coldest 7-day mean diurnal weeks with a block evening peak, a year of OCHRE-simulated homes (section 4.6), and measured hourly building loads, each treated as if one transformer served it, with the tolerable peak found for all buildings at once by a vectorized bisection (section 4.7), and groups of those buildings sharing one transformer (section 4.8), whose expected outcome was committed to the repository before the analysis code existed, and the same buildings, homes and groups under top-oil and hot-spot temperature limits as well as aging (section 4.9), also predicted first. Alliander's open IEC 60076-7 model is the cross-check.
 
 **Generators.** A gas turbine is an air-standard Brayton cycle at fixed shaft speed and firing temperature with a choked first nozzle, so mass flow and pressure ratio both fall as inlet air warms. A combined cycle adds a heat-recovery steam cycle at a fixed fraction of Carnot. Fossil and nuclear steam cycles scale with 1 - Tc/Tm under three condenser rules, with an optional 27 deg C condenser floor for last-stage choking. Each unit is matched to the nearest of 32 TMY3 stations within 150 km; predicted ratios use typical summer-afternoon and winter-morning temperatures. Because predictions vary only by station, climate comparisons use station medians and a station-level bootstrap.
 
@@ -420,41 +469,49 @@ Six homes per group are simulated for a year at 15-minute resolution with OCHRE:
 
 {shared}
 
-### 4.9 Generators: thermodynamics predicts a winter gain the capacity table mostly does not carry
+### 4.9 Which limit binds: aging or temperature
 
-![Figure 8](../figures/fig8_gas_turbine_seasonal.png)
+![Figure 8](../figures/fig8_limits.png)
 
-*Figure 8. Station medians of reported winter/summer capacity for gas turbines against the Brayton-model prediction; marker area scales with unit count.*
+*Figure 8. Tolerable annual peak under insulation aging alone and under three temperature limit sets, for measured building-years and simulated home groups (median, 5th to 95th percentile); labels give the share where a temperature limit, not aging, sets the peak.*
+
+{limits}
+
+### 4.10 Generators: thermodynamics predicts a winter gain the capacity table mostly does not carry
+
+![Figure 9](../figures/fig9_gas_turbine_seasonal.png)
+
+*Figure 9. Station medians of reported winter/summer capacity for gas turbines against the Brayton-model prediction; marker area scales with unit count.*
 
 For {gt_n} gas turbines near {gt_st} stations the Brayton model predicts winter capacity a median {gt_pred} above summer ({gt_pred_range} across sites, turbine types and the temperature bracket). The table carries a median {gt_rep_all}: {gt_flat} of units ({gt_flat_mw} of MW) have identical summer and winter values, {gt_flat_small} of units at or below {gt_small_cut} MW but {gt_flat_large} above {gt_large_cut} MW. Units with different values carry a median {gt_rep_nf}, {gt_realized} of the prediction, and their station medians follow climate at {gt_slope} of the physics slope (90% interval {gt_slope_ci}, {gt_slope_n} stations). The generator's nameplate is the second limit: thermodynamics alone would push {gt_above_np} of units past it in winter, and capping the prediction there raises the realized share to {gt_realized_np}. Combined cycles are {cc_flat} flat and realize {cc_realized} ({cc_realized_np} with the nameplate cap). Nuclear units realize {nu_realized} of a Carnot-form prediction and {nu_realized_choke} once last-stage choking is represented, and their station medians rank with climate (Spearman {nu_spearman}). Wind, solar and battery entries, a check on reporting habits, are {ctrl_flat} flat. Whether identical values are owner reports or imputations upstream cannot be told from the table.
 
-### 4.10 A weather-file count ranks unseen stations
+### 4.11 A weather-file count ranks unseen stations
 
-![Figure 9](../figures/fig9_screen_holdout.png)
+![Figure 10](../figures/fig10_screen_holdout.png)
 
-*Figure 9. Screen prediction against the thermal-model unsafe share for 18 station-years not used to fit it.*
+*Figure 10. Screen prediction against the thermal-model unsafe share for 18 station-years not used to fit it.*
 
 The share of hours with reported wind at or below {scr_w0} m/s and air at or above {scr_t0} deg C, times {scr_slope}, ranks {scr_n} unseen station-years at Spearman {scr_rho} (one-sided permutation p = {scr_p}) and the {scr_far_n} far from any training site at {scr_far_rho} (p = {scr_far_p}). Calm share alone ranks them at {scr_calm_rho} and mean temperature at {scr_temp_rho}. Levels do not transfer: the screen predicts a median {scr_bdg2_level} times the station result and {scr_nsrdb_level} times the reanalysis result.
 
-### 4.11 Which of the analyst's choices matters
+### 4.12 Which of the analyst's choices matters
 
 At station sites the value given to a reported calm dominates: Sobol total indices of {sobol_calm}, with surface emissivity second ({sobol_eps}) and the choice between IEEE 738 and CIGRE TB 601 never above {sobol_std}. At Tempe the unsafe share spans {sobol_tempe_range} across the choices. At the reanalysis site, which has no calms or missing directions, those indices are {sobol_gc_zero}, as they must be, and emissivity ({sobol_gc_eps}) and roughness length ({sobol_gc_z0}) take over.
 
-### 4.12 The cross-track hypothesis fails at transformers, as scored
+### 4.13 The cross-track hypothesis fails at transformers, as scored
 
-Temperature explains at most {ct_cond} of the conductor rating error and {ct_gen} of the variance of generators' reported seasonal ratios, so the hypothesis holds for those two classes. It fails for transformers: in a balanced design of hottest versus coldest week and 2-hour versus 12-hour peak, the week explains {ct_tx_share} of log-aging variance at {ct_tx_sites}. The design ranges set these shares, and a narrower duration range would raise them. A second test, added after that verdict and reported as such, asks the same question of the {bld_n} measured building-years in section 4.7: there air temperature carries {bld_amb} of the explained variance in the tolerable peak. The pre-stated verdict stands as scored; on measured loads the transformer half of the hypothesis holds.
+Temperature explains at most {ct_cond} of the conductor rating error and {ct_gen} of the variance of generators' reported seasonal ratios, so the hypothesis holds for those two classes. It fails for transformers: in a balanced design of hottest versus coldest week and 2-hour versus 12-hour peak, the week explains {ct_tx_share} of log-aging variance at {ct_tx_sites}. The design ranges set these shares, and a narrower duration range would raise them. A second test, added after that verdict and reported as such, asks the same question of the {bld_n} measured building-years in section 4.7: there air temperature carries {bld_amb} of the explained variance in the tolerable peak. A third test repeats the split for the binding peak once temperature limits apply (section 4.9): air temperature carries {lim_amb_lo} to {lim_amb_hi}. The pre-stated verdict stands as scored; on measured loads the transformer half of the hypothesis holds.
 
 ## 5. Discussion
 
 Three patterns run through the results. First, the error in each rating is carried by a variable the rating does not see, and that variable matters more than temperature: wind for lines, reporting and nameplate limits for generators, and load shape for transformers once measured loads replace the designed experiment. Second, adjusting a rating for the variable it already tracks can make the hidden variable's error more frequent. Order 881's ambient adjustment removes margins that were absorbing the wind error, and does so most at night, when wind is lowest. Third, the consequences depend on coincidence with load: most of AAR's unsafe hours are lightly loaded, the headroom it adds is smallest at demand peaks, and the overheating that does occur is longer-lived than the static rule's.
 
-For conductors, the practical implication is that ambient adjustment alone is a weak substitute for wind-aware rating, and that its night-time removal of solar heating is where the risk concentrates. For transformers, a percent-of-nameplate peak screen cannot be calibrated once: the tolerable peak depends mainly on the load's shape (its load factor and how long it stays near peak) and only secondarily on climate, and a screen built on those features, checked on sites it never saw, does better than any single percentage. Sharing compounds this: diversity lowers a group's peak but flattens its load, so a coincidence factor applied to separately sized transformers promises more saving than insulation aging allows. For generators, a large share of the gap between physics and the public table is reporting practice and electrical limits rather than thermodynamics.
+For conductors, the practical implication is that ambient adjustment alone is a weak substitute for wind-aware rating, and that its night-time removal of solar heating is where the risk concentrates. For transformers, a percent-of-nameplate peak screen cannot be calibrated once: the tolerable peak depends mainly on the load's shape (its load factor and how long it stays near peak) and only secondarily on climate, and a screen built on those features, checked on sites it never saw, does better than any single percentage. Sharing compounds this: diversity lowers a group's peak but flattens its load, so a coincidence factor applied to separately sized transformers promises more saving than insulation aging allows. Temperature limits tighten this where aging is most lenient, for peaky loads, and by how much depends on the limit an owner adopts: residential distribution limits move the median building little, while a 140 deg C hot-spot cap lowers its tolerable peak by {lim_b_drop}. For generators, a large share of the gap between physics and the public table is reporting practice and electrical limits rather than thermodynamics.
 
-**Limitations.** Station anemometers cannot resolve the static wind assumption, so conductor results are brackets. AAR assumes a perfect forecast. The load shape is a balancing-area proxy, not a line's flow, and weather is held within each hour. The transformer parameters are stated assumptions, varied in sensitivity runs; the OCHRE groups use one house type; measured buildings are treated as if each had its own transformer, or grouped at random within a site rather than by a real secondary network, and their data are hourly. Generator cooling types are mostly unknown, and identical seasonal values may be imputations. The screen is tuned on seven sites.
+**Limitations.** Station anemometers cannot resolve the static wind assumption, so conductor results are brackets. AAR assumes a perfect forecast. The load shape is a balancing-area proxy, not a line's flow, and weather is held within each hour. The transformer parameters are stated assumptions, varied in sensitivity runs; the OCHRE groups use one house type; measured buildings are treated as if each had its own transformer, or grouped at random within a site rather than by a real secondary network, and their data are hourly. Temperature limits come from a secondary restatement of C57.91 and from the emergency level; the 120 deg C cap is a sensitivity, not a stated limit for distribution units. Generator cooling types are mostly unknown, and identical seasonal values may be imputations. The screen is tuned on seven sites.
 
 ## 6. Conclusion
 
-Static ratings are mostly conservative and rarely unsafe, and when they are unsafe it is because of wind, not heat. Ambient adjustment, as now required, recovers a third to a half of the available headroom while making unsafe hours an order of magnitude more frequent, mostly at night and mostly when lines are lightly loaded. The same rating-against-temperature logic misleads differently for transformers, where the load's shape sets the tolerable peak far more than the weather does and sharing saves less than diversity implies, and for generators, where public seasonal capacities carry little of the thermodynamic swing.
+Static ratings are mostly conservative and rarely unsafe, and when they are unsafe it is because of wind, not heat. Ambient adjustment, as now required, recovers a third to a half of the available headroom while making unsafe hours an order of magnitude more frequent, mostly at night and mostly when lines are lightly loaded. The same rating-against-temperature logic misleads differently for transformers, where the load's shape sets the tolerable peak far more than the weather does, sharing saves less than diversity implies, and a temperature limit binds first for peaky loads, and for generators, where public seasonal capacities carry little of the thermodynamic swing.
 
 ## Data and code availability
 
@@ -470,6 +527,8 @@ This work was done independently, on personal time, using only public data and o
 - Brown, P.R., Obika, K., Bredenkamp, S., Lu, L.H. (2024). Hourly dynamic line ratings for existing transmission across the contiguous United States (preliminary results). National Renewable Energy Laboratory.
 - Carlebach, D., Abboud, A., Gentle, J. (2023). Thermal Constraint Violations as a Result of Ambient Adjusted Transmission Line Ratings. Idaho National Laboratory, INL/EXP-23-73561.
 - CIGRE Technical Brochure 601 (2014). Guide for thermal rating calculations of overhead lines.
+- Dong, M., Nassif, A.B., Li, B. (2019). A data-driven residential transformer overloading risk assessment method. IEEE Transactions on Power Delivery 34(1).
+- Engel, K., Marmillo, J., Amini, M., Elyas, H., Enayati, B. (2021). An empirical analysis of the operational efficiencies and risks associated with static, ambient adjusted, and dynamic line rating methodologies. CIGRE-US National Committee, 2021 Next Generation Network Paper Competition.
 - FERC Order No. 881 (2021). Managing Transmission Line Ratings.
 - Herman, J., Usher, W. (2017). SALib: An open-source Python library for sensitivity analysis. Journal of Open Source Software 2(9), 97.
 - IEC 60076-7 (2018). Power transformers, part 7: loading guide for mineral-oil-immersed power transformers.

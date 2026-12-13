@@ -17,13 +17,10 @@ import numpy as np
 from . import transformer as tx
 
 
-def mean_aging(shape: np.ndarray, ambient_c: np.ndarray, peak_pu: np.ndarray, step_min: float,
-               spec: tx.TransformerSpec = tx.DISTRIBUTION_65C) -> tuple[np.ndarray, np.ndarray]:
-    """Mean aging factor and maximum hot spot per column.
-
-    shape: (T, N) load divided by its own annual peak (so its maximum is 1).
-    ambient_c: (T, N) air temperature. peak_pu: (N,) peak loading as a multiple of nameplate.
-    """
+def _march(shape: np.ndarray, ambient_c: np.ndarray, peak_pu: np.ndarray, step_min: float,
+           spec: tx.TransformerSpec, need_aging: bool = True):
+    """March the Clause 7 model over every column at once: mean aging factor, maximum hot spot
+    and maximum top-oil temperature (deg C) per column."""
     r, n, m = spec.loss_ratio_r, spec.n, spec.m
     a_o = np.exp(-step_min / spec.tau_oil_min)
     a_w = np.exp(-step_min / spec.tau_winding_min)
@@ -33,16 +30,48 @@ def mean_aging(shape: np.ndarray, ambient_c: np.ndarray, peak_pu: np.ndarray, st
     h = spec.hot_spot_gradient_rated_k * k0 ** (2 * m)
     acc = np.zeros_like(p)
     hs_max = np.full_like(p, -np.inf)
+    to_max = np.full_like(p, -np.inf)
     for i in range(shape.shape[0]):
         k = shape[i] * p
         to_u = spec.top_oil_rise_rated_k * ((k ** 2 * r + 1) / (r + 1)) ** n
         h_u = spec.hot_spot_gradient_rated_k * k ** (2 * m)
         to = to_u + (to - to_u) * a_o
         h = h_u + (h - h_u) * a_w
-        hs = ambient_c[i] + to + h
-        acc += tx.aging_factor(hs)
+        oil = ambient_c[i] + to
+        hs = oil + h
+        if need_aging:
+            acc += tx.aging_factor(hs)
         np.maximum(hs_max, hs, out=hs_max)
-    return acc / shape.shape[0], hs_max
+        np.maximum(to_max, oil, out=to_max)
+    return acc / shape.shape[0], hs_max, to_max
+
+
+def mean_aging(shape: np.ndarray, ambient_c: np.ndarray, peak_pu: np.ndarray, step_min: float,
+               spec: tx.TransformerSpec = tx.DISTRIBUTION_65C) -> tuple[np.ndarray, np.ndarray]:
+    """Mean aging factor and maximum hot spot per column.
+
+    shape: (T, N) load divided by its own annual peak (so its maximum is 1).
+    ambient_c: (T, N) air temperature. peak_pu: (N,) peak loading as a multiple of nameplate.
+    """
+    a, hs_max, _ = _march(shape, ambient_c, peak_pu, step_min, spec)
+    return a, hs_max
+
+
+def limit_peak(shape: np.ndarray, ambient_c: np.ndarray, step_min: float, hot_spot_c: float = np.inf,
+               top_oil_c: float = np.inf, iters: int = 40, spec: tx.TransformerSpec = tx.DISTRIBUTION_65C) -> np.ndarray:
+    """The annual peak (x nameplate) at which the year's highest hot spot reaches hot_spot_c, or its
+    highest top-oil temperature reaches top_oil_c, whichever comes first, for every column.
+    Both maxima rise monotonically with the peak, so bisection applies. Results at the search
+    bounds (0.3 and 5.0) mean the limit is not reached inside them."""
+    lo = np.full(shape.shape[1], 0.3)
+    hi = np.full(shape.shape[1], 5.0)
+    for _ in range(iters):
+        mid = 0.5 * (lo + hi)
+        _, hs, oil = _march(shape, ambient_c, mid, step_min, spec, need_aging=False)
+        ok = (hs <= hot_spot_c) & (oil <= top_oil_c)
+        lo = np.where(ok, mid, lo)
+        hi = np.where(ok, hi, mid)
+    return 0.5 * (lo + hi)
 
 
 def equal_life_peak(shape: np.ndarray, ambient_c: np.ndarray, step_min: float, iters: int = 40,

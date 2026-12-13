@@ -57,3 +57,19 @@ tolerable peak is the lowest of the aging peak and the limit peaks.
    nameplates still undersizes a transformer shared by eight buildings, by a median 2% to 10%.
 
 No prediction is made for the 18 simulated home groups; they are reported as found.
+
+### Result (run 13 Dec 2026; results/limits.json, `prediction_scoring`)
+
+Item 1 failed as written, on its own falsification line. Under (a), temperature binds before
+aging in 44% of building-years, not more than half (top oil 37%, hot spot 7%), and the median
+binding peak is 1.61 times nameplate, just above the predicted 1.35 to 1.60; aging alone gave
+1.66. Where temperature does bind under (a), it lowers the peak by a median 4% (5th percentile
+11%). The part about (b) held: the 140 deg C hot spot binds in 97%, with a median of 1.42. Under
+(c), 120 deg C binds in all building-years, median 1.25, and 39% fall below 1.2.
+Item 2 held: air temperature's share of the explained variance is 14% under (a), 26% under (b)
+and 32% under (c), all above aging's 9% and below half.
+Item 3 held: under (a), coincidence sizing undersizes eight shared buildings by a median 6.0%
+(3.9% under (b), 4.3% under (c)).
+Found after scoring, not predicted: temperature binds where aging is most lenient. Under (a) it
+binds in 68% of the lowest-load-factor third of building-years and 14% of the highest, and in 16
+of the 18 simulated home groups, whose load factors are lower still.

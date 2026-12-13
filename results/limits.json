@@ -1,0 +1,272 @@
+{
+  "limits_c": {
+    "top_oil_120": 120.0,
+    "hot_spot_200": 200.0,
+    "hot_spot_140": 140.0,
+    "hot_spot_120": 120.0
+  },
+  "scenarios": {
+    "a_distribution": [
+      "top_oil_120",
+      "hot_spot_200"
+    ],
+    "b_hot_spot_140": [
+      "hot_spot_140"
+    ],
+    "c_hot_spot_120": [
+      "hot_spot_120"
+    ]
+  },
+  "n_building_years": 1418,
+  "p_star_median": 1.657,
+  "buildings": {
+    "a_distribution": {
+      "share_temperature_binds": 0.4429,
+      "binder_shares": {
+        "aging": 0.5571,
+        "top_oil_120": 0.3745,
+        "hot_spot_200": 0.0684
+      },
+      "p_bind_quantiles": {
+        "p5": 1.316,
+        "p50": 1.613,
+        "p95": 2.249
+      },
+      "median_p_bind_over_p_star": 1.0,
+      "share_below_1_2": 0.0127
+    },
+    "b_hot_spot_140": {
+      "share_temperature_binds": 0.9732,
+      "binder_shares": {
+        "hot_spot_140": 0.9732,
+        "aging": 0.0268
+      },
+      "p_bind_quantiles": {
+        "p5": 1.216,
+        "p50": 1.422,
+        "p95": 1.765
+      },
+      "median_p_bind_over_p_star": 0.856,
+      "share_below_1_2": 0.0268
+    },
+    "c_hot_spot_120": {
+      "share_temperature_binds": 1.0,
+      "binder_shares": {
+        "hot_spot_120": 1.0
+      },
+      "p_bind_quantiles": {
+        "p5": 1.042,
+        "p50": 1.251,
+        "p95": 1.574
+      },
+      "median_p_bind_over_p_star": 0.753,
+      "share_below_1_2": 0.3914
+    },
+    "p_top_oil_120_median": 1.673,
+    "p_top_oil_120_at_bounds": 0,
+    "p_hot_spot_200_median": 1.871,
+    "p_hot_spot_200_at_bounds": 0,
+    "p_hot_spot_140_median": 1.422,
+    "p_hot_spot_140_at_bounds": 0,
+    "p_hot_spot_120_median": 1.251,
+    "p_hot_spot_120_at_bounds": 0
+  },
+  "ambient_share_of_explained_variance": {
+    "aging_only": 0.09,
+    "a_distribution": 0.141,
+    "b_hot_spot_140": 0.262,
+    "c_hot_spot_120": 0.32
+  },
+  "r2_in_sample_log_a_distribution": 0.757,
+  "loso_screen": {
+    "aging_only": {
+      "r2_log": 0.566,
+      "within_10pct": 0.704,
+      "constant_within_10pct": 0.423
+    },
+    "a_distribution": {
+      "r2_log": 0.622,
+      "within_10pct": 0.73,
+      "constant_within_10pct": 0.42
+    }
+  },
+  "post_hoc_a_distribution": {
+    "note": "added after the prediction was scored",
+    "share_temperature_binds_by_load_factor_third": {
+      "low": 0.685,
+      "mid": 0.504,
+      "high": 0.14
+    },
+    "p_star_median_by_load_factor_third": {
+      "low": 1.927,
+      "mid": 1.668,
+      "high": 1.46
+    },
+    "median_p_bind_over_p_star_when_temperature_binds": 0.957,
+    "p5_p_bind_over_p_star_when_temperature_binds": 0.891
+  },
+  "p_bind_a_median_by_site": {
+    "Bear": 1.512,
+    "Bull": 2.263,
+    "Cockatoo": 1.606,
+    "Crow": 1.602,
+    "Fox": 1.398,
+    "Hog": 1.571,
+    "Lamb": 1.876,
+    "Moose": 1.561,
+    "Mouse": 1.564,
+    "Panther": 1.555,
+    "Robin": 1.593,
+    "Shrew": 1.564,
+    "Wolf": 1.69
+  },
+  "homes": {
+    "n_groups": 18,
+    "a_distribution": {
+      "share_temperature_binds": 0.8889,
+      "binder_shares": {
+        "top_oil_120": 0.5556,
+        "hot_spot_200": 0.3333,
+        "aging": 0.1111
+      },
+      "p_bind_quantiles": {
+        "p5": 1.688,
+        "p50": 1.998,
+        "p95": 2.504
+      },
+      "median_p_bind_over_p_star": 0.95,
+      "share_below_1_2": 0.0
+    },
+    "b_hot_spot_140": {
+      "share_temperature_binds": 1.0,
+      "binder_shares": {
+        "hot_spot_140": 1.0
+      },
+      "p_bind_quantiles": {
+        "p5": 1.404,
+        "p50": 1.691,
+        "p95": 1.985
+      },
+      "median_p_bind_over_p_star": 0.774,
+      "share_below_1_2": 0.0
+    },
+    "c_hot_spot_120": {
+      "share_temperature_binds": 1.0,
+      "binder_shares": {
+        "hot_spot_120": 1.0
+      },
+      "p_bind_quantiles": {
+        "p5": 1.196,
+        "p50": 1.52,
+        "p95": 1.771
+      },
+      "median_p_bind_over_p_star": 0.667,
+      "share_below_1_2": 0.1111
+    },
+    "p_top_oil_120_median": 2.035,
+    "p_top_oil_120_at_bounds": 0,
+    "p_hot_spot_200_median": 2.124,
+    "p_hot_spot_200_at_bounds": 0,
+    "p_hot_spot_140_median": 1.691,
+    "p_hot_spot_140_at_bounds": 0,
+    "p_hot_spot_120_median": 1.52,
+    "p_hot_spot_120_at_bounds": 0,
+    "p_star_range": [
+      1.769,
+      2.907
+    ],
+    "p_bind_a_range": [
+      1.674,
+      2.568
+    ]
+  },
+  "shared_groups": {
+    "a_distribution": {
+      "2": {
+        "median_error": -0.0153,
+        "share_undersized": 0.648
+      },
+      "4": {
+        "median_error": -0.04,
+        "share_undersized": 0.7978
+      },
+      "8": {
+        "median_error": -0.0597,
+        "share_undersized": 0.845
+      },
+      "16": {
+        "median_error": -0.0755,
+        "share_undersized": 0.88
+      },
+      "32": {
+        "median_error": -0.0907,
+        "share_undersized": 0.996
+      },
+      "all": {
+        "median_error": -0.0899,
+        "share_undersized": 0.95
+      }
+    },
+    "b_hot_spot_140": {
+      "2": {
+        "median_error": -0.0097,
+        "share_undersized": 0.62
+      },
+      "4": {
+        "median_error": -0.0288,
+        "share_undersized": 0.7311
+      },
+      "8": {
+        "median_error": -0.0394,
+        "share_undersized": 0.7725
+      },
+      "16": {
+        "median_error": -0.0504,
+        "share_undersized": 0.86
+      },
+      "32": {
+        "median_error": -0.0762,
+        "share_undersized": 0.96
+      },
+      "all": {
+        "median_error": -0.0716,
+        "share_undersized": 0.95
+      }
+    },
+    "c_hot_spot_120": {
+      "2": {
+        "median_error": -0.0119,
+        "share_undersized": 0.638
+      },
+      "4": {
+        "median_error": -0.0337,
+        "share_undersized": 0.74
+      },
+      "8": {
+        "median_error": -0.0431,
+        "share_undersized": 0.79
+      },
+      "16": {
+        "median_error": -0.0574,
+        "share_undersized": 0.8625
+      },
+      "32": {
+        "median_error": -0.0829,
+        "share_undersized": 0.944
+      },
+      "all": {
+        "median_error": -0.0804,
+        "share_undersized": 0.95
+      }
+    }
+  },
+  "prediction_scoring": {
+    "1_a_temperature_binds_more_than_half": false,
+    "1_a_median_binding_peak_1_35_to_1_60": false,
+    "1_b_temperature_binds_more_than_90pct": true,
+    "1_falsified_a_binds_in_fewer_than_half": true,
+    "2_ambient_share_above_aging_only": true,
+    "2_ambient_share_below_half": true,
+    "3_k8_undersize_2_to_10pct": true
+  }
+}

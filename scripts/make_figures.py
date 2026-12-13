@@ -184,7 +184,7 @@ def fig5_generators():
     ax.legend(loc="upper left", fontsize=7.5)
     ax.set_title("Gas turbines carry a fraction of the\nthermodynamic winter gain", loc="left", fontsize=10, color=INK)
     out = pd.concat([nf.assign(set="nonflat"), al.assign(set="all")]).reset_index()
-    save(fig, "fig8_gas_turbine_seasonal", out)
+    save(fig, "fig9_gas_turbine_seasonal", out)
 
 
 def fig6_screen():
@@ -208,7 +208,7 @@ def fig6_screen():
     ax.text(0.97, 0.04, f"Spearman {s['holdout_all']['spearman']:.2f} on {s['holdout_all']['n']} unseen station-years",
             transform=ax.transAxes, ha="right", fontsize=7.5, color=INK2)
     ax.set_title("The screen ranks unseen stations;\nthe wind source sets the level", loc="left", fontsize=10, color=INK)
-    save(fig, "fig9_screen_holdout", d)
+    save(fig, "fig10_screen_holdout", d)
 
 
 def fig7_feeder():
@@ -295,8 +295,46 @@ def fig9_shared():
     save(fig, "fig7_shared_transformer", d)
 
 
+def fig10_limits():
+    if not (RES / "limits.json").exists():
+        return
+    b = pd.read_csv(RES / "limits_buildings.csv")
+    h = pd.read_csv(RES / "limits_homes.csv")
+    sets = [("p_star", None, "Aging only"),
+            ("p_bind_a_distribution", "a_distribution", "Distribution limits\n(top oil 120 \u00b0C,\nhot spot 200 \u00b0C)"),
+            ("p_bind_b_hot_spot_140", "b_hot_spot_140", "Hot spot\n140 \u00b0C"),
+            ("p_bind_c_hot_spot_120", "c_hot_spot_120", "Hot spot\n120 \u00b0C")]
+    rows = []
+    for who, d in (("Measured building-years", b), ("Simulated home groups", h)):
+        for col, scen, label in sets:
+            share = float((d[f"binder_{scen}"] != "aging").mean()) if scen else 0.0
+            rows.append({"series": who, "limit_set": label.replace("\n", " "), "n": len(d),
+                         "p5": d[col].quantile(0.05), "median": d[col].median(), "p95": d[col].quantile(0.95),
+                         "share_temperature_binds": share})
+    t = pd.DataFrame(rows)
+    fig, ax = plt.subplots(figsize=(6.4, 4.0))
+    x = np.arange(len(sets))
+    for i, (who, color, dx) in enumerate((("Measured building-years", SLOT[0], -0.13), ("Simulated home groups", SLOT[1], 0.13))):
+        g = t[t.series == who]
+        ax.vlines(x + dx, g.p5, g.p95, color=color, lw=2)
+        ax.plot(x + dx, g["median"], "o", color=color, ms=7, mec="white", mew=1.5, label=f"{who} (n = {g.n.iloc[0]:,})")
+        for j in range(1, len(sets)):
+            ax.text(x[j] + dx, g.p95.iloc[j] + 0.05, f"{g.share_temperature_binds.iloc[j]:.0%}", ha="center",
+                    fontsize=7.5, color=INK)
+    ax.axhline(1.0, color=INK2, lw=1)
+    ax.set_xticks(x, [s_[2] for s_ in sets], fontsize=8)
+    ax.set_ylim(0.9, 3.25)
+    ax.set_ylabel("Tolerable annual peak (x nameplate)")
+    ax.legend(frameon=False, fontsize=8, loc="upper right")
+    ax.text(0.99, 0.79, "Labels: share where temperature,\nnot aging, sets the peak", transform=ax.transAxes,
+            ha="right", va="top", fontsize=7.5, color=INK2)
+    ax.set_title("A temperature limit cuts the tolerable peak most\nwhere aging is most lenient (median, 5th to 95th)",
+                 loc="left", fontsize=10, color=INK)
+    save(fig, "fig8_limits", t)
+
+
 if __name__ == "__main__":
     for f in (fig1_static_bracket, fig2_aar_vs_static, fig3_peak_headroom, fig4_transformer_duration,
-              fig5_generators, fig6_screen, fig7_feeder, fig8_buildings, fig9_shared):
+              fig5_generators, fig6_screen, fig7_feeder, fig8_buildings, fig9_shared, fig10_limits):
         f()
         print(f.__name__)
