@@ -41,6 +41,7 @@ REQUIRED = [
     "pre-stated cross-track test fails",
     "not from a real secondary network",
     "is a sensitivity, not a stated limit for distribution transformers",
+    "is a reporting bin, not a clearance standard",
 ]
 FORBIDDEN_CLAIMS = ["proves", "for the first time", "novel finding", "we discovered", "always unsafe", "never unsafe",
                     "validated against measured", "measured conductor temperatures show"]

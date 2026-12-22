@@ -184,7 +184,7 @@ def fig5_generators():
     ax.legend(loc="upper left", fontsize=7.5)
     ax.set_title("Gas turbines carry a fraction of the\nthermodynamic winter gain", loc="left", fontsize=10, color=INK)
     out = pd.concat([nf.assign(set="nonflat"), al.assign(set="all")]).reset_index()
-    save(fig, "fig9_gas_turbine_seasonal", out)
+    save(fig, "fig10_gas_turbine_seasonal", out)
 
 
 def fig6_screen():
@@ -208,7 +208,7 @@ def fig6_screen():
     ax.text(0.97, 0.04, f"Spearman {s['holdout_all']['spearman']:.2f} on {s['holdout_all']['n']} unseen station-years",
             transform=ax.transAxes, ha="right", fontsize=7.5, color=INK2)
     ax.set_title("The screen ranks unseen stations;\nthe wind source sets the level", loc="left", fontsize=10, color=INK)
-    save(fig, "fig10_screen_holdout", d)
+    save(fig, "fig11_screen_holdout", d)
 
 
 def fig7_feeder():
@@ -333,8 +333,43 @@ def fig10_limits():
     save(fig, "fig8_limits", t)
 
 
+def fig11_sag():
+    if not (RES / "sag.json").exists():
+        return
+    from dataclasses import replace as _replace
+    from ratinggap.sag import DRAKE_SPAN
+    h = json.loads((RES / "sag.json").read_text())
+    t_w = h["worst_clean_hour"]["temp_c"]
+    temps = np.arange(15.0, 150.01, 0.5)
+    rows, fig = [], None
+    fig, ax = plt.subplots(figsize=(6.0, 4.0))
+    ax.axvspan(75.0, t_w, color=INK2, alpha=0.10, lw=0)
+    ax.text((75.0 + t_w) / 2, 6.05, "overheated hours\nin this repo", ha="center", va="bottom", fontsize=7.5, color=INK2)
+    d75 = h["span"]["sag_at_75c_m"]
+    ax.axhline(d75, color=INK2, lw=1, ls=":")
+    ax.text(166, d75 + 0.05, f"design sag at 75 \u00b0C,\nas strung ({d75:.2f} m)", fontsize=7.5, color=INK2,
+            va="bottom", ha="right")
+    for color, (label, c) in zip(SLOT, (("No creep", 0.0), ("Creep = 15 \u00b0C", 15.0), ("Creep = 25 \u00b0C", 25.0))):
+        sp = _replace(DRAKE_SPAN, creep_equiv_c=c)
+        sag = sp.sag_m(temps)
+        ax.plot(temps, sag, color=color, lw=2, label=label)
+        kp = sp.knee_point_c()
+        ax.plot([kp], sp.sag_m(kp), "o", color=color, ms=7, mec="white", mew=1.5)
+        rows += [{"creep_equiv_c": c, "temp_c": float(t), "sag_m": float(v)} for t, v in zip(temps, sag)]
+    ax.legend(frameon=False, fontsize=8, loc="lower right", bbox_to_anchor=(1.0, 0.02))
+    ax.text(0.02, 0.97, "Dots: knee point. Above it the steel core carries the span,\nsag grows more slowly and the creep curves merge",
+            transform=ax.transAxes, fontsize=7.5, color=INK2, va="top")
+    ax.set_xlim(15, 167)
+    ax.set_ylim(6.0, 11.6)
+    ax.set_xlabel("Conductor temperature (\u00b0C)")
+    ax.set_ylabel("Sag, 300 m Drake span (m)")
+    ax.set_title(f"The worst overheated hour ({t_w:.1f} \u00b0C) sags {h['worst_hour_extra_sag_m']['main']:.2f} m "
+                 "past design;\ncreep raises the curve and pulls the knee in", loc="left", fontsize=10, color=INK)
+    save(fig, "fig9_sag", pd.DataFrame(rows))
+
+
 if __name__ == "__main__":
     for f in (fig1_static_bracket, fig2_aar_vs_static, fig3_peak_headroom, fig4_transformer_duration,
-              fig5_generators, fig6_screen, fig7_feeder, fig8_buildings, fig9_shared, fig10_limits):
+              fig5_generators, fig6_screen, fig7_feeder, fig8_buildings, fig9_shared, fig10_limits, fig11_sag):
         f()
         print(f.__name__)

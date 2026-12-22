@@ -93,3 +93,16 @@ point, in the same creep state. Worst clean hour: AAR, peak 1.2, pessimistic bra
    metre-hours of extra sag: Spearman 0.95 or better. Falsified below 0.90.
 4. At the worst hour, the over-temperature adds 1.5 to 3 times as much sag as 15 deg C of creep
    adds at 75 deg C.
+
+### Result (run 22 Dec 2026; results/sag.json, `prediction_scoring`)
+
+All four held as written. The worst clean hour (Orlando typical year, AAR, peak 1.2,
+pessimistic bracket, 100.6 deg C) sags 0.81 m below the 75 deg C design sag of 8.51 m; one
+assumption at a time moves that from 0.65 m (200 m span) to 0.93 m (400 m span). With no creep
+the knee is at 135.8 deg C and ignoring it changes nothing at the worst hour; 15 deg C of creep
+moves the knee to 110.5 deg C (down 25.3) and adds 0.38 m at 75 deg C, so the worst hour's
+over-temperature adds 2.15 times as much. Degree-hours rank the 34 cases with any overheating
+exactly as metre-hours of extra sag do (Spearman 1.00), which makes item 3 close to certain in
+hindsight: below the knee, sag rises almost linearly with temperature. Not predicted: at 25 deg C
+of creep the knee (93.9 deg C) falls below the worst hour, and ignoring it would then overstate
+that hour's extra sag by 14%.

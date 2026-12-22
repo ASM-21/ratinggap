@@ -1,0 +1,146 @@
+{
+  "span": {
+    "span_m": 300.0,
+    "everyday_tension_kn": 28.02,
+    "composite_modulus_gpa": 73.9,
+    "composite_alpha_per_million": 18.86,
+    "sag_at_15c_m": 6.405,
+    "sag_at_75c_m": 8.513,
+    "source": "Drake 795 kcmil 26/7 ACSR. Weight 1,627 kg/km and rated strength 31,500 lb: Southwire SPEC 80100. Aluminium and total areas 0.6247 and 0.7264 in2: Southwire Drake 26/7 table (same stranding, 0.1749 in aluminium and 0.1360 in steel wires). Moduli 55 and 190 GPa (composite about 74 GPa): IEEE sag-tension tutorial, after CIGRE TB 324. Expansion coefficients 23.0 and 11.5 per million per deg C: handbook values; Guo et al. (2021) use 23 and 12. Everyday tension 20% of rated strength at 15 deg C and creep as an equivalent temperature: the cases Guo et al. (2021) analyse. Span 300 m level: an assumption, varied."
+  },
+  "n_cases": 72,
+  "flagged_excluded": [
+    "austin_tx"
+  ],
+  "worst_clean_hour": {
+    "site_id": "orlando",
+    "year": "TMY3",
+    "bracket": "pessimistic",
+    "rule": "aar",
+    "peak_multiple": 1.2,
+    "temp_c": 100.6
+  },
+  "worst_hour_extra_sag_m": {
+    "main": 0.813,
+    "creep_15c": 0.791,
+    "creep_25c": 0.683,
+    "span_200m": 0.647,
+    "span_400m": 0.93,
+    "tension_15pct": 0.71,
+    "tension_25pct": 0.882,
+    "wire_moduli_guo": 0.841,
+    "steel_alpha_12": 0.82
+  },
+  "worst_hour_extra_sag_m_ignoring_knee": {
+    "main": 0.813,
+    "creep_15c": 0.791,
+    "creep_25c": 0.777
+  },
+  "knee_point_c": {
+    "main": 135.8,
+    "creep_15c": 110.5,
+    "creep_25c": 93.9,
+    "span_200m": 115.5,
+    "span_400m": 150.8,
+    "tension_15pct": 122.4,
+    "tension_25pct": 144.9,
+    "wire_moduli_guo": 131.6,
+    "steel_alpha_12": 139.6
+  },
+  "creep_sag_added_at_75c_m": {
+    "creep_15c": 0.378,
+    "creep_25c": 0.624
+  },
+  "crept_line_worst_hour_below_as_strung_design_m": {
+    "creep_15c": 1.169,
+    "creep_25c": 1.308
+  },
+  "peak12_max_extra_sag_m_min_median_max": {
+    "optimistic_aar": [
+      0.0,
+      0.28,
+      0.58
+    ],
+    "optimistic_static": [
+      0.0,
+      0.09,
+      0.29
+    ],
+    "pessimistic_aar": [
+      0.07,
+      0.77,
+      0.81
+    ],
+    "pessimistic_static": [
+      0.07,
+      0.5,
+      0.66
+    ]
+  },
+  "peak12_metre_hours_per_line_year_min_median_max": {
+    "optimistic_aar": [
+      0.0,
+      0.6,
+      1.13
+    ],
+    "optimistic_static": [
+      0.0,
+      0.03,
+      0.3
+    ],
+    "pessimistic_aar": [
+      0.03,
+      8.36,
+      51.22
+    ],
+    "pessimistic_static": [
+      0.03,
+      5.73,
+      33.83
+    ]
+  },
+  "peak12_hours_over_0.3m_per_line_year_min_median_max": {
+    "optimistic_aar": [
+      0.0,
+      0.0,
+      1.75
+    ],
+    "optimistic_static": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pessimistic_aar": [
+      0.0,
+      10.5,
+      77.54
+    ],
+    "pessimistic_static": [
+      0.0,
+      7.75,
+      51.36
+    ]
+  },
+  "aar_over_static_metre_hours_peak12": [
+    1.0,
+    1.77,
+    18.54,
+    11
+  ],
+  "spearman_degree_hours_vs_metre_hours": {
+    "main": 1.0,
+    "creep_25c": 1.0,
+    "n_cases": 34
+  },
+  "creep_15c_knee_drop_c": 25.3,
+  "worst_hour_over_temperature_sag_over_creep_15c_sag": 2.15,
+  "prediction_scoring": {
+    "1_worst_extra_0_5_to_1_2_m": true,
+    "2_knee_above_hottest_hour": true,
+    "2_ignoring_knee_moves_worst_extra_under_1pct": true,
+    "2_creep_15c_lowers_knee_20_to_40c": true,
+    "3_spearman_at_least_0_95": true,
+    "3_falsified_below_0_90": false,
+    "4_over_temperature_1_5_to_3_times_creep": true
+  }
+}

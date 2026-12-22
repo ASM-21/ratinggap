@@ -371,3 +371,49 @@ def test_limits_pinned():
     assert ct["verdict"] == "fails" and ct["transformers_measured_retest_temperature_limits"]["below_half"]
     notes = (ROOT / "notes" / "predictions.md").read_text()
     assert "## Session 8" in notes and notes.count("### Result") >= 2
+
+
+# ---------- session 9: sag ----------
+
+def _analytic_slope(sp, t, ea, alpha):
+    """d(sag)/dT from the linearised state-change equation of a parabolic span."""
+    h = sp.tension_n(t)[0]
+    w, s, l0 = sp.weight_n_per_m, sp.span_m, sp.zero_stress_length_m
+    dh_dt = -ea * alpha / (1.0 + ea * w ** 2 * s ** 3 / (12.0 * h ** 3 * l0))
+    return -(w * s ** 2 / (8.0 * h ** 2)) * dh_dt
+
+
+def test_sag_model_mechanics():
+    from dataclasses import replace
+    from ratinggap.sag import DRAKE_SPAN as sp
+    assert sp.tension_n(sp.t_ref_c)[0] == pytest.approx(sp.everyday_tension_n, rel=1e-9)
+    assert sp.ea_n / (sp.area_al_m2 + sp.area_st_m2) / 1e9 == pytest.approx(74.0, rel=0.02)  # IEEE tutorial, about 74 GPa
+    knee = sp.knee_point_c()
+    # below the knee both materials carry load; above it only the steel does
+    for t, ea, alpha in ((40.0, sp.ea_n, sp.composite_alpha), (knee + 20.0, sp.e_st_pa * sp.area_st_m2, sp.alpha_st)):
+        fd = (sp.sag_m(t + 0.01)[0] - sp.sag_m(t - 0.01)[0]) / 0.02
+        assert fd == pytest.approx(_analytic_slope(sp, t, ea, alpha), rel=2e-3)
+    assert np.allclose(sp.sag_m([20.0, 75.0, knee - 1.0]), sp.sag_m([20.0, 75.0, knee - 1.0], knee=False))
+    crept = [replace(sp, creep_equiv_c=c) for c in (15.0, 25.0)]
+    assert sp.sag_m(75.0)[0] < crept[0].sag_m(75.0)[0] < crept[1].sag_m(75.0)[0]
+    assert knee > crept[0].knee_point_c() > crept[1].knee_point_c()
+    # creep is aluminium elongation, so once the aluminium is slack it no longer matters
+    assert np.allclose([c.sag_m(knee + 10.0)[0] for c in crept], sp.sag_m(knee + 10.0)[0], rtol=1e-6)
+
+
+def test_sag_results_pinned():
+    s = json.loads((RES / "sag.json").read_text())
+    d = pd.read_csv(RES / "sag_by_case.csv", dtype={"year": str})
+    ref = pd.read_csv(RES / "consequence_by_case.csv", dtype={"year": str})
+    k = ["site_id", "year", "bracket", "peak_multiple", "rule"]
+    m = d.merge(ref[k + ["exceed_hours_per_line_year", "degree_hours_per_line_year"]], on=k, suffixes=("", "_ref"))
+    assert len(m) == len(d) == len(ref)
+    assert np.allclose(m.exceed_hours_per_line_year, m.exceed_hours_per_line_year_ref, rtol=1e-5, atol=1e-5)
+    assert np.allclose(m.degree_hours_per_line_year, m.degree_hours_per_line_year_ref, rtol=1e-5, atol=1e-5)
+    assert (d.filter(like="metre_hours").to_numpy() >= 0).all()
+    assert s["worst_clean_hour"]["temp_c"] == pytest.approx(100.6, abs=0.05)
+    assert s["knee_point_c"]["main"] > s["worst_clean_hour"]["temp_c"] > s["knee_point_c"]["creep_25c"]
+    sc = s["prediction_scoring"]
+    assert not sc.pop("3_falsified_below_0_90") and all(sc.values())
+    notes = (ROOT / "notes" / "predictions.md").read_text()
+    assert "## Session 9" in notes and notes.count("### Result") >= 3

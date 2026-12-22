@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "ratinggap: how wrong static thermal ratings of grid hardware are, and why"
 type: software
-version: 0.8.0
-date-released: 2026-12-13
+version: 0.9.0
+date-released: 2026-12-22
 license: Apache-2.0
 repository-code: "https://github.com/ASM-21/ratinggap"
 authors:

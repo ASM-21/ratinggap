@@ -27,7 +27,9 @@ PEAK_QUANTILE = 0.95  # "peak hours" = the top 5% of hours by modelled demand
 
 
 def evaluate(meta: dict, df: pd.DataFrame, case: Case, azimuth_deg: float, load_frac: np.ndarray,
-             peak_multiples=(1.0, 1.2)) -> list[dict]:
+             peak_multiples=(1.0, 1.2), temps_out: dict | None = None) -> list[dict]:
+    """temps_out, if given, receives the conductor temperature of every overheated hour, keyed by
+    (peak_multiple, rule, azimuth_deg); the returned rows are the same either way."""
     lines = aar.evaluate(meta, df, case, azimuth_deg)
     span = physics.make_span(case.conductor, case.eps, case.alpha, meta["latitude"], meta["longitude"],
                              meta["elevation_m"], azimuth_deg)
@@ -58,6 +60,8 @@ def evaluate(meta: dict, df: pd.DataFrame, case: Case, azimuth_deg: float, load_
                 temp_all = np.asarray(model.compute_conductor_temperature(
                     current, min_temperature=ambient, max_temperature=TEMP_CEILING_C, tolerance=0.05), dtype=float)
                 temp = np.where(exceed, temp_all, np.nan)
+            if temps_out is not None:
+                temps_out[(m, rule, azimuth_deg)] = temp[exceed]
             over = np.nan_to_num(temp - case.tmax_c, nan=0.0)
             out.append({
                 "azimuth_deg": azimuth_deg, "peak_multiple": m, "rule": rule,

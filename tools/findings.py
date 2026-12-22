@@ -70,7 +70,7 @@ def render() -> str:
     return "\n".join([BEGIN, "", "### Session 1: typical-year weather, seven climates", "",
                       f"Case: {case}. Bracket = reported calms set to 1.03 m/s (low) and 0 m/s (high); "
                       "headroom and variance shares are for the 0 m/s treatment.", "", table, "", *findings, "",
-                      render_actual(), "", render_session3(), "", render_session4(), "", render_session5(), "", render_session6(), "", render_session7(), "", render_session8(), "", END])
+                      render_actual(), "", render_session3(), "", render_session4(), "", render_session5(), "", render_session6(), "", render_session7(), "", render_session8(), "", render_session9(), "", END])
 
 
 def render_actual() -> str:
@@ -467,6 +467,43 @@ def render_session8() -> str:
         f"{pct(amb['c_hot_spot_120'], 0)} under the three limit sets, still below half, and coincidence sizing still "
         f"undersizes eight shared buildings, by a median {pct(-sh['a_distribution']['8']['median_error'], 1)} under the "
         f"distribution limits and {pct(-sh['b_hot_spot_140']['8']['median_error'], 1)} at 140 deg C.")
+    return "\n".join(lines)
+
+
+def render_session9() -> str:
+    path = ROOT / "results" / "sag.json"
+    if not path.exists():
+        return ""
+    s = json.loads(path.read_text())
+    w, ex, kn = s["worst_clean_hour"], s["worst_hour_extra_sag_m"], s["knee_point_c"]
+    mh = s["peak12_metre_hours_per_line_year_min_median_max"]
+    hb = s["peak12_hours_over_0.3m_per_line_year_min_median_max"]
+    ratio = s["aar_over_static_metre_hours_peak12"]
+    lo = min(v for k, v in ex.items() if not k.startswith("creep"))
+    hi = max(v for k, v in ex.items() if not k.startswith("creep"))
+    lines = ["### Session 9: what an overheated hour does to clearance", "",
+             "Every overheated line-hour of session 3 turned into sag on a level Drake span, with aluminium and steel "
+             "strained separately so the knee point and creep are modelled. The prediction was written and pushed before "
+             "the script existed (notes/predictions.md).", ""]
+    lines.append(
+        f"26. **The worst overheated hour costs about 0.8 m of clearance, and creep can add half as much again.** On a "
+        f"300 m span strung to 20% of rated strength, Drake sags {s['span']['sag_at_75c_m']:.2f} m at its 75 deg C design "
+        f"point. The hottest clean hour in this repo ({w['temp_c']:.1f} deg C, AAR operation, peak at 1.2 times the static "
+        f"rating, low-wind bracket) sags a further {ex['main']:.2f} m, or {lo:.2f} to {hi:.2f} m as span, tension and "
+        f"material values change one at a time. Aluminium creep equal to 15 deg C, a convention Guo et al. (2021) report "
+        f"from utility practice, adds {s['creep_sag_added_at_75c_m']['creep_15c']:.2f} m at 75 deg C, so at that hour a "
+        f"crept line sags {s['crept_line_worst_hour_below_as_strung_design_m']['creep_15c']:.2f} m past its as-strung "
+        f"design sag. In the low-wind bracket at peak 1.2, AAR operation accumulates a median {mh['pessimistic_aar'][1]:.1f} "
+        f"metre-hours of extra sag per line-year against {mh['pessimistic_static'][1]:.1f} for static operation (up to "
+        f"{mh['pessimistic_aar'][2]:.0f} against {mh['pessimistic_static'][2]:.0f}), and spends a median "
+        f"{hb['pessimistic_aar'][1]:.1f} hours a year more than 0.3 m past design against {hb['pessimistic_static'][1]:.1f}; "
+        f"case by case AAR's metre-hours run {ratio[1]:.2f} times static's (median over {ratio[3]} cases). The knee "
+        f"({kn['main']:.0f} deg C new) never binds on a new conductor at these temperatures, so session 3's degree-hours "
+        f"rank the cases exactly as metre-hours do (Spearman "
+        f"{s['spearman_degree_hours_vs_metre_hours']['main']:.2f}); with 25 deg C of creep it falls to "
+        f"{kn['creep_25c']:.0f} deg C, below the worst hour, and ignoring it would overstate that hour by "
+        f"{s['worst_hour_extra_sag_m_ignoring_knee']['creep_25c'] / ex['creep_25c'] - 1:.0%}. All four parts of the "
+        f"prediction held.")
     return "\n".join(lines)
 
 

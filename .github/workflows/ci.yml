@@ -49,6 +49,7 @@ jobs:
           python scripts/run_actual_year.py
           python scripts/run_aar.py
           python scripts/run_consequence.py
+          python scripts/run_sag.py
           python scripts/run_transformer.py
           python scripts/run_screen.py
           python scripts/run_generation.py
