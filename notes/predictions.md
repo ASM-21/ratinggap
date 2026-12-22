@@ -73,3 +73,23 @@ Item 3 held: under (a), coincidence sizing undersizes eight shared buildings by 
 Found after scoring, not predicted: temperature binds where aging is most lenient. Under (a) it
 binds in 68% of the lowest-load-factor third of building-years and 14% of the highest, and in 16
 of the 18 simulated home groups, whose load factors are lower still.
+
+## Session 9: what an overheated hour does to clearance (stated 22 Dec 2026, before any sag was computed)
+
+Setup. The overheated line-hours of session 3 (conductor above its 75 deg C limit under static
+and AAR operation, both wind brackets, peaks at 1.0 and 1.2 times the static rating) are turned
+into sag. Model: a level 300 m Drake span, parabolic geometry, aluminium and steel strained
+together with their own moduli (55 and 190 GPa) and expansion coefficients (23.0 and 11.5 per
+million per deg C), aluminium unable to carry compression (so above the knee the steel carries
+the load), 20% of rated strength at 15 deg C. Creep enters as a permanent aluminium strain equal
+to its thermal strain over an equivalent temperature; 15 deg C is the utility practice Guo et
+al. (2021) report. Extra sag is sag at the hour's temperature less sag at 75 deg C, the design
+point, in the same creep state. Worst clean hour: AAR, peak 1.2, pessimistic bracket, 100.6 deg C.
+
+1. The worst clean hour, with no creep, sags 0.5 to 1.2 m below the 75 deg C design sag.
+2. With no creep the knee lies above every temperature these hours reach, so ignoring it moves
+   the worst-hour extra sag by under 1%. Creep equal to 15 deg C lowers the knee by 20 to 40 deg C.
+3. The session 3 severity measure, degree-hours above 75 deg C, ranks the cases the same as
+   metre-hours of extra sag: Spearman 0.95 or better. Falsified below 0.90.
+4. At the worst hour, the over-temperature adds 1.5 to 3 times as much sag as 15 deg C of creep
+   adds at 75 deg C.
