@@ -3,7 +3,8 @@
 CI reruns the analysis and then runs this. It compares every tracked file under results/, the
 figure data tables (figures/*_data.csv) and the vendored samples (data/bdg2_meters/*.npz)
 against their committed versions (git HEAD): numbers must agree within a relative tolerance,
-everything else exactly. Figures themselves are not compared, since fonts and library versions
+everything else exactly. Gzipped files are compared by their decompressed content (a gzipped CSV
+as a CSV), since the same data compresses to different bytes under different zlib builds. Figures themselves are not compared, since fonts and library versions
 change their pixels without changing what they show. Exits 1 and lists the differences if any
 file drifted, or if the rerun wrote a results file that is not committed.
 
@@ -13,6 +14,7 @@ file drifted, or if the rerun wrote a results file that is not committed.
 from __future__ import annotations
 
 import argparse
+import gzip
 import io
 import json
 import math
@@ -54,8 +56,8 @@ def diff_json(a, b, rel: float, where: str = "") -> list[str]:
     return [] if a == b else [f"{where}: {a!r} vs {b!r}"]
 
 
-def diff_csv(old: bytes, new: Path, rel: float) -> list[str]:
-    a, b = pd.read_csv(io.BytesIO(old)), pd.read_csv(new)
+def diff_csv(old: bytes, new: bytes, rel: float) -> list[str]:
+    a, b = pd.read_csv(io.BytesIO(old)), pd.read_csv(io.BytesIO(new))
     if list(a.columns) != list(b.columns) or len(a) != len(b):
         return [f"shape or columns changed: {a.shape} vs {b.shape}"]
     out = []
@@ -71,8 +73,8 @@ def diff_csv(old: bytes, new: Path, rel: float) -> list[str]:
     return out
 
 
-def diff_npz(old: bytes, new: Path, rel: float) -> list[str]:
-    a, b = np.load(io.BytesIO(old)), np.load(new)
+def diff_npz(old: bytes, new: bytes, rel: float) -> list[str]:
+    a, b = np.load(io.BytesIO(old)), np.load(io.BytesIO(new))
     if sorted(a.files) != sorted(b.files):
         return ["array names changed"]
     out = []
@@ -87,6 +89,23 @@ def diff_npz(old: bytes, new: Path, rel: float) -> list[str]:
     return out
 
 
+def diff_file(name: str, old: bytes, new: bytes, rel: float) -> list[str]:
+    """Differences between the committed (old) and regenerated (new) bytes of one file."""
+    if name.endswith(".gz"):
+        try:
+            old, new = gzip.decompress(old), gzip.decompress(new)
+        except (OSError, EOFError) as e:
+            return [f"not valid gzip: {e}"]
+        name = name[:-3]
+    if name.endswith(".json"):
+        return diff_json(json.loads(old), json.loads(new), rel)
+    if name.endswith(".csv"):
+        return diff_csv(old, new, rel)
+    if name.endswith(".npz"):
+        return diff_npz(old, new, rel)
+    return [] if old == new else ["bytes differ"]
+
+
 def main(rel: float) -> int:
     files = tracked("results/") + tracked("figures/*_data.csv") + tracked("data/bdg2_meters/*.npz")
     problems = {}
@@ -95,15 +114,7 @@ def main(rel: float) -> int:
         if not new.exists():
             problems[f] = ["missing after the rerun"]
             continue
-        old = committed(f)
-        if f.endswith(".json"):
-            d = diff_json(json.loads(old), json.loads(new.read_text()), rel)
-        elif f.endswith(".csv"):
-            d = diff_csv(old, new, rel)
-        elif f.endswith(".npz"):
-            d = diff_npz(old, new, rel)
-        else:
-            d = [] if old == new.read_bytes() else ["bytes differ"]
+        d = diff_file(f, committed(f), new.read_bytes(), rel)
         if d:
             problems[f] = d
     extra = set(subprocess.check_output(["git", "ls-files", "--others", "--exclude-standard", "results/"],
